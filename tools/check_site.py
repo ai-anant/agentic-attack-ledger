@@ -147,6 +147,14 @@ def check(root: Path, base: str, external: bool) -> int:
         if len(main_text) < 250:
             errors.append(f"{label}: main content shorter than 250 characters ({len(main_text)})")
 
+        # template-in-use markers (layout fallback fails silently)
+        if key == "/incidents/":
+            if not soup.select_one("[data-ledger]"):
+                errors.append(f"{label}: catalogue filters missing (wrong template?)")
+        elif key.startswith("/incidents/"):
+            if not soup.select_one(".spec") or not soup.select_one(".sources"):
+                errors.append(f"{label}: incident spec or sources block missing (wrong template?)")
+
         # link checks
         for tag in soup.find_all(["a", "link", "script", "img"]):
             attr = "href" if tag.name in ("a", "link") else "src"
