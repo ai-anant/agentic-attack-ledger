@@ -27,8 +27,8 @@ REQUIRED = [
 ACTOR_CLASSES = {"state", "criminal", "unattributed"}
 VECTOR_CLASSES = [
     "cve", "exposed-secret", "valid-credential", "application-flaw",
-    "software-vulnerability-unnamed", "supply-chain", "operator-exposure",
-    "not-recorded",
+    "misconfiguration", "software-vulnerability-unnamed", "supply-chain",
+    "operator-exposure", "not-recorded",
 ]
 CVE_AGE_BUCKETS = ["new-cve", "recent", "ancient"]
 CVE_RE = re.compile(r"^CVE-\d{4}-\d{4,}$")
@@ -36,6 +36,9 @@ CWE_RE = re.compile(r"^CWE-\d+$")
 
 CWE_NAMES = {
     "CWE-41": "Improper Resolution of Path Equivalence",
+    "CWE-89": "Improper Neutralization of Special Elements used in an SQL Command (SQL Injection)",
+    "CWE-306": "Missing Authentication for Critical Function",
+    "CWE-732": "Incorrect Permission Assignment for Critical Resource",
     "CWE-94": "Improper Control of Generation of Code (Code Injection)",
     "CWE-200": "Exposure of Sensitive Information to an Unauthorized Actor",
     "CWE-434": "Unrestricted Upload of File with Dangerous Type",
@@ -297,7 +300,7 @@ def audit() -> int:
     # style checks on the authored pages too
     for page in [CONTENT / "about.md", CONTENT / "method.md", CONTENT / "_index.md",
                  CONTENT / "advisories.md", CONTENT / "capabilities.md",
-                 CONTENT / "mitigations.md", CONTENT / "incidents" / "_index.md"]:
+                 CONTENT / "mitigations.md", CONTENT / "tooling.md", CONTENT / "incidents" / "_index.md"]:
         if page.exists():
             check_prose(page.read_text(encoding="utf-8"), page.relative_to(ROOT).as_posix(), errors)
 

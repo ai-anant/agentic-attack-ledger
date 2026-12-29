@@ -16,7 +16,7 @@
   <div class="filter-row">
     <span class="filter-label" id="lbl-vector">Entry vector</span>
     <div class="chips" role="group" aria-labelledby="lbl-vector">
-    {{- range slice "cve" "exposed-secret" "valid-credential" "application-flaw" "software-vulnerability-unnamed" "supply-chain" "operator-exposure" "not-recorded" }}
+    {{- range slice "cve" "exposed-secret" "valid-credential" "application-flaw" "misconfiguration" "software-vulnerability-unnamed" "supply-chain" "operator-exposure" "not-recorded" }}
       {{- $k := . }}
       {{- $n := 0 }}
       {{- range $pages }}{{ if eq .Params.vector $k }}{{ $n = add $n 1 }}{{ end }}{{ end }}

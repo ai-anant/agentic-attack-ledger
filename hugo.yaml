@@ -19,6 +19,9 @@ menu:
     - name: "Capabilities"
       pageRef: "/capabilities"
       weight: 15
+    - name: "Tooling"
+      pageRef: "/tooling"
+      weight: 17
     - name: "Method"
       pageRef: "/method"
       weight: 20

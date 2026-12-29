@@ -11,6 +11,7 @@ The ledger is built from public reporting. These are the primary sources worth r
 - [FBI PSA I-120526-PSA, 5 December 2026](https://www.ic3.gov/PSA/2026/PSA261205): TTPs and indicators, including 102 IP addresses, the user agent `artex-auth-pentest` and naming patterns.
 - [CISA alert, 30 November 2026, updated 8 and 15 December 2026](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks): "Defending Against Malicious Use of Agentic Offensive Frameworks". Names ARTEX, Cairn, PentAGI, HexStrike and CyberStrikeAI. The December updates add resources and a SIGMA rule.
 - [UK NCSC blog, 24 November 2026](https://ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks): "Familiar weaknesses, exploited faster: defending against agentic cyber attacks". Names ARTEX, Cairn, PentAGI, RedAmon, Xalgorix and Darkmoon.
+- [JPCERT/CC alert JPCERT-AT-2026-0030, 8 October 2026, updated 23 October 2026](https://www.jpcert.or.jp/at/2026/at260030.html): Japanese incidents; case E covers Cairn, CyberStrikeAI and ARTEX against web applications and WSUS servers.
 
 ## Vendor research
 
@@ -18,6 +19,16 @@ The ledger is built from public reporting. These are the primary sources worth r
 - [ThreatDefence, "ARTEX Agentic Attack Framework: Detection and Hunting", updated 9 December 2026](https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting): running timeline, TTPs, indicators and detection rules.
 - [Amazon Threat Intelligence, 13 November 2026](https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/): decoy capture of ARTEX agent context.
 - [Google Threat Intelligence Group, 16 November 2026](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold): agentic threat activity, exploit_agent and Cairn.
+- [Google GTIG and Mandiant, "ARTEX and Friends: Enter Agentic Offensive Frameworks", 31 October 2026](https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks): ARTEX, PentAGI, CAIRN and Hexstrike in incident response engagements since August 2026.
+- [CrowdStrike, "VAPOR PANDA Uses AI-Driven ARTEX to Grow Global Espionage Campaign", October 2026](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/)
+- [Wiz Research, "ARTEX in the Wild: Storm-0940 Expands Targeting of IT and Software Vendors", 22 October 2026](https://www.wiz.io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors)
+- [Datadog Security Labs, "On the hunt for ARTEX: understanding agentic attacks in AWS environments", 9 November 2026](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/)
+- [Gambit Security, "AI Agents Are Hacking Online Retailers for $25 a Company", 22 September 2026](https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company)
+- [ThreatDown, "CARBONATO: a botnet built around an AI agent", 22 September 2026](https://www.threatdown.com/blog/carbonato/)
+- [Unit 42 timely threat intel, 15 December 2026](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt): ARTEX tied to the Inception extortion brand.
+- [ExtraHop, "ARTEX: Inside an Agentic Attack Framework", 15 November 2026](https://www.extrahop.com/blog/artext-inside-an-agentic-attack-framework)
+- [NorForge, "Inside Cairn", 19 October 2026](https://norforge.com/blog/inside_cairn): exposed Cairn control panels.
+- [Lupovis, "Inside CyberStrikeAI: 221 tool executions and a disabled approval gate", 17 November 2026](https://huntback.io/blog/inside-cyberstrikeai-221-tool-executions-disabled-approval-gate)
 
 ## Detection content and source-code reviews
 

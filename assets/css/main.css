@@ -140,7 +140,7 @@ table.ledger tbody tr:hover { background: #fcfbf8; }
 /* vector badges */
 .badge.vec-cve { background: var(--new-bg); color: var(--new); border-color: #efc9c5; }
 .badge.vec-software-vulnerability-unnamed { background: var(--recent-bg); color: var(--recent); border-color: #edd3a7; }
-.badge.vec-exposed-secret, .badge.vec-valid-credential, .badge.vec-application-flaw, .badge.vec-supply-chain { background: var(--nocve-bg); color: var(--nocve); border-color: #bfdbe4; }
+.badge.vec-exposed-secret, .badge.vec-valid-credential, .badge.vec-application-flaw, .badge.vec-misconfiguration, .badge.vec-supply-chain { background: var(--nocve-bg); color: var(--nocve); border-color: #bfdbe4; }
 .badge.vec-operator-exposure { background: var(--ancient-bg); color: var(--ancient); border-color: #d8ccec; }
 .badge.vec-not-recorded { background: var(--undisclosed-bg); color: var(--undisclosed); border-color: #d6d9de; }
 .cwe-item { display: inline-block; margin-right: 12px; }

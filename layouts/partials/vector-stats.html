@@ -1,5 +1,5 @@
 {{- $pages := .pages -}}
-{{- $noncve := slice "exposed-secret" "valid-credential" "application-flaw" "supply-chain" -}}
+{{- $noncve := slice "exposed-secret" "valid-credential" "application-flaw" "misconfiguration" "supply-chain" -}}
 {{- $families := slice
   (dict "label" "Named CVE" "classes" (slice "cve") "class" "fam-cve")
   (dict "label" "Non-CVE weakness" "classes" $noncve "class" "fam-noncve")
