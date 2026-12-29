@@ -13,7 +13,7 @@
 <section class="lede">
   <h1>{{ .Title }}</h1>
   <p class="standfirst">{{ site.Params.tagline }}</p>
-  <div class="prose">{{ .Content }}</div>
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
 </section>
 
 <section class="facts" aria-label="Headline numbers">

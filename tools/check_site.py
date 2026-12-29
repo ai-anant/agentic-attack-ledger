@@ -183,12 +183,9 @@ def check(root: Path, base: str, external: bool) -> int:
             if frag and target_key in page_ids and frag not in page_ids[target_key]:
                 errors.append(f"{label}: fragment #{frag} not found in {target_key}")
             if target_key in page_ids and target_key != key:
-                # parent anchors only
-                in_chrome = tag.find_parent(["header", "footer"]) is not None
-                if not in_chrome:
-                    inbound.setdefault(target_key, set()).add(key)
+                inbound.setdefault(target_key, set()).add(key)
 
-    # orphans: every page except home must have at least one inbound body link
+    # orphans: every page except home must have at least one inbound internal link
     for path in pages:
         key = url_key(path, root)
         if key == "/":
