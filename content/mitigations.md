@@ -1,11 +1,11 @@
 ---
 title: "Mitigations"
-description: "What the ledger's evidence implies for defender priorities: most entry vectors are hygiene failures, so effort belongs in reducing exposure."
+description: "What the ledger's evidence implies for defender priorities: most entry vectors are not CVEs, so the work is exposure and hygiene."
 ---
 
-The entries in the ledger point the same way. The incidents that describe an entry vector mostly did not need a new CVE, a clever exploit chain or a better AI detector. They used a secret that was already public, a credential that was valid, an internet-facing server that did not have to be there, or an update channel someone else could write to. The CVE entries describe bugs that were days old and already patched.
+Most entries that describe an entry vector did not need a new CVE, an exploit chain or an AI detector. They used a secret that was already public, a credential that was valid, an internet-facing server that did not have to be there, or an update channel someone else could write to. The CVE entries describe bugs that were days old.
 
-That changes where defender time earns its keep. Patching still matters, especially on internet-facing services, and so do logging and detection. Neither is where most of these attacks were lost. The losses were in surface that could have been removed or narrowed before anyone pointed a scanner at it.
+Patching still matters, especially on internet-facing services, and so do logging and detection. Most entries here turned on neither. They turned on surface that could have been removed or narrowed earlier.
 
 ## What the pattern suggests
 
@@ -17,4 +17,4 @@ That changes where defender time earns its keep. Patching still matters, especia
 
 ## The general rule
 
-When most attacks are a new tempo on old hygiene failures, the defender's edge comes from making fewer things worth attacking. That is the practice the [Attack Surface Reduction Manifesto](https://reducetheattacksurface.com/) sets out by domain, and this ledger is the recent evidence for it.
+Most of what is recorded here is hygiene failure at higher speed. The defender's work that follows is reducing surface: fewer exposed services, fewer secrets in reach, fewer standing credentials. The [Attack Surface Reduction Manifesto](https://reducetheattacksurface.com/) covers that practice by domain, and this ledger is the recent evidence for it.

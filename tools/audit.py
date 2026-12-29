@@ -46,9 +46,16 @@ CWE_NAMES = {
 }
 
 BANNED = [
-    r"\bdelve\b", r"\bleverage\b", r"\blandscape\b", r"\bthrilled\b",
-    r"\bgame[- ]changer\b", r"\bseamless\b", r"\bcutting[- ]edge\b",
-    r"\bin today's\b", r"\blet's dive\b", r"\bunlock the\b",
+    r"\bdelve\b", r"\bleverag\w+\b", r"\blandscape\b", r"\bthrilled\b",
+    r"\bgame[- ]chang\w+\b", r"\bseamless\b", r"\bcutting[- ]edge\b",
+    r"\bin today's\b", r"\blet's dive\b", r"\bunlock\b", r"\brobust\b",
+    r"\bholistic\b", r"\bsynergy\b", r"\bjourney\b", r"\bdive deep\b",
+    r"\bat the end of the day\b", r"\bmove the needle\b",
+]
+CONTRASTS = [
+    r"\b(?:it|this|that) is not [^.]{2,70}\.\s+(?:it|this|that) is\b",
+    r"\b(?:it|this|that) (?:isn't|is not) (?:about|just) [^.]{2,70}\.\s+(?:it|this|that)(?:'s| is)\b",
+    r"\bnot just [^.]{2,60},\s*(?:it|this|that)(?:'s| is)\b",
 ]
 EM_DASH = "\u2014"
 
@@ -87,6 +94,10 @@ def check_prose(text: str, label: str, errors: list[str]):
         for m in re.finditer(pattern, text, flags=re.IGNORECASE):
             line = text[: m.start()].count("\n") + 1
             errors.append(f"{label}:{line}: banned phrase {m.group(0)!r}")
+    for pattern in CONTRASTS:
+        for m in re.finditer(pattern, text, flags=re.IGNORECASE):
+            line = text[: m.start()].count("\n") + 1
+            errors.append(f"{label}:{line}: manufactured contrast {m.group(0)!r}")
 
 
 def audit() -> int:
@@ -248,6 +259,40 @@ def audit() -> int:
             "date": obs.isoformat() if obs else None,
             "sources": sources,
         })
+
+    # capabilities page: the CVE year table and the body must agree both ways
+    cap = CONTENT / "capabilities.md"
+    if cap.exists():
+        try:
+            cap_data, cap_body = parse_front_matter(cap.read_text(encoding="utf-8"), cap)
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"content/capabilities.md: {exc}")
+        else:
+            rows = cap_data.get("cve_years") or []
+            if not isinstance(rows, list) or not rows:
+                errors.append("content/capabilities.md: cve_years missing or empty")
+                rows = []
+            data_cves: list[str] = []
+            for row in rows:
+                if not isinstance(row, dict) or not isinstance(row.get("year"), int) or not row.get("cves"):
+                    errors.append("content/capabilities.md: each cve_years row needs integer year and cves list")
+                    continue
+                for c in row["cves"]:
+                    if not isinstance(c, str) or not CVE_RE.match(c):
+                        errors.append(f"content/capabilities.md: bad CVE id {c!r}")
+                        continue
+                    if int(c.split("-")[1]) != row["year"]:
+                        errors.append(f"content/capabilities.md: {c} listed under {row['year']}")
+                    data_cves.append(c)
+            if len(data_cves) != len(set(data_cves)):
+                errors.append("content/capabilities.md: duplicate CVE in cve_years")
+            body_cves = set(re.findall(r"CVE-\d{4}-\d{4,}", cap_body))
+            missing = sorted(set(data_cves) - body_cves)
+            extra = sorted(body_cves - set(data_cves))
+            if missing:
+                errors.append(f"content/capabilities.md: cve_years lists CVEs absent from the page: {missing}")
+            if extra:
+                errors.append(f"content/capabilities.md: page mentions CVEs absent from cve_years: {extra}")
 
     # style checks on the authored pages too
     for page in [CONTENT / "about.md", CONTENT / "method.md", CONTENT / "_index.md",

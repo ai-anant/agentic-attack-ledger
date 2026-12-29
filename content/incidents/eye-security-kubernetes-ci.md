@@ -23,7 +23,7 @@ Eye Security published an incident response case on 12 November 2026. ARTEX agen
 
 ## Method
 
-Feed back a failure and the agent changes the tool. That loop runs without an operator. Whether the first access came from a weak CI credential, an exposed agent, a leaked token or something else is not in the summary.
+Feed back a failure and the agent changes the tool. Whether the first access came from a weak CI credential, an exposed agent, a leaked token or something else is not in the summary.
 
 ## What was exploited
 

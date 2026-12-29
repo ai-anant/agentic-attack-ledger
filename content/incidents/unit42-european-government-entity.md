@@ -27,7 +27,7 @@ The public summary says one exploit and an internet-facing web server. That is t
 
 ## What was exploited
 
-Not disclosed. A single web server exposure led to the authentication database, which is the part worth sitting with. One host carried 160 accounts and the seeds behind their second factor.
+Not disclosed. A single web server exposure led to the authentication database. One host carried 160 accounts and the seeds behind their second factor.
 
 ## What the record does not say
 

@@ -1,12 +1,12 @@
 ---
 title: "Agentic Attack Ledger"
-description: "A catalogue of ARTEX and similar AI-agent framework intrusions, classified by how access was gained and what was exploited."
+description: "A public record of ARTEX and similar agentic offensive framework intrusions, filed by entry vector, CVE age and CWE."
 ---
 
-I have spent this month reading ARTEX reporting. Most of the discussion kept turning into AI fighting AI: guardrails, model routing, agent detection, prompt injection. All of that may matter later. Before any of it, I wanted one plain answer. What did the attackers actually break?
+This is a public record of attacks that used ARTEX and similar agentic offensive frameworks. One file per incident, each citing its published sources.
 
-The working hypothesis was simple. An autonomous framework is a speed multiplier. It cannot make an old bug new. So most of the success should sit on weaknesses that were already documented, and mostly on boring ones: exposed keys, weak passwords, unpatched software, a web form nobody looked at since 2019.
+Each entry records the entry vector, the weakness, the CWE where the record supports one, whether a zero-day was reported, and the outcome. Where a CVE is named, its age at exploitation is recorded in days and in a bucket. Entries where the public record does not describe how access was gained are marked not recorded.
 
-A few weeks of public reporting in, the record is blunter than the hypothesis. No report in this ledger describes a zero-day. Where the entry vector is described at all, most entries are not CVEs: a secret in a public repository, a valid application credential, an application flaw with no CVE, exposed gateway keys, a breached update channel. Where a CVE is named, it is days old. Every CWE the ledger maps already existed in the public catalogue. The ancient bucket is empty so far, which is a reporting gap: the CISA, NCSC and FBI advisories do not name a single CVE.
+Of the entries that describe an entry vector, most are not CVEs. No entry reports a zero-day, and every CWE mapped already exists in the public catalogue. Where a CVE is named, it was days old at exploitation. The counts on this page are computed from the incident files.
 
-Every entry states how access was gained, what was exploited, and which existing CWE the weakness maps to. The definitions are on the [method]({{< relref "/method" >}}) page, the reasoning on the [about]({{< relref "/about" >}}) page, the mitigations this evidence supports on the [mitigations]({{< relref "/mitigations" >}}) page, and the primary advisories and detection repositories on the [advisories]({{< relref "/advisories" >}}) page. If you have a report I have missed, open an issue on [GitHub](https://github.com/ai-anant/agentic-attack-ledger).
+Definitions are on the [method]({{< relref "/method" >}}) page. Mitigations drawn from the entries are on the [mitigations]({{< relref "/mitigations" >}}) page, primary sources on the [advisories]({{< relref "/advisories" >}}) page, and scope and corrections on the [about]({{< relref "/about" >}}) page. Report a missing entry or a wrong field on [GitHub](https://github.com/ai-anant/agentic-attack-ledger).

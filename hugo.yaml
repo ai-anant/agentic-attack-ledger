@@ -7,7 +7,7 @@ disableKinds: ["taxonomy", "term"]
 
 params:
   description: "A catalogue of ARTEX and similar AI-agent framework intrusions, classified by what was exploited and how old it was."
-  tagline: "What AI-agent intrusions actually exploited"
+  tagline: "ARTEX and similar agentic attacks, classified by entry vector"
   author: "Anant Shrivastava"
   repo: "https://github.com/ai-anant/agentic-attack-ledger"
 
