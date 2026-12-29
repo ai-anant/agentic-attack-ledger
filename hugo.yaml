@@ -22,6 +22,9 @@ menu:
     - name: "Method"
       pageRef: "/method"
       weight: 20
+    - name: "Mitigations"
+      pageRef: "/mitigations"
+      weight: 25
     - name: "Advisories"
       pageRef: "/advisories"
       weight: 30
