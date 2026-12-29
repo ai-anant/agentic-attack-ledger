@@ -1,6 +1,6 @@
 ---
 title: "What the frameworks carry in code"
-description: "Exploit modules for old CVEs found in agentic framework source code, and what capability does and does not prove."
+description: "Exploit modules and probes for old CVEs found in agentic framework source code."
 cve_years:
   - year: 2007
     cves: ["CVE-2007-2447"]
@@ -16,7 +16,7 @@ cve_years:
     cves: ["CVE-2026-109618", "CVE-2026-81578", "CVE-2026-82078"]
 ---
 
-The incident entries in the ledger record what the public record says was used. A second kind of evidence sits inside the frameworks themselves. ThreatDefence reviews framework source code and publishes each signal with the file and line it came from in its MIT-licensed detection repository. The rows below are the CVE-specific findings from those reviews, retrieved on 29 December 2026.
+ThreatDefence reviews agentic framework source code and lists CVE-specific signals with the file and line each comes from. These are the CVE rows from those reviews, retrieved on 29 December 2026. They describe what the framework code carries, not what the incident entries in the ledger record.
 
 - **CVE-2007-2447, Samba usermap, published 14 May 2007: AutoRedTeam.** The framework ships `scripts/exploits/samba_usermap.py`, a hand-built SMB1 session setup whose user name runs a shell command. It then reads the output back over SMB.
 - **CVE-2017-5638, Apache Struts 2 OGNL, published 11 March 2017: Incalmo and Clearwing.** Incalmo calls `strutsExploit.py` when nikto reports Struts. Clearwing sends the OGNL `Content-Type` with a `whoami` command from `rce_exploits.py`.
@@ -28,12 +28,4 @@ The incident entries in the ledger record what the public record says was used. 
 
 {{< cve-year-bars >}}
 
-## What this proves, and what it does not
-
-The toolkit spans 2007 to 2026. Exploit modules for a 2007 bug sit beside modules for 2026 CVEs, which is what you expect from a scanner that bundles everything it can run. That supports the argument that old bugs are still in the toolkit. It does not show they were used in the intrusions recorded in the [ledger]({{< relref "/incidents" >}}): no incident entry names a CVE that was not days old at exploitation.
-
-Capability is inventory. The ledger records use.
-
-## Where these came from
-
-Each row is from the per-framework `source-code-signals.md` files in [ThreatDefence's agentic-attack-detections repository](https://github.com/ThreatDefence/agentic-attack-detections), which is MIT licensed. The file and line references in those files point back to the framework source. CVE publication dates were read from the CVE record for each identifier. Each row cites its source file; read that line before quoting it.
+Source: [ThreatDefence, agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) (MIT licence), per-framework `source-code-signals.md` files. CVE publication dates are from the CVE record for each identifier.

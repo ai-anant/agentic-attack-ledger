@@ -3,9 +3,7 @@ title: "Mitigations"
 description: "What the ledger's evidence implies for defender priorities: most entry vectors are not CVEs, so the work is exposure and hygiene."
 ---
 
-Most entries that describe an entry vector did not need a new CVE, an exploit chain or an AI detector. They used a secret that was already public, a credential that was valid, an internet-facing server that did not have to be there, or an update channel someone else could write to. The CVE entries describe bugs that were days old.
-
-Patching still matters, especially on internet-facing services, and so do logging and detection. Most entries here turned on neither. They turned on surface that could have been removed or narrowed earlier.
+Most entries that describe an entry vector did not need a new CVE, an exploit chain or an AI detector. They used a secret that was already public, a credential that was valid, an internet-facing server that did not have to be there, or an update channel someone else could write to.
 
 ## What the pattern suggests
 
@@ -15,6 +13,4 @@ Patching still matters, especially on internet-facing services, and so do loggin
 - **Control the update path.** The [DEUTZ SerDia entry]({{< relref "/incidents/deutz-serdia-supply-chain" >}}) delivered credential stealers through the vendor's own updater. Integrity checking, pinned update sources and knowing which update servers can write to your fleet are hygiene work.
 - **Patch internet-facing software quickly, and check for persistence.** The [December ASP.NET and IIS CVEs]({{< relref "/incidents/microsoft-aspnet-iis-cves" >}}) were exploited within days. Microsoft's warning still applies: a patched service can hold attacker keys and credentials.
 
-## The general rule
-
-Most of what is recorded here is hygiene failure at higher speed. The defender's work that follows is reducing surface: fewer exposed services, fewer secrets in reach, fewer standing credentials. The [Attack Surface Reduction Manifesto](https://reducetheattacksurface.com/) covers that practice by domain, and this ledger is the recent evidence for it.
+Most of what is recorded here is hygiene failure at higher speed, so the work that follows is reducing surface. The [Attack Surface Reduction Manifesto](https://reducetheattacksurface.com/) covers that practice by domain.

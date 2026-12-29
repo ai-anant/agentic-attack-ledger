@@ -17,10 +17,6 @@ An autonomous framework is a speed multiplier. It does not make an old bug new. 
 - **No new CWE.** Every weakness mapped is an existing CWE identifier: path equivalence, code injection, unrestricted upload, server-side request forgery, insufficiently protected credentials, hard-coded credentials, download without an integrity check, information exposure. Where the record does not describe the mechanism, the CWE is left empty.
 - **The ancient bucket is empty.** The CVEs named here were days old at exploitation. The government advisories describe weakness classes and name no CVEs at all.
 
-## Zero-days
-
-The question I wanted the catalogue to answer: how many zero-days have ARTEX and similar tools used? On the public record, zero. If one appears, it will most likely fit an existing CWE class; the class is usually already described and the code had not been read. That is a review capacity problem.
-
 ## How to read an entry
 
 Each entry lists the entry vector, the weakness, the CVE and its age where one exists, the CWE class, whether a zero-day was reported, the outcome and the sources. Where the public record is silent, the field says not recorded or none named.
