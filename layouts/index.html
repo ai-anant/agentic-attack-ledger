@@ -1,0 +1,30 @@
+{{ define "main" }}
+{{- $inc := (where site.RegularPages "Section" "incidents").ByDate.Reverse -}}
+{{- $total := len $inc -}}
+<section class="lede">
+  <p class="kicker">Agentic offensive frameworks, itemised</p>
+  <h1>{{ .Title }}</h1>
+  <p class="standfirst">{{ site.Params.tagline }}</p>
+  <div class="prose">{{ .Content }}</div>
+</section>
+
+<section class="stats" aria-label="Catalogue summary">
+  <p class="stats-head"><strong>{{ $total }}</strong> incidents in the ledger, classified by what was exploited</p>
+  <ul class="bucket-row">
+    {{- range slice "new-cve" "recent" "ancient" "not-a-cve" "undisclosed" }}
+      {{- $k := . }}
+      {{- $n := 0 }}
+      {{- range $inc }}{{ if eq .Params.vuln_age $k }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+    <li class="bucket-stat bucket-{{ $k }}"><span class="bucket-num">{{ $n }}</span><span class="bucket-name">{{ partial "age-label.html" $k }}</span></li>
+    {{- end }}
+  </ul>
+</section>
+
+<section class="latest">
+  <div class="section-head">
+    <h2>Recent entries</h2>
+    <a class="more" href="{{ (site.GetPage "/incidents").RelPermalink }}">Full ledger →</a>
+  </div>
+  {{ partial "ledger-table.html" (dict "pages" (first 8 $inc) "caption" "Eight most recent entries") }}
+</section>
+{{ end }}

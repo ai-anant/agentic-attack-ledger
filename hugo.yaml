@@ -1,0 +1,27 @@
+baseURL: "https://ai-anant.github.io/agentic-attack-ledger/"
+title: "Agentic Attack Ledger"
+locale: "en"
+defaultContentLanguage: "en"
+enableRobotsTXT: true
+disableKinds: ["taxonomy", "term"]
+
+params:
+  description: "A catalogue of ARTEX and similar AI-agent framework intrusions, classified by what was exploited and how old it was."
+  tagline: "What AI-agent intrusions actually exploited"
+  author: "Anant Shrivastava"
+  repo: "https://github.com/ai-anant/agentic-attack-ledger"
+
+menu:
+  main:
+    - name: "Ledger"
+      pageRef: "/incidents"
+      weight: 10
+    - name: "Method"
+      pageRef: "/method"
+      weight: 20
+    - name: "Advisories"
+      pageRef: "/advisories"
+      weight: 30
+    - name: "About"
+      pageRef: "/about"
+      weight: 40

@@ -1,0 +1,2 @@
+{{- $m := dict "credential" "Credential" "web-app" "Web application" "cloud-identity" "Cloud identity" "network-service" "Network service" "supply-chain" "Supply chain" "operator-exposure" "Operator exposure" "undisclosed" "Undisclosed" -}}
+{{- index $m . | default . -}}

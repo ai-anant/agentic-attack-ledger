@@ -1,0 +1,72 @@
+{{ define "main" }}
+{{- $pages := .Pages.ByDate.Reverse -}}
+{{- $total := len $pages -}}
+<header class="page-head">
+  <p class="kicker">Catalogue</p>
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</header>
+
+<section class="stats" aria-label="Age summary">
+  <p class="stats-head"><strong>{{ $total }}</strong> entries. Age of what was exploited:</p>
+  <ul class="bucket-row">
+    {{- range slice "new-cve" "recent" "ancient" "not-a-cve" "undisclosed" }}
+      {{- $k := . }}
+      {{- $n := 0 }}
+      {{- range $pages }}{{ if eq .Params.vuln_age $k }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+    <li class="bucket-stat bucket-{{ $k }}"><span class="bucket-num">{{ $n }}</span><span class="bucket-name">{{ partial "age-label.html" $k }}</span></li>
+    {{- end }}
+  </ul>
+</section>
+
+<div class="filters" data-ledger>
+  <div class="filter-row">
+    <span class="filter-label" id="lbl-age">Age</span>
+    <div class="chips" role="group" aria-labelledby="lbl-age">
+    {{- range slice "new-cve" "recent" "ancient" "not-a-cve" "undisclosed" }}
+      {{- $k := . }}
+      {{- $n := 0 }}
+      {{- range $pages }}{{ if eq .Params.vuln_age $k }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+      {{- if gt $n 0 }}
+      <button type="button" class="chip" data-facet="age" data-value="{{ $k }}" aria-pressed="false">{{ partial "age-label.html" $k }} <span class="chip-n">{{ $n }}</span></button>
+      {{- end }}
+    {{- end }}
+    </div>
+  </div>
+  <div class="filter-row">
+    <span class="filter-label" id="lbl-class">Exploit class</span>
+    <div class="chips" role="group" aria-labelledby="lbl-class">
+    {{- range slice "credential" "web-app" "cloud-identity" "network-service" "supply-chain" "operator-exposure" "undisclosed" }}
+      {{- $k := . }}
+      {{- $n := 0 }}
+      {{- range $pages }}{{ if eq .Params.exploit_class $k }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+      {{- if gt $n 0 }}
+      <button type="button" class="chip" data-facet="class" data-value="{{ $k }}" aria-pressed="false">{{ partial "class-label.html" $k }} <span class="chip-n">{{ $n }}</span></button>
+      {{- end }}
+    {{- end }}
+    </div>
+  </div>
+  <div class="filter-row">
+    <span class="filter-label" id="lbl-fw">Framework</span>
+    <div class="chips" role="group" aria-labelledby="lbl-fw">
+    {{- $fw := slice }}
+    {{- range $pages }}{{ range .Params.frameworks }}{{ $fw = $fw | append . }}{{ end }}{{ end }}
+    {{- range sort (uniq $fw) }}
+      {{- $k := . }}
+      {{- $n := 0 }}
+      {{- range $pages }}{{ if in .Params.frameworks $k }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+      <button type="button" class="chip" data-facet="framework" data-value="{{ $k | urlize }}" aria-pressed="false">{{ $k }} <span class="chip-n">{{ $n }}</span></button>
+    {{- end }}
+    </div>
+  </div>
+  <div class="filter-row filter-search">
+    <label class="filter-label" for="ledger-search">Search</label>
+    <input type="search" id="ledger-search" name="q" placeholder="actor, weakness, sector…" autocomplete="off">
+    <button type="button" class="chip chip-reset" data-reset hidden>Clear filters</button>
+  </div>
+  <p class="showing" aria-live="polite">Showing <span data-shown>{{ $total }}</span> of {{ $total }} entries</p>
+</div>
+
+{{ partial "ledger-table.html" (dict "pages" $pages "caption" "Every catalogued incident, newest first" "filtered" true) }}
+<p class="empty" data-empty hidden>No entries match those filters. <button type="button" class="chip chip-reset" data-reset>Clear filters</button></p>
+{{ end }}

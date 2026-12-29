@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Agentic Attack Ledger">
+  <rect width="32" height="32" rx="5" fill="#16191d"/>
+  <path d="M8 10h16M8 16h16M8 22h10" stroke="#fbfaf7" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="23" cy="22" r="2.6" fill="#b3261e"/>
+</svg>

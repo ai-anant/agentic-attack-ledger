@@ -1,0 +1,48 @@
+{{ define "main" }}
+{{- if eq .Section "incidents" }}
+<article class="incident">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ (site.GetPage "/incidents").RelPermalink }}">Ledger</a> <span aria-hidden="true">/</span> <span>{{ .Title }}</span></nav>
+  <header class="incident-head">
+    <h1>{{ .Title }}</h1>
+    <p class="standfirst">{{ .Params.standfirst }}</p>
+    <p class="tag-row">
+      <span class="badge bucket-{{ .Params.vuln_age }}">{{ partial "age-label.html" .Params.vuln_age }}</span>
+      <span class="tag">{{ partial "class-label.html" .Params.exploit_class }}</span>
+      {{- range .Params.frameworks }}
+      <span class="tag">{{ . }}</span>
+      {{- end }}
+    </p>
+  </header>
+
+  <dl class="spec">
+    <div><dt>Actor</dt><dd>{{ .Params.actor }}</dd></div>
+    <div><dt>First seen</dt><dd>{{ .Params.first_seen }}</dd></div>
+    <div><dt>Target</dt><dd>{{ .Params.target }}</dd></div>
+    <div><dt>Sector</dt><dd>{{ .Params.sector }}</dd></div>
+    <div class="spec-wide"><dt>What was exploited</dt><dd>{{ .Params.weakness }}</dd></div>
+    <div><dt>CVEs</dt><dd>{{ if .Params.cves }}{{ range $i, $c := .Params.cves }}{{ if $i }}, {{ end }}<code>{{ $c }}</code>{{ end }}{{ else }}None named{{ end }}</dd></div>
+    <div class="spec-wide"><dt>Age bucket</dt><dd><span class="bucket-text bucket-{{ .Params.vuln_age }}">{{ partial "age-label.html" .Params.vuln_age }}</span>{{ with .Params.vuln_age_note }}. <span class="note">{{ . }}</span>{{ end }}</dd></div>
+    <div class="spec-wide"><dt>Outcome</dt><dd>{{ .Params.outcome }}</dd></div>
+  </dl>
+
+  <div class="prose">
+    {{ .Content }}
+  </div>
+
+  <section class="sources">
+    <h2>Sources</h2>
+    <ol>
+      {{- range .Params.sources }}
+      <li><a href="{{ .url }}" rel="nofollow noopener">{{ .name }}</a></li>
+      {{- end }}
+    </ol>
+  </section>
+</article>
+{{- else }}
+<article class="prose page">
+  <p class="kicker">{{ site.Title }}</p>
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</article>
+{{- end }}
+{{ end }}

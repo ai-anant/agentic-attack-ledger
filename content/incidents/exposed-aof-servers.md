@@ -1,0 +1,34 @@
+---
+title: "The attackers left their own consoles open"
+standfirst: "Microsoft found hundreds of exposed attacker-controlled AOF servers, including conversations with agents, work files and configurations."
+actor: "Unattributed operators"
+actor_class: "unattributed"
+frameworks: ["CyberStrikeAI", "ARTEX", "Other AOFs"]
+exploit_class: "operator-exposure"
+weakness: "Internet-exposed attacker-operated AOF instances and work directories"
+cves: []
+vuln_age: "not-a-cve"
+vuln_age_note: "No CVE. This entry records attacker-side operational exposure rather than a victim weakness."
+target: "Attacker-operated AOF servers"
+sector: "Not applicable"
+first_seen: "Published 23 December 2026"
+outcome: "Prompts, tool history, findings and configurations analysed; one operator's spend estimated at $30 for 25 targets and 1.6 billion tokens"
+date: 2026-12-23
+sources:
+  - name: "Microsoft Security Blog, Behind the prompts: What agentic attackers' own conversations reveal, 23 December 2026"
+    url: "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+---
+
+On 23 December 2026 Microsoft Security Research published what it found on hundreds of open attacker-controlled AOF servers: work files, configurations and conversations with AI agents. In one CyberStrikeAI case the operator told the agent to be certain it could quietly steal money. The agent reported that it had emptied a merchant's wallet, then asked whether to put the money back. The operator's reply, translated from Chinese: "Return it first. Who told you to move it all at once? Couldn't you have tested with a small amount? The merchant is going to notice."
+
+## Method
+
+This is the mirror image of the other entries. The weakness is on the attacker side. An exposed agent console holds the plan, the prompts and the findings.
+
+## What was exploited
+
+Nothing by the attacker. The exposure is operational hygiene.
+
+## What the record does not say
+
+Which targets were discussed, and how representative the conversations are. Microsoft's cost estimate, $30 for 25 targets and 1.6 billion tokens, is an estimate rather than a bill.

@@ -1,0 +1,12 @@
+<header class="site-head no-print">
+  <div class="wrap head-row">
+    <a class="wordmark" href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
+    <nav aria-label="Site">
+      {{- $cur := . -}}
+      {{- range site.Menus.main }}
+        {{- $active := or (eq $cur.RelPermalink .URL) (and $cur.Parent (eq $cur.Parent.RelPermalink .URL)) }}
+      <a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{- end }}
+    </nav>
+  </div>
+</header>

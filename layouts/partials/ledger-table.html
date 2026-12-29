@@ -1,0 +1,30 @@
+{{- $pages := .pages -}}
+{{- $filtered := .filtered | default false -}}
+<div class="table-scroll">
+<table class="ledger">
+  <caption class="sr-only">{{ .caption | default "Catalogued incidents" }}</caption>
+  <thead>
+    <tr>
+      <th scope="col">Incident</th>
+      <th scope="col" class="col-actor">Actor</th>
+      <th scope="col" class="col-fw">Framework</th>
+      <th scope="col" class="col-seen">First seen</th>
+      <th scope="col" class="col-weak">What was exploited</th>
+      <th scope="col">Age</th>
+    </tr>
+  </thead>
+  <tbody>
+  {{- range $pages }}
+    {{- $age := .Params.vuln_age -}}
+    <tr{{ if $filtered }} data-age="{{ $age }}" data-class="{{ .Params.exploit_class }}" data-frameworks="{{ range .Params.frameworks }}{{ . | urlize }} {{ end }}" data-search="{{ lower (printf "%s %s %s %s %s %s" .Title .Params.actor (delimit .Params.frameworks " ") .Params.weakness .Params.target .Params.sector) }}"{{ end }}>
+      <td class="cell-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></td>
+      <td class="col-actor">{{ .Params.actor }}</td>
+      <td class="col-fw">{{ delimit .Params.frameworks ", " }}</td>
+      <td class="col-seen">{{ .Params.first_seen }}</td>
+      <td class="cell-weak">{{ .Params.weakness }}</td>
+      <td class="cell-age"><span class="badge bucket-{{ $age }}">{{ partial "age-label.html" $age }}</span></td>
+    </tr>
+  {{- end }}
+  </tbody>
+</table>
+</div>
