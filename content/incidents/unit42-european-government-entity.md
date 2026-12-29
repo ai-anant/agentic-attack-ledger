@@ -4,15 +4,15 @@ standfirst: "An October intrusion at a European government entity started with o
 actor: "Unattributed"
 actor_class: "unattributed"
 frameworks: ["ARTEX"]
-exploit_class: "web-app"
 weakness: "Unnamed exploit against an internet-facing web server"
-cves: []
-vuln_age: "undisclosed"
-vuln_age_note: "Unit 42 has not named the exploited software or CVE in the public summary."
+vector: "software-vulnerability-unnamed"
+zero_day: false
+cwe: []
 target: "European government entity"
 sector: "Government"
 first_seen: "October 2026 (reported 30 November 2026)"
 outcome: "Credentials for more than 160 government users and an authentication database holding password hashes and two-factor seeds"
+class_note: "One exploit against an internet-facing web server. The software and CVE are not named in the public summary."
 date: 2026-10-01
 sources:
   - name: "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, summarising Palo Alto Networks Unit 42, 30 November 2026"

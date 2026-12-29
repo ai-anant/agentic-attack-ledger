@@ -4,15 +4,15 @@ standfirst: "Google TAG described exploit_agent, which compares web application 
 actor: "Unattributed (Cairn)"
 actor_class: "unattributed"
 frameworks: ["Cairn", "exploit_agent"]
-exploit_class: "web-app"
 weakness: "N-day exploitation from source or patch differences"
-cves: []
-vuln_age: "undisclosed"
-vuln_age_note: "No CVE named. Google describes patch-diff exploitation, which implies recently fixed code, but does not attach a CVE."
+vector: "software-vulnerability-unnamed"
+zero_day: false
+cwe: []
 target: "A US aerospace target (Cairn); web applications generally (exploit_agent)"
 sector: "Aerospace and defence"
 first_seen: "Reported 16 November 2026"
 outcome: "Described as an inflection point; no victim losses published"
+class_note: "Patch-diff (n-day) exploitation of a web application. No CVE named; no zero-day reported."
 date: 2026-11-16
 sources:
   - name: "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, summarising Google Threat Intelligence Group, 16 November 2026"

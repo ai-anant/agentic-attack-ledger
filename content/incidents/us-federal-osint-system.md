@@ -4,15 +4,15 @@ standfirst: "The New York Times reported that an unclassified OSINT system used 
 actor: "China-linked actors (as reported)"
 actor_class: "state"
 frameworks: ["ARTEX"]
-exploit_class: "undisclosed"
 weakness: "Not disclosed in public reporting"
-cves: []
-vuln_age: "undisclosed"
-vuln_age_note: "No CVE or weakness is named in the reporting summarised here."
+vector: "not-recorded"
+zero_day: false
+cwe: []
 target: "An unclassified open-source intelligence system used by the CIA, NGA and ODNI"
 sector: "Government"
 first_seen: "Reported 24 November to 4 December 2026"
 outcome: "Officials said classified information was not compromised"
+class_note: "The reporting summarised here gives no entry vector. No zero-day has been reported."
 date: 2026-11-24
 sources:
   - name: "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, relaying The New York Times, TechRadar and The Next Web"

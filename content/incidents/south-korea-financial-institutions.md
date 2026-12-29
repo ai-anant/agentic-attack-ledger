@@ -4,15 +4,15 @@ standfirst: "Within weeks of ARTEX's July 2026 release, intruders used it agains
 actor: "Unattributed"
 actor_class: "unattributed"
 frameworks: ["ARTEX"]
-exploit_class: "undisclosed"
 weakness: "Not disclosed in public reporting"
-cves: []
-vuln_age: "undisclosed"
-vuln_age_note: "Public summaries do not name the weaknesses or CVEs used."
+vector: "not-recorded"
+zero_day: false
+cwe: []
 target: "South Korean financial institutions"
 sector: "Financial services"
 first_seen: "July–August 2026"
 outcome: "Intrusions reported; scope and losses not public"
+class_note: "Public reporting gives no entry vector. No zero-day has been reported."
 date: 2026-07-28
 sources:
   - name: "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026"

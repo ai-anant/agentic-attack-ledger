@@ -10,23 +10,26 @@
   var search = document.getElementById("ledger-search");
   var shown = root.querySelector("[data-shown]");
   var empty = document.querySelector("[data-empty]");
-  var facets = ["age", "class", "framework"];
-  var state = { age: [], class: [], framework: [], q: "" };
+  var facets = ["vector", "cve_age", "framework"];
+  var state = { vector: [], cve_age: [], framework: [], q: "" };
 
   function tokens(row) {
     return (row.getAttribute("data-frameworks") || "").split(/\s+/).filter(Boolean);
   }
 
+  function attrName(facet) {
+    return "data-" + facet.replace("_", "");
+  }
+
   function has(row, facet) {
     var picked = state[facet];
     if (!picked.length) return true;
-    if (facet === "age") return picked.indexOf(row.getAttribute("data-age")) !== -1;
-    if (facet === "class") return picked.indexOf(row.getAttribute("data-class")) !== -1;
     if (facet === "framework") {
       var t = tokens(row);
       return picked.some(function (v) { return t.indexOf(v) !== -1; });
     }
-    return true;
+    var val = row.getAttribute(attrName(facet));
+    return picked.indexOf(val) !== -1;
   }
 
   function matches(row, skip) {
@@ -55,9 +58,8 @@
       rows.forEach(function (row) {
         if (!matches(row, facet)) return;
         var hit = false;
-        if (facet === "age") hit = row.getAttribute("data-age") === value;
-        else if (facet === "class") hit = row.getAttribute("data-class") === value;
-        else if (facet === "framework") hit = tokens(row).indexOf(value) !== -1;
+        if (facet === "framework") hit = tokens(row).indexOf(value) !== -1;
+        else hit = row.getAttribute(attrName(facet)) === value;
         if (hit) count += 1;
       });
       var badge = chip.querySelector(".chip-n");
@@ -65,7 +67,7 @@
       chip.setAttribute("aria-pressed", state[facet].indexOf(value) !== -1 ? "true" : "false");
     });
 
-    var active = state.age.length + state.class.length + state.framework.length > 0 || state.q !== "";
+    var active = state.vector.length + state.cve_age.length + state.framework.length > 0 || state.q !== "";
     resets.forEach(function (b) { b.hidden = !active; });
   }
 
@@ -83,8 +85,8 @@
 
   resets.forEach(function (button) {
     button.addEventListener("click", function () {
-      state.age = [];
-      state.class = [];
+      state.vector = [];
+      state.cve_age = [];
       state.framework = [];
       state.q = "";
       if (search) search.value = "";

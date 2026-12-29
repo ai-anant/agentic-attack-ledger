@@ -1,2 +1,2 @@
-{{- $m := dict "new-cve" "New CVE" "recent" "Recent, under 6 months" "ancient" "Ancient, over 6 months" "not-a-cve" "No CVE" "undisclosed" "Undisclosed" -}}
+{{- $m := dict "new-cve" "New CVE, 30 days or less" "recent" "Recent, under 6 months" "ancient" "Ancient, over 6 months" -}}
 {{- index $m . | default . -}}

@@ -12,3 +12,5 @@
 | 8 | `tools/audit.py` and `tools/check_site.py` gate every build | settled | Bucket/CVE-date consistency and link/orphan checks must run on the publish path. |
 | 9 | GPL-3.0 licence | settled | Standing preference; not MIT. |
 | 10 | Invite `anantshri` as collaborator (push) after publishing | open | Grant is an invitation the user must accept. |
+| 11 | Replace `exploit_class` + `vuln_age` with `vector` + `cve_age`; add `zero_day` and `cwe` | settled | User feedback: "undisclosed CVE" conflated misconfiguration with missing evidence. One entry vector per incident, CVE age only for named CVEs, explicit zero-day and CWE fields. |
+| 12 | No ATT&CK mapping for now | settled | Entry vector and CWE answer the zero-day and fundamentals question; ATT&CK adds labour without new signal. Revisit if a question needs it. |

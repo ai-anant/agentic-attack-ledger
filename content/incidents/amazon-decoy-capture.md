@@ -4,15 +4,15 @@ standfirst: "Amazon Threat Intelligence ran decoys imitating AI model APIs and c
 actor: "Unattributed criminals"
 actor_class: "criminal"
 frameworks: ["ARTEX"]
-exploit_class: "credential"
 weakness: "Exposed AI gateway keys, and identity checks at crypto exchanges bypassed with deepfake video"
-cves: []
-vuln_age: "not-a-cve"
-vuln_age_note: "No CVE. Exposed API keys and weak identity verification are configuration and process failures."
+vector: "exposed-secret"
+zero_day: false
+cwe: ["CWE-522"]
 target: "AI gateways with exposed keys; two crypto exchanges' identity checks"
 sector: "Technology, financial services"
 first_seen: "3 October to 5 November 2026"
 outcome: "Decoys received full agent context; one campaign stole AI provider keys, another attempted exchange identity checks with deepfake video"
+class_note: "Exposed AI gateway keys and weak identity checks. No software vulnerability was needed."
 date: 2026-10-03
 sources:
   - name: "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, summarising Amazon Threat Intelligence, 13 November 2026"

@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Pre-build audit for the ledger.
 
-Checks every incident file's front matter, validates the age bucket against the
-CVE publication date, validates prose rules, and writes static/data/incidents.json.
-Exits non-zero on the first category of failure found so a bad build never ships.
+Checks every incident file's front matter, validates the entry-vector class against
+the CVE data that backs it, validates CWE identifiers against the known set, checks
+prose rules, and writes static/data/incidents.json. Exits non-zero on the first
+category of failure found so a bad build never ships.
 """
 
 from __future__ import annotations
@@ -19,17 +20,30 @@ INCIDENTS = ROOT / "content" / "incidents"
 CONTENT = ROOT / "content"
 
 REQUIRED = [
-    "title", "standfirst", "actor", "actor_class", "frameworks", "exploit_class",
-    "weakness", "cves", "vuln_age", "vuln_age_note", "target", "sector",
-    "first_seen", "outcome", "date", "sources",
+    "title", "standfirst", "actor", "actor_class", "frameworks", "weakness",
+    "vector", "zero_day", "cwe", "target", "sector", "first_seen", "outcome",
+    "class_note", "date", "sources",
 ]
 ACTOR_CLASSES = {"state", "criminal", "unattributed"}
-EXPLOIT_CLASSES = {
-    "credential", "web-app", "cloud-identity", "network-service",
-    "supply-chain", "operator-exposure", "undisclosed",
-}
-AGE_BUCKETS = ["new-cve", "recent", "ancient", "not-a-cve", "undisclosed"]
+VECTOR_CLASSES = [
+    "cve", "exposed-secret", "valid-credential", "application-flaw",
+    "software-vulnerability-unnamed", "supply-chain", "operator-exposure",
+    "not-recorded",
+]
+CVE_AGE_BUCKETS = ["new-cve", "recent", "ancient"]
 CVE_RE = re.compile(r"^CVE-\d{4}-\d{4,}$")
+CWE_RE = re.compile(r"^CWE-\d+$")
+
+CWE_NAMES = {
+    "CWE-41": "Improper Resolution of Path Equivalence",
+    "CWE-94": "Improper Control of Generation of Code (Code Injection)",
+    "CWE-200": "Exposure of Sensitive Information to an Unauthorized Actor",
+    "CWE-434": "Unrestricted Upload of File with Dangerous Type",
+    "CWE-494": "Download of Code Without Integrity Check",
+    "CWE-522": "Insufficiently Protected Credentials",
+    "CWE-798": "Use of Hard-coded Credentials",
+    "CWE-918": "Server-Side Request Forgery (SSRF)",
+}
 
 BANNED = [
     r"\bdelve\b", r"\bleverage\b", r"\blandscape\b", r"\bthrilled\b",
@@ -80,8 +94,7 @@ def audit() -> int:
 
     errors: list[str] = []
     records: list[dict] = []
-    files = sorted(INCIDENTS.glob("*.md"))
-    files = [p for p in files if p.name != "_index.md"]
+    files = sorted(p for p in INCIDENTS.glob("*.md") if p.name != "_index.md")
     if not files:
         print("audit: no incident files found", file=sys.stderr)
         return 1
@@ -100,21 +113,36 @@ def audit() -> int:
 
         slug = path.stem
         title = str(data.get("title", ""))
-        summary = str(data.get("standfirst", ""))
-        if not (40 <= len(summary) <= 240):
-            errors.append(f"{label}: standfirst length {len(summary)} outside 40-240 chars")
+        standfirst = str(data.get("standfirst", ""))
+        if not (40 <= len(standfirst) <= 250):
+            errors.append(f"{label}: standfirst length {len(standfirst)} outside 40-250 chars")
         frameworks = data.get("frameworks") or []
         if not isinstance(frameworks, list) or not frameworks or not all(isinstance(f, str) and f.strip() for f in frameworks):
             errors.append(f"{label}: frameworks must be a non-empty list of strings")
         actor_class = data.get("actor_class")
         if actor_class not in ACTOR_CLASSES:
             errors.append(f"{label}: actor_class {actor_class!r} not in {sorted(ACTOR_CLASSES)}")
-        exploit_class = data.get("exploit_class")
-        if exploit_class not in EXPLOIT_CLASSES:
-            errors.append(f"{label}: exploit_class {exploit_class!r} not in {sorted(EXPLOIT_CLASSES)}")
-        age = data.get("vuln_age")
-        if age not in AGE_BUCKETS:
-            errors.append(f"{label}: vuln_age {age!r} not in {AGE_BUCKETS}")
+        vector = data.get("vector")
+        if vector not in VECTOR_CLASSES:
+            errors.append(f"{label}: vector {vector!r} not in {VECTOR_CLASSES}")
+        zero_day = data.get("zero_day")
+        if not isinstance(zero_day, bool):
+            errors.append(f"{label}: zero_day must be true or false, got {zero_day!r}")
+
+        cwe = data.get("cwe")
+        if cwe is None:
+            cwe = []
+            errors.append(f"{label}: cwe field missing (use [] when none)")
+        if not isinstance(cwe, list):
+            errors.append(f"{label}: cwe must be a list")
+            cwe = []
+        for item in cwe:
+            if not isinstance(item, str) or not CWE_RE.match(item):
+                errors.append(f"{label}: bad CWE id {item!r}")
+            elif item not in CWE_NAMES:
+                errors.append(f"{label}: CWE {item} not in the known map in tools/audit.py")
+        if cwe != sorted(set(cwe)):
+            errors.append(f"{label}: cwe must be sorted and unique")
 
         cves = data.get("cves") or []
         if not isinstance(cves, list):
@@ -132,12 +160,17 @@ def audit() -> int:
             errors.append(f"{label}: {exc}")
             obs = None
 
-        if age in {"new-cve", "recent", "ancient"}:
+        cve_age = data.get("cve_age")
+        if vector == "cve":
             if not cves:
-                errors.append(f"{label}: bucket {age!r} requires at least one CVE")
+                errors.append(f"{label}: vector 'cve' requires at least one CVE id")
+            if cve_age not in CVE_AGE_BUCKETS:
+                errors.append(f"{label}: vector 'cve' requires cve_age in {CVE_AGE_BUCKETS}")
+            if zero_day:
+                errors.append(f"{label}: zero_day true conflicts with a published CVE")
             pub_raw = data.get("cve_published")
             if pub_raw is None:
-                errors.append(f"{label}: bucket {age!r} requires cve_published")
+                errors.append(f"{label}: vector 'cve' requires cve_published")
             elif obs is not None:
                 try:
                     pub = as_date(pub_raw, path, "cve_published")
@@ -149,15 +182,26 @@ def audit() -> int:
                         errors.append(f"{label}: date {obs} is before cve_published {pub}")
                     else:
                         expected = "new-cve" if days <= 30 else ("recent" if days <= 183 else "ancient")
-                        if expected != age:
+                        if expected != cve_age:
                             errors.append(
-                                f"{label}: vuln_age {age!r} but {days} days after CVE publication implies {expected!r}"
+                                f"{label}: cve_age {cve_age!r} but {days} days after CVE publication implies {expected!r}"
                             )
         else:
             if cves:
-                errors.append(f"{label}: bucket {age!r} must not list CVEs")
+                errors.append(f"{label}: vector {vector!r} must not list CVEs")
+            if cve_age is not None:
+                errors.append(f"{label}: vector {vector!r} must not set cve_age")
             if data.get("cve_published") is not None:
-                errors.append(f"{label}: bucket {age!r} must not set cve_published")
+                errors.append(f"{label}: vector {vector!r} must not set cve_published")
+            if zero_day and vector != "cve":
+                errors.append(f"{label}: zero_day true needs a cve mapping or a dedicated class")
+
+        if vector == "not-recorded" and cwe:
+            errors.append(f"{label}: vector 'not-recorded' cannot carry a CWE")
+
+        note = str(data.get("class_note", ""))
+        if len(note) < 20:
+            errors.append(f"{label}: class_note too short ({len(note)} chars)")
 
         sources = data.get("sources") or []
         if not isinstance(sources, list) or not sources:
@@ -175,7 +219,7 @@ def audit() -> int:
         if len(body.strip()) < 450:
             errors.append(f"{label}: body shorter than 450 characters")
         check_prose(body, label, errors)
-        check_prose("\n".join([title, summary, str(data.get("weakness", "")), str(data.get("vuln_age_note", ""))]), label, errors)
+        check_prose("\n".join([title, standfirst, str(data.get("weakness", "")), note]), label, errors)
 
         cve_pub = data.get("cve_published")
         if isinstance(cve_pub, (dt.date, dt.datetime)):
@@ -185,16 +229,18 @@ def audit() -> int:
             "slug": slug,
             "url": f"/incidents/{slug}/",
             "title": title,
-            "standfirst": summary,
+            "standfirst": standfirst,
             "actor": data.get("actor"),
             "actor_class": actor_class,
             "frameworks": frameworks,
-            "exploit_class": exploit_class,
             "weakness": data.get("weakness"),
+            "vector": vector,
+            "cve_age": cve_age,
+            "zero_day": zero_day,
+            "cwe": [{"id": c, "name": CWE_NAMES[c]} for c in cwe if c in CWE_NAMES],
             "cves": cves,
             "cve_published": cve_pub,
-            "vuln_age": age,
-            "vuln_age_note": data.get("vuln_age_note"),
+            "class_note": note,
             "target": data.get("target"),
             "sector": data.get("sector"),
             "first_seen": data.get("first_seen"),
@@ -209,14 +255,15 @@ def audit() -> int:
         if page.exists():
             check_prose(page.read_text(encoding="utf-8"), page.relative_to(ROOT).as_posix(), errors)
 
-    # partition check: each single-valued facet must sum to the total
-    age_counts = {k: sum(1 for r in records if r["vuln_age"] == k) for k in AGE_BUCKETS}
-    class_counts = {k: sum(1 for r in records if r["exploit_class"] == k) for k in sorted(EXPLOIT_CLASSES)}
     total = len(records)
-    if sum(age_counts.values()) != total:
-        errors.append(f"partition: age buckets sum to {sum(age_counts.values())}, expected {total}")
-    if sum(class_counts.values()) != total:
-        errors.append(f"partition: exploit classes sum to {sum(class_counts.values())}, expected {total}")
+    vector_counts = {k: sum(1 for r in records if r["vector"] == k) for k in VECTOR_CLASSES}
+    age_counts = {k: sum(1 for r in records if r["cve_age"] == k) for k in CVE_AGE_BUCKETS}
+    cwe_ids = sorted({c["id"] for r in records for c in r["cwe"]})
+    zero_days = sum(1 for r in records if r["zero_day"])
+    if sum(vector_counts.values()) != total:
+        errors.append(f"partition: vector classes sum to {sum(vector_counts.values())}, expected {total}")
+    if age_counts["new-cve"] + age_counts["recent"] + age_counts["ancient"] != vector_counts["cve"]:
+        errors.append("partition: cve_age counts do not sum to the number of cve entries")
 
     if errors:
         for e in errors:
@@ -230,14 +277,17 @@ def audit() -> int:
     out.write_text(json.dumps({
         "generated": "by tools/audit.py",
         "count": total,
-        "age_buckets": age_counts,
-        "exploit_classes": class_counts,
+        "zero_days_reported": zero_days,
+        "vector_classes": vector_counts,
+        "cve_age_buckets": age_counts,
+        "cwe_ids": cwe_ids,
         "incidents": records,
     }, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     print(f"audit ok: {total} incidents, {len(files)} files")
-    print("  age:   " + ", ".join(f"{k}={v}" for k, v in age_counts.items()))
-    print("  class: " + ", ".join(f"{k}={v}" for k, v in class_counts.items() if v))
+    print("  vector: " + ", ".join(f"{k}={v}" for k, v in vector_counts.items()))
+    print(f"  cve_age: {age_counts}; zero_days_reported={zero_days}")
+    print(f"  cwe: {len(cwe_ids)} distinct across {sum(1 for r in records if r['cwe'])} entries: {', '.join(cwe_ids)}")
     print(f"  wrote {out.relative_to(ROOT)}")
     return 0
 

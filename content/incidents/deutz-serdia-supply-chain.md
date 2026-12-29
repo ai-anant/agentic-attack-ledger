@@ -4,15 +4,15 @@ standfirst: "An AOF, potentially an ARTEX derivative, turned a compromised DEUTZ
 actor: "Unattributed"
 actor_class: "unattributed"
 frameworks: ["ARTEX derivative (suspected)"]
-exploit_class: "supply-chain"
 weakness: "Compromised software update server (deutz-diagnose.de)"
-cves: []
-vuln_age: "not-a-cve"
-vuln_age_note: "No CVE. The attackers wrote to an update channel that the installed software trusted."
+vector: "supply-chain"
+zero_day: false
+cwe: ["CWE-494"]
 target: "Users of DEUTZ SerDia engine diagnostic software"
 sector: "Manufacturing"
 first_seen: "2–3 December 2026"
 outcome: "Credential-stealing malware on over a thousand devices across hundreds of organisations"
+class_note: "A breached update server wrote to a channel the installed software trusted. No CVE involved."
 date: 2026-12-02
 sources:
   - name: "Microsoft Security Blog, Agentic offensive framework used in software supply chain attack affecting hundreds, 14 December 2026"

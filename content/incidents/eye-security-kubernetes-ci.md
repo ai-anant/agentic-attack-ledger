@@ -4,15 +4,15 @@ standfirst: "An incident response case with ARTEX agents in a Kubernetes and CI 
 actor: "Unattributed"
 actor_class: "unattributed"
 frameworks: ["ARTEX"]
-exploit_class: "undisclosed"
 weakness: "Not disclosed in the public summary"
-cves: []
-vuln_age: "undisclosed"
-vuln_age_note: "No weakness named. The report focuses on agent behaviour after access."
+vector: "not-recorded"
+zero_day: false
+cwe: []
 target: "An unnamed organisation's Kubernetes and CI environment"
 sector: "Not named in the public summary"
 first_seen: "Reported 12 November 2026"
 outcome: "Scraping peaked above 9,000 requests per minute, later routed through a pool of more than 17,000 residential proxies"
+class_note: "No entry vector described. The report covers agent behaviour after access. No zero-day has been reported."
 date: 2026-11-12
 sources:
   - name: "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, summarising Eye Security, 12 November 2026"

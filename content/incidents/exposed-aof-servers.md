@@ -4,15 +4,15 @@ standfirst: "Microsoft found hundreds of exposed attacker-controlled AOF servers
 actor: "Unattributed operators"
 actor_class: "unattributed"
 frameworks: ["CyberStrikeAI", "ARTEX", "Other AOFs"]
-exploit_class: "operator-exposure"
 weakness: "Internet-exposed attacker-operated AOF instances and work directories"
-cves: []
-vuln_age: "not-a-cve"
-vuln_age_note: "No CVE. This entry records attacker-side operational exposure rather than a victim weakness."
+vector: "operator-exposure"
+zero_day: false
+cwe: ["CWE-200"]
 target: "Attacker-operated AOF servers"
 sector: "Not applicable"
 first_seen: "Published 23 December 2026"
 outcome: "Prompts, tool history, findings and configurations analysed; one operator's spend estimated at $30 for 25 targets and 1.6 billion tokens"
+class_note: "Attacker-operated AOF consoles and work directories left exposed to the internet. Not a victim entry vector."
 date: 2026-12-23
 sources:
   - name: "Microsoft Security Blog, Behind the prompts: What agentic attackers' own conversations reveal, 23 December 2026"

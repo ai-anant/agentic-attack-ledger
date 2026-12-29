@@ -4,16 +4,18 @@ standfirst: "Microsoft observed ARTEX and other frameworks exploiting two critic
 actor: "Multiple actors, unattributed in this report"
 actor_class: "unattributed"
 frameworks: ["ARTEX", "Unspecified AOFs"]
-exploit_class: "web-app"
 weakness: "CVE-2026-105519 (IIS path-equivalence remote code execution) and CVE-2026-142748 (.NET Framework code injection)"
+vector: "cve"
+cve_age: "new-cve"
+zero_day: false
+cwe: ["CWE-41", "CWE-94"]
+target: "Internet-facing ASP.NET and IIS servers"
 cves: ["CVE-2026-105519", "CVE-2026-142748"]
 cve_published: 2026-12-08
-vuln_age: "new-cve"
-vuln_age_note: "CVE-2026-142748 was published on 8 December 2026 and CVE-2026-105519 on 10 December 2026; Microsoft reported exploitation in the days that followed."
-target: "Internet-facing ASP.NET and IIS servers"
 sector: "Cross-sector"
 first_seen: "December 2026"
 outcome: "Active exploitation tracked; Microsoft warns that patching alone may leave attacker access through stolen keys and credentials"
+class_note: "CVE-2026-142748 was published on 8 December 2026 and CVE-2026-105519 on 10 December 2026; Microsoft reported exploitation in the days that followed."
 date: 2026-12-08
 sources:
   - name: "Microsoft Security Blog, Beyond patching: Protecting your business against AI-enabled attacks like ARTEX, 11 December 2026"

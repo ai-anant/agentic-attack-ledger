@@ -6,8 +6,10 @@
     <h1>{{ .Title }}</h1>
     <p class="standfirst">{{ .Params.standfirst }}</p>
     <p class="tag-row">
-      <span class="badge bucket-{{ .Params.vuln_age }}">{{ partial "age-label.html" .Params.vuln_age }}</span>
-      <span class="tag">{{ partial "class-label.html" .Params.exploit_class }}</span>
+      <span class="badge vec-{{ .Params.vector }}">{{ partial "vector-label.html" .Params.vector }}</span>
+      {{- with .Params.cve_age }}
+      <span class="badge bucket-{{ . }}">{{ partial "age-label.html" . }}</span>
+      {{- end }}
       {{- range .Params.frameworks }}
       <span class="tag">{{ . }}</span>
       {{- end }}
@@ -20,8 +22,10 @@
     <div><dt>Target</dt><dd>{{ .Params.target }}</dd></div>
     <div><dt>Sector</dt><dd>{{ .Params.sector }}</dd></div>
     <div class="spec-wide"><dt>What was exploited</dt><dd>{{ .Params.weakness }}</dd></div>
+    <div class="spec-wide"><dt>Entry vector</dt><dd><span class="badge vec-{{ .Params.vector }}">{{ partial "vector-label.html" .Params.vector }}</span>. <span class="note">{{ .Params.class_note }}</span></dd></div>
     <div><dt>CVEs</dt><dd>{{ if .Params.cves }}{{ range $i, $c := .Params.cves }}{{ if $i }}, {{ end }}<code>{{ $c }}</code>{{ end }}{{ else }}None named{{ end }}</dd></div>
-    <div class="spec-wide"><dt>Age bucket</dt><dd><span class="bucket-text bucket-{{ .Params.vuln_age }}">{{ partial "age-label.html" .Params.vuln_age }}</span>{{ with .Params.vuln_age_note }}. <span class="note">{{ . }}</span>{{ end }}</dd></div>
+    <div><dt>Zero-day</dt><dd>{{ if .Params.zero_day }}Reported{{ else }}None reported{{ end }}</dd></div>
+    <div class="spec-wide"><dt>CWE</dt><dd>{{ if .Params.cwe }}{{ range $i, $c := .Params.cwe }}{{ if $i }}<br>{{ end }}<span class="cwe-item"><code>{{ $c }}</code> {{ partial "cwe-name.html" $c }}</span>{{ end }}{{ else }}None mapped, the record does not describe the mechanism{{ end }}</dd></div>
     <div class="spec-wide"><dt>Outcome</dt><dd>{{ .Params.outcome }}</dd></div>
   </dl>
 

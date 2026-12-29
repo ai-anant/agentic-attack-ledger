@@ -4,15 +4,15 @@ standfirst: "An AOF automated a campaign using client secrets stored in Ivanti I
 actor: "Storm-3429"
 actor_class: "unattributed"
 frameworks: ["Unspecified AOF"]
-exploit_class: "cloud-identity"
 weakness: "Valid Ivanti ITSM integration client secrets from a breached Ivanti credential database"
-cves: []
-vuln_age: "not-a-cve"
-vuln_age_note: "No CVE. The stolen client secrets worked as designed, with no user sign-in and no MFA prompt."
+vector: "exposed-secret"
+zero_day: false
+cwe: ["CWE-522"]
 target: "Organisations using Ivanti ITSM with Microsoft 365 integrations"
 sector: "Cross-sector"
 first_seen: "18–21 December 2026"
 outcome: "Graph enumeration, new client secrets and certificates added to other applications, storage account keys and AKS admin credentials retrieved, mailbox searches"
+class_note: "Client secrets stored in a third-party ITSM database, then used as Entra application credentials. No CVE involved."
 date: 2026-12-18
 sources:
   - name: "Microsoft Security Blog, Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access, 22 December 2026"

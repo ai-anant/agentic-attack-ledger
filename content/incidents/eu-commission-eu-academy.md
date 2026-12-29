@@ -4,15 +4,15 @@ standfirst: "The Commission confirmed an AI-generated campaign against its syste
 actor: "Unattributed"
 actor_class: "unattributed"
 frameworks: ["ARTEX"]
-exploit_class: "undisclosed"
 weakness: "Not disclosed in public reporting"
-cves: []
-vuln_age: "undisclosed"
-vuln_age_note: "The Commission has not named the weakness or a CVE."
+vector: "not-recorded"
+zero_day: false
+cwe: []
 target: "European Commission: EU Academy public learning site, with the Sysper HR platform among disrupted services"
 sector: "Government"
 first_seen: "Detected 22 October 2026; confirmed 19 November 2026"
 outcome: "Names and email addresses of EU Academy users stolen"
+class_note: "The Commission has not described the entry vector. No zero-day has been reported."
 date: 2026-10-22
 sources:
   - name: "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, relaying Commission statements and Politico reporting"

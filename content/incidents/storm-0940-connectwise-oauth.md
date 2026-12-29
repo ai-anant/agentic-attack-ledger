@@ -4,15 +4,15 @@ standfirst: "A China-state actor used ARTEX to automate scanning, password spray
 actor: "Storm-0940"
 actor_class: "state"
 frameworks: ["ARTEX"]
-exploit_class: "cloud-identity"
 weakness: "Valid credentials for a vendor-owned multitenant OAuth application"
-cves: []
-vuln_age: "not-a-cve"
-vuln_age_note: "No CVE. The access came from an application credential that was valid by design."
+vector: "valid-credential"
+zero_day: false
+cwe: ["CWE-522"]
 target: "Hundreds of organisations globally; ConnectWise Cloud Backup customers"
 sector: "Cross-sector"
 first_seen: "September 2026"
 outcome: "Privileged cloud access in under three hours in several cases; Microsoft Graph reconnaissance, application credential changes and privilege edits"
+class_note: "A vendor-owned multitenant OAuth application credential was compromised at source and reused against downstream tenants. No CVE involved."
 date: 2026-09-01
 sources:
   - name: "Microsoft Security Blog, AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise, 21 October 2026"

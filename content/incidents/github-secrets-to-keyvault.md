@@ -4,15 +4,15 @@ standfirst: "ARTEX agents searched GitHub for exposed credentials and, in one ca
 actor: "Unattributed (multiple actors)"
 actor_class: "unattributed"
 frameworks: ["ARTEX"]
-exploit_class: "credential"
 weakness: "Secrets committed to public GitHub repositories: credentials, application secrets, AI API keys"
-cves: []
-vuln_age: "not-a-cve"
-vuln_age_note: "No CVE. The material was valid authentication data published by the victim."
+vector: "exposed-secret"
+zero_day: false
+cwe: ["CWE-798"]
 target: "Organisations with leaked secrets in public repositories"
 sector: "Cross-sector"
 first_seen: "October–November 2026"
 outcome: "Azure Key Vault and Storage Account access, and abuse of Azure AI services in some cases"
+class_note: "Secrets published in public GitHub repositories. No software vulnerability involved."
 date: 2026-11-05
 sources:
   - name: "Microsoft Security Blog, Threat actors use agentic AI tooling to find and abuse exposed secrets, 5 November 2026"

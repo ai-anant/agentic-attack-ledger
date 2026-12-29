@@ -4,15 +4,15 @@ standfirst: "AWS keys planted as canary tokens were stolen and tested by ARTEX, 
 actor: "Unattributed"
 actor_class: "unattributed"
 frameworks: ["ARTEX"]
-exploit_class: "credential"
 weakness: "Stolen AWS keys, planted as canary tokens, tested from attacker infrastructure"
-cves: []
-vuln_age: "not-a-cve"
-vuln_age_note: "No CVE. The keys were planted on purpose as a tripwire."
+vector: "valid-credential"
+zero_day: false
+cwe: []
 target: "Dragos canary tokens"
 sector: "Security research"
 first_seen: "Reported 19 November 2026"
 outcome: "Keys tested; the framework identified itself in CloudTrail"
+class_note: "Planted AWS canary keys were stolen and tested. The leak path is not described and the exposure was deliberate."
 date: 2026-11-19
 sources:
   - name: "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, summarising Dragos, 19 November 2026"

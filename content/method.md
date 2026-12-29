@@ -1,37 +1,44 @@
 ---
 title: "How entries are classified"
-description: "Definitions for the age buckets and exploit classes, and what an entry in the ledger requires."
+description: "Definitions for entry vectors, CVE age, zero-days and CWE mapping, and what an entry in the ledger requires."
 ---
 
-Each incident gets exactly one age bucket, decided by what the public record says about the weakness that was used. I keep two more buckets for the cases where a bucket cannot honestly be assigned: no CVE, and undisclosed.
+Each incident gets exactly one entry vector from the list below. CVE age applies only when the vector is a named CVE. Zero-day and CWE are recorded separately, so a gap in one column does not blur the others.
 
-## Age buckets
+## Entry vectors
 
-- **New CVE**: a CVE published 30 days or less before the recorded exploitation.
-- **Recent**: a CVE or documented weakness 31 to 183 days old at exploitation, so under six months.
-- **Ancient**: a CVE or documented weakness more than 183 days old at exploitation, so over six months.
-- **No CVE**: the weakness is an exposed or stolen credential, a configuration or design gap, a compromised update channel, or the attacker's own exposed infrastructure. No CVE applies.
-- **Undisclosed**: the public record does not say what was exploited.
+- **Named CVE**: a specific CVE identifier is exploited in the report.
+- **Exposed secret**: keys, tokens or credentials found where they should not have been, such as a public repository, a configuration file or an exposed service.
+- **Valid credential**: valid credentials obtained elsewhere and reused, with no software flaw needed in the target.
+- **Application flaw**: a weakness in the application with no CVE assigned in the report, such as anonymous file upload or server-side request forgery.
+- **Vulnerability, CVE unnamed**: the report describes a software vulnerability being exploited but does not name a CVE.
+- **Supply chain**: a compromised vendor channel, update server or upstream component.
+- **Attacker-side exposure**: the attacker's own infrastructure was left open. Recorded as evidence about how campaigns run, not as a victim entry vector.
+- **Not recorded**: the public record does not describe how access was gained. It does not imply a CVE was involved.
 
-Empty buckets are reported, not hidden. A zero in the ancient bucket means no public report in this catalogue names a weakness older than six months. It does not prove old bugs were not used. Most summaries do not name a CVE at all.
+## CVE age (named CVE only)
 
-## Exploit classes
+- **New CVE**: 30 days or less between CVE publication and the recorded exploitation.
+- **Recent**: 31 to 183 days.
+- **Ancient**: more than 183 days.
 
-- **Credential**: stolen secrets, valid accounts, password spraying, exposed keys.
-- **Web application**: injection, file upload, SSRF, authentication bypass, web shells.
-- **Cloud identity**: application credentials, OAuth abuse, service principals.
-- **Network service**: scanning and attacking exposed services.
-- **Supply chain**: updater channels, vendor applications, shared upstream components.
-- **Operator exposure**: attacker-side infrastructure left open. Recorded because it is evidence about how these campaigns run, not because a victim was breached.
-- **Undisclosed**: the record does not classify it.
+Empty buckets are reported, not hidden. A zero in the ancient column means no public report here names an older CVE. It does not prove old bugs were not used.
+
+## Zero-days
+
+A zero-day means exploitation of a vulnerability that was unknown when it was used. The field is true only where a source says so. It is false where no source reports one, including entries whose vector is not recorded; the About page explains that gap.
+
+## CWE mapping
+
+A CWE identifier is recorded only where the report describes the mechanism well enough to name the class. The table lives in `tools/audit.py`, so an unfamiliar identifier fails the build instead of being typed in by hand. Every CWE in the ledger is a long-established entry in the public CWE catalogue. Where the mechanism is not described, the CWE stays empty.
 
 ## What an entry needs
 
 - A public source that names the framework or agentic tooling, and a victim description or campaign.
 - The weakness as reported. If the source does not name a CVE, the entry says so instead of guessing.
-- One markdown file under `content/incidents/` with a YAML block. Fields: title, summary, actor, actor_class, frameworks, exploit_class, weakness, cves, cve_published, vuln_age, vuln_age_note, target, sector, first_seen, outcome, date, sources.
+- One markdown file under `content/incidents/` with a YAML block. Fields: title, standfirst, actor, actor_class, frameworks, weakness, vector, zero_day, cwe, target, sector, first_seen, outcome, class_note, date, sources. `cves`, `cve_age` and `cve_published` are required only when the vector is `cve`.
 
-The build runs `tools/audit.py` before Hugo. It checks the fields, validates the age bucket against the CVE publication date where one exists, checks that the age buckets add up to the entry count, and fails on banned punctuation or filler in the prose.
+The build runs `tools/audit.py` before Hugo. It checks the fields, validates CVE age against the CVE publication date, checks CWE identifiers against the known table, checks that the vector classes sum to the entry count, and fails on banned punctuation or filler in the prose.
 
 ## What this is not
 

@@ -4,15 +4,15 @@ standfirst: "A Cambodia-based intrusion cluster used ARTEX alongside automated s
 actor: "Storm-3358"
 actor_class: "criminal"
 frameworks: ["ARTEX"]
-exploit_class: "web-app"
 weakness: "Anonymous file upload and server-side request forgery in internet-facing web applications"
-cves: []
-vuln_age: "not-a-cve"
-vuln_age_note: "No CVE named in Microsoft's report. The entry points are described as application flaws."
+vector: "application-flaw"
+zero_day: false
+cwe: ["CWE-434", "CWE-918"]
 target: "Financial organisations in South-East Asia, plus a smaller number of large organisations globally"
 sector: "Financial services"
 first_seen: "October 2026"
 outcome: "Persistence and lateral movement with the WISP, vshell and AdaptixC2 remote access trojans"
+class_note: "Anonymous file upload and server-side request forgery in web applications. No CVE is named in Microsoft's report."
 date: 2026-11-06
 sources:
   - name: "Microsoft Security Blog, ARTEX abuse expands as cybercriminals target financial sector, 6 November 2026"

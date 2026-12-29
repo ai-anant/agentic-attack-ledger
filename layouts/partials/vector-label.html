@@ -1,0 +1,2 @@
+{{- $m := dict "cve" "Named CVE" "exposed-secret" "Exposed secret" "valid-credential" "Valid credential" "application-flaw" "Application flaw, no CVE" "software-vulnerability-unnamed" "Vulnerability, CVE unnamed" "supply-chain" "Supply chain" "operator-exposure" "Attacker-side exposure" "not-recorded" "Not recorded" -}}
+{{- index $m . | default . -}}

@@ -4,15 +4,15 @@ standfirst: "Arctic Wolf linked AntiFox, a renamed ARTEX build, to an intrusion 
 actor: "Unattributed"
 actor_class: "unattributed"
 frameworks: ["AntiFox"]
-exploit_class: "web-app"
 weakness: "IIS web shell, secrets stored in web.config, AWS keys with production reach"
-cves: []
-vuln_age: "not-a-cve"
-vuln_age_note: "No CVE named. The documented weaknesses are an exposed web shell and secrets readable from configuration."
+vector: "exposed-secret"
+zero_day: false
+cwe: ["CWE-798"]
 target: "Not named in the public summary"
 sector: "Not named in the public summary"
 first_seen: "Reported 10 November 2026"
 outcome: "AWS keys taken from web.config used for broad enumeration that read a production secret"
+class_note: "Secrets readable from web.config on an IIS host. How the web shell was placed is not in the summary."
 date: 2026-11-10
 sources:
   - name: "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, summarising Arctic Wolf Labs, 10 November 2026"
