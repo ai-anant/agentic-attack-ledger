@@ -19,9 +19,10 @@ The ledger is built from public reporting. These are the primary sources worth r
 - [Amazon Threat Intelligence, 13 November 2026](https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/): decoy capture of ARTEX agent context.
 - [Google Threat Intelligence Group, 16 November 2026](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold): agentic threat activity, exploit_agent and Cairn.
 
-## Detection content
+## Detection content and source-code reviews
 
-- [ThreatDefence detection repository](https://github.com/ThreatDefence/agentic-attack-detections): KQL for Microsoft Sentinel and Defender XDR, Sigma, Splunk, Elastic, Suricata, Zeek, YARA, osquery, WAF rules and STIX feeds, released under the MIT licence, with more than 300 ARTEX-specific indicators.
+- [ThreatDefence, agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections), MIT licence, updated 29 December 2026: detection rules, indicators and decoys for 85 framework folders. At the time of writing the repository carries 2,030 sourced indicators and 2,013 rules mapped to 151 MITRE ATT&CK techniques, with decoys for Entra ID, Microsoft 365, Azure and AWS. It also keeps a dated list of internet-exposed agent consoles: 7,495 addresses in the 25 November 2026 snapshot, 3,273 of them ARTEX or AntiFox. ARTEX has its own folder of KQL hunts, Sigma, Suricata, YARA and Zeek content. The per-framework `source-code-signals.md` files are the source for the [capabilities page]({{< relref "/capabilities" >}}).
+- The same repository publishes ATT&CK Navigator layers per framework and one combined layer. If you need ATT&CK coverage, use theirs; this ledger maps entry vectors and CWEs instead.
 
 ## CVE records used
 

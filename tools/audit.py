@@ -251,7 +251,8 @@ def audit() -> int:
 
     # style checks on the authored pages too
     for page in [CONTENT / "about.md", CONTENT / "method.md", CONTENT / "_index.md",
-                 CONTENT / "advisories.md", CONTENT / "incidents" / "_index.md"]:
+                 CONTENT / "advisories.md", CONTENT / "capabilities.md",
+                 CONTENT / "incidents" / "_index.md"]:
         if page.exists():
             check_prose(page.read_text(encoding="utf-8"), page.relative_to(ROOT).as_posix(), errors)
 

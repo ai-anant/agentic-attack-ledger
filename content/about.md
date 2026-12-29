@@ -31,6 +31,10 @@ Each entry lists the entry vector, the weakness, the CVE and age where one exist
 
 It is not a threat feed and not a victim list. It does not collect personal data, scrape leaks or name victims where the public record keeps them anonymous. I am also not mapping ATT&CK per entry yet. Entry vectors and CWEs cover the argument here; no need to decorate the data with a matrix until there is a question it answers.
 
+## Tied project
+
+This catalogue is the evidence file behind the [Attack Surface Reduction Manifesto](https://reducetheattacksurface.com/). The manifesto argues that security improves by deleting software, exposure and standing access. The ledger supplies recent numbers for that argument: entry vectors that are secrets, credentials, exposed consoles and update channels, and an internet-exposed console count that removal would shrink.
+
 ## Corrections
 
 If you have a primary report I missed, or a CVE that the reporting should have named, open an issue or a pull request on [GitHub](https://github.com/ai-anant/agentic-attack-ledger). A wrong vector is exactly the kind of fix that belongs here.

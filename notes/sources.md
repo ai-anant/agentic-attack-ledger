@@ -33,3 +33,9 @@ Queried via the CVE Services API on 29 December 2026:
 - The FBI FLASH of 13 November 2026 is not publicly posted; the ledger cites the PSA that references it.
 - Unit 42, Arctic Wolf, Eye Security and Dragos primary posts were read through the ThreatDefence timeline summaries, not fetched directly. Their entries say so.
 - EU Commission and US federal system entries rest on press reporting relayed by the same timeline.
+
+# Revision 29 December 2026 (second)
+
+- Read ThreatDefence's agentic-attack-detections repository (MIT, clone of 29 December 2026) for attribution and useful content. Cited on `/advisories/` with its repo-level totals; added `/capabilities/` from its per-framework `source-code-signals.md` CVE findings (Samba CVE-2007-2447, Struts CVE-2017-5638, Drupalgeddon2 CVE-2018-7600, Zerologon CVE-2020-1472, NetScaler CVE-2025-7775/7776/8424, PaperCut CVE-2026-81578/82078, php2shell CVE-2026-109618), with CVE dates verified from cveawg.
+- Exposed-console snapshot (25 November 2026) from that repo: 7,495 addresses, 3,273 ARTEX/AntiFox. Used in the home callout and About.
+- Tied the ledger to reducetheattacksurface.com on home, about and footer. RTA site not edited; it deploys via rsync and its repo asks for editorial approval.
