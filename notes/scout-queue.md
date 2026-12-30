@@ -479,7 +479,7 @@ Unchecked items found by tools/scout.py. Triage each, then annotate the line wit
 - [ ] 2026-09-17 | ReversingLabs | Agentic AI permissions: A core problem — but not the only one | https://www.reversinglabs.com/blog/agentic-ai-permissions
 - [ ] 2026-10-01 | ReversingLabs | Why the smartest LLMs are not-so-smart pen testers | https://www.reversinglabs.com/blog/smart-llm-pen-testing-fail
 - [ ] 2026-10-14 | Wiz | Securing the Mission at Machine Speed: Wiz AI Agents Arrive in Wiz for Gov | https://www.wiz.io/blog/wiz-for-gov-agents-fedramp
-- [ ] 2026-10-19 | Wiz | Loud, Fast, and Everywhere: Anatomy of a Real AI-Driven Cloud Attack | https://www.wiz.io/blog/anatomy-of-ai-driven-cloud-attacks
+- [x] 2026-10-19 | Wiz | Loud, Fast, and Everywhere: Anatomy of a Real AI-Driven Cloud Attack | https://www.wiz.io/blog/anatomy-of-ai-driven-cloud-attacks -> ADDED wiz-cirt-multicloud-ai-agent
 - [ ] 2026-10-20 | Wiz | From Phishing to LLMjacking: Threat Actors Targeting Cloud Billing Accounts for LLM Usage | https://www.wiz.io/blog/from-phishing-to-llmjacking
 - [x] 2026-10-21 | Microsoft Security Blog ARTEX tag | AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise | https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/ -> SKIPPED source already on site
 - [x] 2026-10-22 | Wiz | ARTEX in the Wild: Storm-0940 Expands Targeting of IT and Software Vendors | https://www.wiz.io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors -> SKIPPED source already on site
@@ -487,11 +487,11 @@ Unchecked items found by tools/scout.py. Triage each, then annotate the line wit
 - [x] 2026-10-30 | Unit 42 timely threat intel | 2026-10-30-activity-using-ARTEX-agentic-AI.txt | https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-30-activity-using-ARTEX-agentic-AI.txt -> ADDED unit42-artex-api-idp-probing
 - [ ] 2026-11-03 | Wiz | The ROI of Agentic Remediation: Real-World Results with Wiz Green Agent | https://www.wiz.io/blog/green-agent-agentic-remediation
 - [x] 2026-11-05 | Microsoft Security Blog ARTEX tag | Threat actors use agentic AI tooling to find and abuse exposed secrets | https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/ -> SKIPPED source already on site
-- [ ] 2026-11-05 | ThreatDown | Agents of chaos: the rise of the agentic swarm | https://www.threatdown.com/blog/agents-of-chaos-agentic-swarms/
+- [x] 2026-11-05 | ThreatDown | Agents of chaos: the rise of the agentic swarm | https://www.threatdown.com/blog/agents-of-chaos-agentic-swarms/ -> SKIPPED relays Dream's Taiwan multi-agent case second-hand; primary Dream report is the better source
 - [x] 2026-11-07 | Microsoft Security Blog ARTEX tag | ARTEX abuse expands as cybercriminals target financial sector | https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/ -> SKIPPED source already on site
 - [ ] 2026-11-10 | Wiz | How to Evaluate AI Agent Cybersecurity Capabilities | https://www.wiz.io/blog/cyber-model-arena-ai-benchmark
 - [x] 2026-11-18 | ReversingLabs | Threat Researcher’s Notebook: Detection Strategies for ARTEX and Related Forks | https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks -> ADDED advisories (fork-family detection research)
-- [ ] 2026-11-23 | Wiz | Agentic Attacks: In The Wild | https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks
+- [x] 2026-11-23 | Wiz | Agentic Attacks: In The Wild | https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks -> ADDED wiz-artex-harvester-campaign, wiz-october-csai-intrusion, advisories
 - [x] 2026-11-25 | Microsoft Security Blog ARTEX tag | What defenders need to know about ARTEX, the agentic AI framework threat actors abuse | https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/ -> SKIPPED source already on site
 - [x] 2026-11-25 | Wiz | Inside Agentic Offensive Frameworks: Intent IDs | https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn -> ADDED advisories (Intent ID detection content)
 - [ ] 2026-11-29 | Microsoft Security Blog ARTEX tag | Defending against ARTEX with Microsoft Perception | https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/
