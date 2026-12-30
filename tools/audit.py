@@ -47,6 +47,7 @@ CWE_NAMES = {
     "CWE-494": "Download of Code Without Integrity Check",
     "CWE-522": "Insufficiently Protected Credentials",
     "CWE-798": "Use of Hard-coded Credentials",
+    "CWE-863": "Incorrect Authorization",
     "CWE-918": "Server-Side Request Forgery (SSRF)",
 }
 
