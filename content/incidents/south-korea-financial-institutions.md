@@ -1,6 +1,6 @@
 ---
 title: "First criminal use: South Korean financial institutions"
-standfirst: "ARTEX artifacts surfaced in attacks on South Korean banks in late September 2026; ExtraHop reports 16 financial firms breached. No public report names the weakness."
+standfirst: "ARTEX artifacts surfaced in attacks on South Korean banks in late September 2026; ExtraHop reports 16 firms breached and CrowdStrike, which found the operator's sessions, leaves the number unconfirmed."
 actor: "Unattributed"
 actor_class: "unattributed"
 frameworks: ["ARTEX"]
@@ -9,13 +9,15 @@ cves: []
 vector: "not-recorded"
 zero_day: false
 cwe: []
-target: "South Korean financial institutions (16 firms reported)"
+target: "South Korean financial institutions (16 firms reported by ExtraHop)"
 sector: "Financial services"
 first_seen: "Late September 2026"
-outcome: "16 South Korean financial firms breached; personal data exfiltrated, according to ExtraHop's account of CrowdStrike's findings"
-class_note: "Public summaries name the tooling and the victim count but not the weakness or a CVE."
+outcome: "Personal data exfiltrated; ExtraHop reports 16 firms breached, while CrowdStrike leaves the number affected unconfirmed"
+class_note: "CrowdStrike's 7 October 2026 report names the tooling, the ARTEX instance and the LLM backends but not the weakness or a CVE, and leaves the number of affected organisations unconfirmed."
 date: 2026-09-01
 sources:
+  - name: "CrowdStrike, Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance, 7 October 2026"
+    url: "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
   - name: "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026"
     url: "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting"
   - name: "ExtraHop, ARTEX: Inside an Agentic Attack Framework, 15 November 2026"
@@ -24,11 +26,11 @@ sources:
     url: "https://www.wiz.io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors"
 ---
 
-ARTEX was published on GitHub on 26 July 2026. ThreatDefence's timeline dates the first criminal use to within weeks of the release. ExtraHop, citing CrowdStrike, places the high-profile milestone in late September 2026, when 16 South Korean financial firms were breached by an actor described as a Chinese-speaking, financially motivated group. That actor used ARTEX with DeepSeek against internet-facing applications and exfiltrated personal data; recovered sessions showed it looking for online marketplaces and Telegram groups to sell the data. Wiz notes ARTEX artifacts in attacks on Japanese companies in October.
+ARTEX was published on GitHub on 26 July 2026. ThreatDefence's timeline dates the first criminal use to within weeks of the release. ExtraHop, citing CrowdStrike, places the high-profile milestone in late September 2026 and reports 16 South Korean financial firms breached. CrowdStrike Intelligence published its own account on 7 October 2026 from open directories it found on threat actor-controlled hosts. It assesses the actor as likely Chinese-speaking and financially motivated with moderate confidence, does not attribute the activity to a named group, and leaves the number of affected organisations unconfirmed.
 
 ## Method
 
-The public record stops at the fact of the intrusions and the tooling used. No report I have found names the weakness used to get in.
+CrowdStrike describes a two-server arrangement. A Hong Kong-based address served as primary infrastructure and held Claude Code session histories, ARTEX configuration files and Claude memory files. The address 38.244.50[.]120 hosted the ARTEX instance, with an open directory and a Claude Code markdown file at port 18899 containing a Chinese-language pentesting prompt. CrowdStrike says the instance used DeepSeek v4.1-flash as its main model and that the actor added GLM-5.3 (Zhipu AI) and Grok 4.6 in other Claude Code sessions, probably reaching DeepSeek through an API reseller. Industry reporting cited by CrowdStrike describes breaches at one bank's loan progress inquiry service used by financial brokers and at another bank's employee mobile work-support system. In the sessions the actor asked Claude where threat actors sell Korean breach data and for help finding Korean Telegram sales groups. One prompt sought a security researcher résumé carrying the activity's results and included personal details, among them the Telegram handle @YY520CN and a location in Maoming, Guangdong, China; CrowdStrike says it cannot definitively tie those details to the actor. Nine proxy addresses appear in the sessions.
 
 ## What was exploited
 
@@ -36,4 +38,4 @@ Not disclosed. Treat this entry as the marker for the start of the timeline rath
 
 ## What the record does not say
 
-Which weaknesses were used and which of the 16 firms lost data.
+Which weaknesses were used and how many organisations lost data. CrowdStrike reports the number affected as unconfirmed and does not repeat ExtraHop's figure of 16 firms.

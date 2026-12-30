@@ -37,7 +37,9 @@ CWE_RE = re.compile(r"^CWE-\d+$")
 CWE_NAMES = {
     "CWE-41": "Improper Resolution of Path Equivalence",
     "CWE-89": "Improper Neutralization of Special Elements used in an SQL Command (SQL Injection)",
+    "CWE-305": "Authentication Bypass by Primary Weakness",
     "CWE-306": "Missing Authentication for Critical Function",
+    "CWE-470": "Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
     "CWE-732": "Incorrect Permission Assignment for Critical Resource",
     "CWE-94": "Improper Control of Generation of Code (Code Injection)",
     "CWE-200": "Exposure of Sensitive Information to an Unauthorized Actor",
