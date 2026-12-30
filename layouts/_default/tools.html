@@ -1,0 +1,64 @@
+{{ define "main" }}
+{{- $d := hugo.Data.tools -}}
+<article class="prose page">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+
+  <h2>Open-source tools</h2>
+  <p>{{ len $d.open_source }} tools and packs with public code. {{ $d.counts.open_source_used }} have a public report of use, testing or experimentation; the rest have no public report of use. Rows with a commercial edition are marked.</p>
+
+  <div class="table-scroll">
+    <table class="ledger tools-table">
+      <caption class="sr-only">Open-source agentic offensive frameworks</caption>
+      <thead>
+        <tr>
+          <th scope="col">Tool</th>
+          <th scope="col">What it is</th>
+          <th scope="col">Seen in</th>
+        </tr>
+      </thead>
+      <tbody>
+      {{- range $d.open_source }}
+        <tr>
+          <td class="cell-tool">
+            <span class="tool-name">{{ if .link }}<a href="{{ .link }}" rel="nofollow noopener">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}</span>
+            {{- if ne .access "open source" }}<br><span class="tag">{{ .access }}</span>{{ end }}
+          </td>
+          <td class="cell-what">{{ .what }}</td>
+          <td>{{ if .used }}{{ .seen }}{{ else }}No public report of use{{ end }}</td>
+        </tr>
+      {{- end }}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Proprietary and private tools</h2>
+  <p>Tools identified in reporting that are not fully open source: commercial editions, private kits and consoles with no public code.</p>
+
+  <div class="table-scroll">
+    <table class="ledger tools-table">
+      <caption class="sr-only">Proprietary and private agentic offensive tools</caption>
+      <thead>
+        <tr>
+          <th scope="col">Tool</th>
+          <th scope="col">Type</th>
+          <th scope="col">What it is</th>
+          <th scope="col">Seen in</th>
+        </tr>
+      </thead>
+      <tbody>
+      {{- range $d.proprietary }}
+        <tr>
+          <td class="cell-tool"><span class="tool-name">{{ if .link }}<a href="{{ .link }}" rel="nofollow noopener">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}</span></td>
+          <td>{{ .type }}</td>
+          <td class="cell-what">{{ .what }}</td>
+          <td>{{ .seen }}</td>
+        </tr>
+      {{- end }}
+      </tbody>
+    </table>
+  </div>
+
+  <p class="note">Source for the open-source rows: <a href="https://github.com/ThreatDefence/agentic-attack-detections" rel="nofollow noopener">ThreatDefence, agentic-attack-detections</a> (MIT licence), frameworks table and per-framework folders, retrieved 30 December 2026. Proprietary entries cite the report linked on the name.</p>
+</article>
+{{ end }}

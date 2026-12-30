@@ -146,6 +146,13 @@ table.ledger tbody tr:hover { background: #fcfbf8; }
 .cwe-item { display: inline-block; margin-right: 12px; }
 .cell-vector { white-space: normal; }
 
+/* tools table */
+.tools-table { min-width: 760px; }
+.tools-table .tool-name a { font-weight: 600; color: var(--ink); text-decoration: none; }
+.tools-table .tool-name a:hover { color: var(--accent); text-decoration: underline; }
+.tools-table .cell-what { color: var(--ink-soft); max-width: 46ch; }
+.tools-table .tag { display: inline-block; margin-top: 4px; }
+
 /* CVE year bars */
 .year-bars { margin: 26px 0 30px; padding: 16px 18px 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
 .year-bars figcaption { font-size: .85rem; color: var(--muted); margin-bottom: 12px; }

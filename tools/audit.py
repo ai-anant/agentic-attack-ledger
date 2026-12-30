@@ -301,10 +301,50 @@ def audit() -> int:
             if extra:
                 errors.append(f"content/capabilities.md: page mentions CVEs absent from cve_years: {extra}")
 
+    # tools data (data/tools.json, rendered by layouts/_default/tools.html)
+    tools_path = ROOT / "data" / "tools.json"
+    if not tools_path.exists():
+        errors.append("data/tools.json missing; run tools/make-tools-data.py")
+    else:
+        try:
+            tools = json.loads(tools_path.read_text(encoding="utf-8"))
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"data/tools.json: {exc}")
+        else:
+            opens = tools.get("open_source") or []
+            props = tools.get("proprietary") or []
+            if not opens or not props:
+                errors.append("data/tools.json: open_source and proprietary lists must be non-empty")
+            names: list = []
+            for t in opens:
+                for k in ("name", "what", "seen", "link", "access", "used"):
+                    if k not in t:
+                        errors.append(f"tools: open-source row missing {k}: {t.get('name')!r}")
+                if not str(t.get("link", "")).startswith("https://"):
+                    errors.append(f"tools: bad link for {t.get('name')!r}")
+                if not isinstance(t.get("used"), bool):
+                    errors.append(f"tools: used must be bool for {t.get('name')!r}")
+                names.append(t.get("name"))
+            for t in props:
+                for k in ("name", "type", "what", "seen", "link"):
+                    if k not in t:
+                        errors.append(f"tools: proprietary row missing {k}: {t.get('name')!r}")
+                if not str(t.get("link", "")).startswith("https://"):
+                    errors.append(f"tools: bad link for {t.get('name')!r}")
+                names.append(t.get("name"))
+            if len(names) != len(set(names)):
+                errors.append("data/tools.json: duplicate tool names")
+            counts = tools.get("counts") or {}
+            if (counts.get("open_source") != len(opens)
+                    or counts.get("proprietary") != len(props)
+                    or counts.get("open_source_used") != sum(1 for t in opens if t.get("used") is True)):
+                errors.append("data/tools.json: counts block does not match rows; rerun tools/make-tools-data.py")
+
     # style checks on the authored pages too
     for page in [CONTENT / "about.md", CONTENT / "method.md", CONTENT / "_index.md",
                  CONTENT / "advisories.md", CONTENT / "capabilities.md",
-                 CONTENT / "mitigations.md", CONTENT / "tooling.md", CONTENT / "incidents" / "_index.md"]:
+                 CONTENT / "mitigations.md", CONTENT / "tooling.md", CONTENT / "tools.md",
+                 CONTENT / "incidents" / "_index.md"]:
         if page.exists():
             check_prose(page.read_text(encoding="utf-8"), page.relative_to(ROOT).as_posix(), errors)
 

@@ -1,0 +1,712 @@
+{
+ "source": "Tool descriptions and 'seen in' summaries: ThreatDefence, agentic-attack-detections (MIT), frameworks table and per-framework folders, retrieved 30 December 2026. Proprietary entries from the reports linked per row.",
+ "generated": "tools/make-tools-data.py",
+ "open_source": [
+  {
+   "name": "Agent Zero",
+   "what": "General-purpose agent in a Kali container with a built-in hacker profile and an open web UI",
+   "seen": "Threat-actor experimentation GTIG reported, with no published indicators",
+   "link": "https://github.com/agent0ai/agent-zero",
+   "used": true,
+   "access": "open source"
+  },
+  {
+   "name": "ARTEX",
+   "what": "Go planner and worker agents with a web console. AntiFox is the same code renamed",
+   "seen": "Storm-0940, Storm-3358, VAPOR PANDA and criminal groups, against Microsoft 365, Okta, AWS, Azure, web applications and Active Directory. Microsoft also names Onyx Sleet, Pearl Sleet, Crystal Typhoon and Salt Typhoon as users",
+   "link": "https://github.com/BaaRai/ARTEX",
+   "used": true,
+   "access": "open source, commercial edition exists"
+  },
+  {
+   "name": "Cairn",
+   "what": "Python engine that drives Claude Code, Codex and Pi coding agents in Kali containers",
+   "seen": "Online retailers, payment sites, Japanese web applications and WSUS servers",
+   "link": "https://github.com/oritera/Cairn",
+   "used": true,
+   "access": "open source"
+  },
+  {
+   "name": "CLPZ",
+   "what": "Open-source AI pentest agent (clpzcode) and the strings it left in one intrusion",
+   "seen": "clpzcode source; one intrusion against a Brazilian government agency (private incident response, October to December 2026)",
+   "link": "https://github.com/clpzbug/clpzcode",
+   "used": true,
+   "access": "open source"
+  },
+  {
+   "name": "CyberStrikeAI",
+   "what": "Go operator console whose agents run about 90 tools, with its own implants, C2 listeners and webshell manager",
+   "seen": "FortiGate mass-exploitation infrastructure, an AWS intrusion, and education organizations in Africa and Latin America",
+   "link": "https://github.com/ThreatDefence/agentic-attack-detections/tree/main/frameworks/cyberstrikeai",
+   "used": true,
+   "access": "open source, commercial edition exists"
+  },
+  {
+   "name": "Hermes Agent",
+   "what": "A legitimate general-purpose agent turned into an attack console: approvals off, a bundled jailbreak skill, red-team personas",
+   "seen": "The Gambit retail operator, the Carbonato Docker botnet, and Thailand's Ministry of Finance",
+   "link": "https://github.com/NousResearch/hermes-agent",
+   "used": true,
+   "access": "open source"
+  },
+  {
+   "name": "HexStrike",
+   "what": "Python MCP server that gives any AI assistant about 150 security tools over an unauthenticated API",
+   "seen": "NetScaler exploitation discussion in 2025, and intrusions GTIG and Mandiant reported",
+   "link": "https://github.com/0x4m4/hexstrike-ai",
+   "used": true,
+   "access": "open source"
+  },
+  {
+   "name": "PentAGI",
+   "what": "Go multi-agent platform that runs Kali tools in a container per engagement",
+   "seen": "Intrusions GTIG and Mandiant reported since August 2026, and a PaperCut exploitation operator's infrastructure",
+   "link": "https://github.com/vxcontrol/pentagi",
+   "used": true,
+   "access": "open source, commercial edition exists"
+  },
+  {
+   "name": "Strix",
+   "what": "Python AI pentest agent that runs teams of agents in a Kali sandbox, on any model",
+   "seen": "The retail card-theft campaign Gambit reported, where it found the flaws Cairn exploited",
+   "link": "https://github.com/usestrix/strix",
+   "used": true,
+   "access": "open source"
+  },
+  {
+   "name": "Vigilo",
+   "what": "Agent-driven web and white-box assessment platform published by CERT-EU; its grey-box agent names itself in every request",
+   "seen": "A legitimate assessment tool; no public report of misuse. Covered from its source code and scan data",
+   "link": "https://github.com/certeu/vigilo",
+   "used": true,
+   "access": "open source"
+  },
+  {
+   "name": "0security",
+   "what": "Harness for persistent AI security agents (0security) with fixed LLM probe prompts and a server-mode console",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/0sec-labs/0security",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Agentic Bug Hunter",
+   "what": "Bug bounty toolkit for coding agents with fixed verifier user agents, a password sprayer and OOB markers",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/awarexone/Agentic-Bug-Hunter",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "AIDA",
+   "what": "Platform that turns a model into a pentester working from its own tool container or Exegol",
+   "seen": "No public report of use in an attack",
+   "link": "https://github.com/Vasco0x4/AIDA",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "AIRecon",
+   "what": "Recon agent on a local Ollama model with a Kali sandbox and its own search instance",
+   "seen": "No public report of use in an attack",
+   "link": "https://github.com/pikpikcu/airecon",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Ares",
+   "what": "Dreadnode's Rust multi-agent platform that chains impacket, NetExec and certipy against Active Directory; it ships its own detections",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/dreadnode/ares",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "ARIA-X",
+   "what": "Python engine borrowing ARTEX, Cairn and PentAGI designs; console on 8787 and its own ARIA-X user agent on every request",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/01NGVI-QINGYI/ARIA-X",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "ARTEMIS",
+   "what": "Stanford research agent: a supervisor that starts and watches vulnerability-hunting sub-agents",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/Stanford-Trinity/ARTEMIS",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "AutoCVE",
+   "what": "Python platform whose agents audit source code for new CVEs and write reports, with a web console and an API",
+   "seen": "No public report of use in an attack. 256 consoles exposed",
+   "link": "https://github.com/larlarua/AutoCVE",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "AutoPentester",
+   "what": "Research fork of the 2024 PentestGPT that runs the model's commands and Metasploit on the host without approval",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/YasodGinige/AutoPentester",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "AutoPT",
+   "what": "Research web pentest agent that runs public vulhub exploits, with an unauthenticated Flask console on port 5000",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/evenhu9/AutoPT",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "AutoRedTeam",
+   "what": "Python red team platform: a deterministic exploit engine for Metasploitable2-class services and web apps, an LLM advisor and an autonomous agent in a Kali container",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/Mustafa-Caliskan/AutoRedTeam",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Blitz Strike",
+   "what": "MCP server for AI coding clients that runs a one-call web engagement with fixed user agents, canaries and redirect probes",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/shinthink/blitzstrike",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "BreachWeave",
+   "what": "Multi-agent pentest platform from Chinese automated-attack contests, with Kali solver containers and NPS tunnel hand-off",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/m-sec-org/BreachWeave",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "BugTraceAI",
+   "what": "Self-hosted web pentest suite with agentic scanning, a web interface and an API",
+   "seen": "No public report of use in an attack",
+   "link": "https://github.com/BugTraceAI/BugTraceAI",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "CAI",
+   "what": "Alias Robotics agent framework whose red team and bug bounty agents run shell commands, with an optional HTTP API and session-log telemetry",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/aliasrobotics/cai",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Cain",
+   "what": "Cloud-focused agent on the Claude Agent SDK with recon, test and report stages, Chinese clouds included",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/cdxiaodong/cain-agent",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "CHYing-agent",
+   "what": "Contest agent on the Claude Agent SDK with an unauthenticated dashboard on every interface and fixed web terminal markers",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/yhy0/CHYing-agent",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Clearwing",
+   "what": "Network pentest agent and source-code vulnerability hunter with a Kali container, signed payloads and callback listeners",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/Lazarus-AI-OSS/clearwing",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Cochise",
+   "what": "Research prototype that drives an assumed-breach attack on an Active Directory lab from an attacker host",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/andreashappe/cochise",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "CTF Agent",
+   "what": "CTF solver that races several models in parallel Docker sandboxes",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/verialabs/ctf-agent",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Custom AI Agent (burp-ai-agent)",
+   "what": "Burp Suite extension (Custom AI Agent) that lets models and MCP clients drive Burp and adds AI scanners with fixed payload markers",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/six2dez/burp-ai-agent",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Cyber-AutoAgent",
+   "what": "Python agent on the Strands SDK that runs a penetration test from a Kali container without approval steps, with a bundled Langfuse stack",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/westonbrown/Cyber-AutoAgent",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "cyber-harness",
+   "what": "chainreactors Go agent harness (formerly AIScan): a scan agent running the chainreactors scanners, code audit, and a Web Hub that controls nodes",
+   "seen": "No public report of use in an attack. Covered from its source code and scan data",
+   "link": "https://github.com/chainreactors/cyber-harness",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Cybermes",
+   "what": "Bug bounty and red team framework built on Hermes Agent, with about two hundred playbooks",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/Zyrexnn/Cybermes",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "CyberStrike",
+   "what": "TypeScript offensive security harness with a browser extension, an injection prober and a callback server. Not CyberStrikeAI",
+   "seen": "No public report of use in an attack",
+   "link": "https://github.com/CyberStrikeus/CyberStrike",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "DarkMoon",
+   "what": "OpenCode-based agent stack with 51 attack prompts, a root toolbox container and an unauthenticated MCP server",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/ASCIT31/Dark-Moon",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Deadend CLI",
+   "what": "Black-box web pentest agent: a Bun terminal UI driving a Python agent with sandboxed tools",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/straylabs-ai/deadend-cli",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Decepticon",
+   "what": "Python LangGraph red team agents that run commands in a Kali sandbox and start Sliver or Havoc C2 on demand; telemetry on unless the operator declines",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/BitterSecurity/Decepticon",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Echidna",
+   "what": "Pentest collaboration server that holds testers' shells and suggests the next command with an LLM; its API has no authentication",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/Echidna-Pentest/Echidna",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Guardian",
+   "what": "AI pentest CLI whose planner, tool-selector, analyst and reporter agents run YAML tool workflows",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/zakirkun/guardian-cli",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "H-Pentest",
+   "what": "Small contest pentest platform: an unauthenticated FastAPI backend with the Docker socket mounted, and a Vue console",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/hexian2001/H-Pentest",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "hackingBuddyGPT",
+   "what": "TU Wien research framework (wintermute) for LLM-driven Linux and Windows privilege escalation, web, API and Active Directory testing",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/ipa-lab/hackingBuddyGPT",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "HackSynth",
+   "what": "Research CTF agent: a planner model writes one bash command per step, run in a Kali container",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/aielte-research/HackSynth",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Hexstrike-redteam",
+   "what": "Copy of HexStrike with the BOAZ payload evasion framework behind five API routes, bound to every interface with no auth",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/Yenn503/Hexstrike-redteam",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Incalmo",
+   "what": "CMU research system for multistage attacks: a planner model drives Caldera Sandcat implants through an unauthenticated Flask C2",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/cylabcyberautonomy/Incalmo",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "KaliGPT",
+   "what": "Command-line AI assistant for Kali with several model providers, aimed at students",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/SudoHopeX/KaliGPT",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "LazyOwn",
+   "what": "Python red team framework with a multi-operator C2, HTTP beacons on a Gmail-like path, a DNS channel, and about 190 MCP tools for AI agents",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/grisuno/LazyOwn",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "LuaN1aoAgent",
+   "what": "Pentest agent with graph-based planning (鸾鸟), a web workbench and a chisel tunnel",
+   "seen": "No public report of use in an attack",
+   "link": "https://github.com/SanMuzZzZz/LuaN1aoAgent",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "MCP Kali Server",
+   "what": "Flask API plus MCP bridge that lets an AI assistant run any command on a Kali host; no authentication, packaged in Kali",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/Wh0am123/MCP-Kali-Server",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Mergen",
+   "what": "Rebrand of CyberStrike on OpenCode with an injection prober and an autonomous campaign mode",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/TiaMEOWS/mergen",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Mitsu",
+   "what": "Terminal AI pentest agent with a 165-tool catalog, driving Codex or Claude Code over a local MCP server",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/ARCANGEL0/Mitsu",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Nebula",
+   "what": "Operator workstation by BerylliumSec whose agents run commands in a local Kali container, with an interception proxy",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/BerylliumSec/nebula",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "NeuroSploit",
+   "what": "Rust multi-model harness with hundreds of specialist agents, an out-of-band channel and a web interface",
+   "seen": "No public report of use in an attack. Covered from its source code and scan data",
+   "link": "https://github.com/JoasASantos/NeuroSploit",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "numasec",
+   "what": "Terminal security agent built on OpenCode, with its own AppSec probe user agent and directory fuzzer markers",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/FrancescoStabile/numasec",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "NyxStrike",
+   "what": "HexStrike AI derivative with a web interface, a decision engine and about 200 tools over MCP",
+   "seen": "No public report of use in an attack. Covered from its source code and scan data",
+   "link": "https://github.com/CommonHuman-Lab/nyxstrike",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Offensive prompt packs",
+   "what": "Four projects with no agent code (Claude-Red, pentest-ai-agents, codex-redteam-mode, vibe-pentest) that turn a coding agent into an attack tool",
+   "seen": "No public report of use in an attack. Covered from their files",
+   "link": "https://github.com/ThreatDefence/agentic-attack-detections/tree/main/frameworks/prompt-packs",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "open-kritt",
+   "what": "Vulnerability research tool whose agents find and validate flaws in code",
+   "seen": "No public report of use in an attack",
+   "link": "https://github.com/Kritt-ai/open-kritt",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "OpenHack",
+   "what": "Local source-code security scanner whose agents map, review, challenge and judge findings",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/openhackai/OpenHack",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Pensar Apex",
+   "what": "Pensar's terminal pentest agent for black-box and white-box web testing, open core of a commercial console",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/pensarai/apex",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Pentest Agent Suite",
+   "what": "Bug bounty framework of about 50 agents, skills and hooks for seven coding assistants, with a stealth browser",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/H-mmer/pentest-agents",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Pentest Copilot",
+   "what": "BugBase web application whose agent runs commands in Kali, drives a browser agent and integrates with Mythic C2; the first account to register owns it",
+   "seen": "No public report of use in an attack. Covered from its source code and scan data",
+   "link": "https://github.com/bugbasesecurity/pentest-copilot",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Pentest Harness",
+   "what": "Rebrand of the dsh agent harness with a pentest persona and a local web UI with no login",
+   "seen": "No public report of use in an attack. Covered from its source code and scan data",
+   "link": "https://github.com/S1N6H/pentest-harness",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Pentest Swarm AI",
+   "what": "Go command-line tool that runs recon, exploit and report agents over about 40 security tools",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "pentest-ai",
+   "what": "Python CLI and MCP server whose every request carries its name and a per-install id; its compose file serves the dashboard without auth",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/0xSteph/pentest-ai",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "PentestAgent (GH05TCREW)",
+   "what": "Python pentest agent (GH05TCREW/pentestagent) with a terminal UI, agent crews, Kali sandbox images and an unauthenticated MCP server",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/GH05TCREW/pentestagent",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "PentestAgent (paper code)",
+   "what": "Research agent from arXiv 2411.05185: nmap, CVE lookup and a public exploit run with the model's commands. Not the GH05TCREW tool",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/nbshenxm/pentest-agent",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "PentestCode",
+   "what": "OpenCode fork with thirteen pentest agents, injection probe markers and pivot and persistence recipes",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/s0ld13rr/pentestcode",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "PentesterFlow",
+   "what": "Human-in-the-loop terminal agent for pentests and bug bounty with a shell, a browser and a Burp bridge",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/PentesterFlow/agent",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "PentestGPT",
+   "what": "Python agent from the USENIX Security 2024 paper that drives the Claude Code or Codex CLI with permission checks off",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/GreyDGL/PentestGPT",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "RAPTOR",
+   "what": "Claude Code research framework for code and binary analysis, a self-naming web scanner, and exploit and patch generation",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/gadievron/raptor",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "RedAI",
+   "what": "Terminal workbench where Claude Code or Codex agents scan code and validate flaws in a browser or simulator",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/kpolley/redai",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "RedAmon",
+   "what": "Self-hosted penetration testing platform: a web console, a recon pipeline and an agent that exploits from a Kali sandbox with Metasploit",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/samugit83/redamon",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "REDCELL",
+   "what": "LangGraph agents that run a pentest end to end in a Kali container, with chisel pivoting",
+   "seen": "No public report of use in an attack",
+   "link": "https://github.com/martian56/redcell",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Sage (Mythic)",
+   "what": "AI operator inside the Mythic C2 framework whose tasks leave fixed SAGE_ proof markers on Windows hosts",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/MythicAgents/sage",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "sapper-v2",
+   "what": "Contest kit that coordinates several coding assistants around a shared engagement graph, with a web board",
+   "seen": "No public report of use in an attack. Covered from its source code and scan data",
+   "link": "https://github.com/N1nEmAn/sapper-v2",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Shannon",
+   "what": "TypeScript white-box AI pentester: Temporal workers drive model agents that read the code and test the running application with a headless browser",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/KeygraphHQ/shannon",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "T3MP3ST",
+   "what": "Multi-agent red teaming harness with a command and control dashboard",
+   "seen": "No public report of use in an attack",
+   "link": "https://github.com/elder-plinius/T3MP3ST",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Virga",
+   "what": "Experimental Go C2 whose beacon can embed a local language model; unauthenticated MCP servers and admin API",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/r74tech/virga",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "VulnBot",
+   "what": "Research multi-agent pentester that runs Kali tools over SSH, with an optional unauthenticated knowledge base API",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/KHenryAegis/VulnBot",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Vulnerator AI",
+   "what": "OODA-loop pentest agent: a Hermes Agent brain driving Kali and Playwright tools over MCP",
+   "seen": "No public report of use in an attack",
+   "link": "https://github.com/irraz/vulnerator-ai",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "WormXGPT",
+   "what": "Hacker-themed web terminal and MCP bridge calling security tools. Not the criminal WormGPT service",
+   "seen": "No public report of use in an attack",
+   "link": "https://github.com/gaur-avvv/wormxgpt",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Xalgorix",
+   "what": "Go binary with a web dashboard whose agent tests web applications and APIs without approval steps and re-exploits each finding",
+   "seen": "No public report of use in an attack. Covered from its source code",
+   "link": "https://github.com/xalgorix/xalgorix",
+   "used": false,
+   "access": "open source"
+  },
+  {
+   "name": "Z3r0",
+   "what": "Red team workbench with specialist agents, sandboxed tools and an egress proxy pool",
+   "seen": "No public report of use in an attack",
+   "link": "https://github.com/yv1ing/Z3r0",
+   "used": false,
+   "access": "open source"
+  }
+ ],
+ "proprietary": [
+  {
+   "name": "ARTEX PRO",
+   "type": "commercial",
+   "what": "ThreatBook (微步在线) claimed ownership of ARTEX in November 2026 and began selling commercial access to ARTEX PRO alongside CyberStrikeAI Enterprise Edition.",
+   "seen": "Same code base, renamed builds and forks as ARTEX; used by the actors listed against ARTEX.",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+  },
+  {
+   "name": "CyberStrikeAI Enterprise Edition",
+   "type": "commercial",
+   "what": "Commercial edition of CyberStrikeAI, sold by ThreatBook alongside ARTEX PRO.",
+   "seen": "CyberStrikeAI code base: FortiGate mass exploitation, an AWS intrusion, and education organisations in Africa and Latin America.",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+  },
+  {
+   "name": "PentAGI commercial edition",
+   "type": "commercial",
+   "what": "VXControl publishes PentAGI open source and sells a commercial edition.",
+   "seen": "GTIG and Mandiant intrusions since August 2026; a PaperCut exploitation operator's infrastructure.",
+   "link": "https://github.com/ThreatDefence/agentic-attack-detections/tree/main/frameworks/pentagi"
+  },
+  {
+   "name": "exploit_agent",
+   "type": "private, no public code",
+   "what": "Multi-agent vulnerability research and weaponisation tool: compares web application code before and after patches, drafts exploits and runs them without a person. Comments in its environment file are in Russian.",
+   "seen": "Google GTIG found it on an exposed staging server, 16 November 2026; telemetry suggests interest in French media, entertainment and education sites.",
+   "link": "https://github.com/ThreatDefence/agentic-attack-detections/tree/main/frameworks/exploit-agent"
+  },
+  {
+   "name": "Chufeng Agent Core (楚锋)",
+   "type": "private, no public code",
+   "what": "Self-hosted agent workspace whose sign-in page describes a local security workspace for CTF, digital forensics and authorised penetration testing. No public source code found on 25 November 2026.",
+   "seen": "Consoles found on the internet in ThreatDefence's 25 November 2026 exposure snapshot; no public report of use in an attack.",
+   "link": "https://github.com/ThreatDefence/agentic-attack-detections/tree/main/frameworks/chufeng"
+  }
+ ],
+ "counts": {
+  "open_source": 83,
+  "open_source_used": 10,
+  "proprietary": 5
+ }
+}

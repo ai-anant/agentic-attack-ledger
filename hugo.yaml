@@ -16,6 +16,9 @@ menu:
     - name: "Ledger"
       pageRef: "/incidents"
       weight: 10
+    - name: "Tools"
+      pageRef: "/tools"
+      weight: 12
     - name: "Capabilities"
       pageRef: "/capabilities"
       weight: 15
