@@ -30,7 +30,7 @@ Queried via the CVE Services API on 29 December 2026:
 
 ## Gaps
 
-- The FBI FLASH of 13 November 2026 is not publicly posted; the ledger cites the PSA that references it.
+- The FBI FLASH of 13 November 2026 is posted at TLP:CLEAR on the IC3 site and was read directly on 30 December 2026: https://www.ic3.gov/CSA/2026/261113.pdf
 - Unit 42, Arctic Wolf, Eye Security and Dragos primary posts were read through the ThreatDefence timeline summaries, not fetched directly. Their entries say so.
 - EU Commission and US federal system entries rest on press reporting relayed by the same timeline.
 
