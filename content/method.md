@@ -22,11 +22,13 @@ Each incident gets exactly one entry vector from the list below. CVE age applies
 - **Recent**: 31 to 183 days.
 - **Ancient**: more than 183 days.
 
+Zero-days exploited before publication are counted as new CVEs, with the publication date in `cve_published`.
+
 Empty buckets are reported, not hidden. A zero in the ancient column means no public report here names an older CVE. It does not prove old bugs were not used.
 
 ## Zero-days
 
-A zero-day means exploitation of a vulnerability that was unknown when it was used. The field is true only where a source says so. It is false where no source reports one, including entries whose vector is not recorded; the About page explains that gap.
+A zero-day means exploitation of a vulnerability that was unknown when it was used. The field is true only where a source says so. A zero-day later assigned a CVE keeps `zero_day: true` and `cve_age: "new-cve"`. The field is false where no source reports one, including entries whose vector is not recorded; the About page explains that gap.
 
 ## CWE mapping
 

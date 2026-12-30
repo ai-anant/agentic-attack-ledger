@@ -182,8 +182,6 @@ def audit() -> int:
                 errors.append(f"{label}: vector 'cve' requires at least one CVE id")
             if cve_age not in CVE_AGE_BUCKETS:
                 errors.append(f"{label}: vector 'cve' requires cve_age in {CVE_AGE_BUCKETS}")
-            if zero_day:
-                errors.append(f"{label}: zero_day true conflicts with a published CVE")
             pub_raw = data.get("cve_published")
             if pub_raw is None:
                 errors.append(f"{label}: vector 'cve' requires cve_published")
@@ -194,7 +192,10 @@ def audit() -> int:
                     errors.append(f"{label}: {exc}")
                 else:
                     days = (obs - pub).days
-                    if days < 0:
+                    if zero_day:
+                        if cve_age != "new-cve":
+                            errors.append(f"{label}: zero_day true requires cve_age 'new-cve'")
+                    elif days < 0:
                         errors.append(f"{label}: date {obs} is before cve_published {pub}")
                     else:
                         expected = "new-cve" if days <= 30 else ("recent" if days <= 183 else "ancient")

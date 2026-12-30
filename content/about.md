@@ -11,11 +11,11 @@ An autonomous framework is a speed multiplier. It does not make an old bug new. 
 
 ## What the record shows
 
-- **Zero-days: none reported.** No entry describes a vulnerability that was unknown at the time of use. Several entries do not describe the entry vector at all, so this is an absence of reporting.
+- **Zero-days: one entry.** DIVD recorded two Zammad zero-days exploited on 21 September 2026 and published on 30 September, chained from a stolen session to root. The other entries report no zero-day, and several do not describe the entry vector at all, so this is an absence of reporting.
 - **Most recorded entry vectors are not CVEs.** Exposed secrets, valid credentials, application flaws with no CVE, exposed gateway keys and one breached update channel make up the bulk. The entries that name CVEs are the exception.
-- **The named CVEs are fresh.** CVE-2026-142748 and CVE-2026-105519 were published on 8 and 10 December 2026 and exploited in the days that followed.
+- **Most named CVEs are fresh.** CVE-2026-102489 and CVE-2026-102490 were exploited as zero-days nine days before publication, and CVE-2026-142748 and CVE-2026-105519 were published on 8 and 10 December 2026 and exploited in the days that followed.
 - **No new CWE.** Every weakness mapped is an existing CWE identifier: path equivalence, code injection, unrestricted upload, server-side request forgery, insufficiently protected credentials, hard-coded credentials, download without an integrity check, information exposure. Where the record does not describe the mechanism, the CWE is left empty.
-- **The ancient bucket is empty.** The CVEs named here were days old at exploitation. The government advisories describe weakness classes and name no CVEs at all.
+- **One entry carries older CVEs.** Unit 42's Hermes Agent case maps eight CVEs the actor kept tooling for, the oldest published on 19 December 2025; its confirmed impact came from manual exploitation. The other named-CVE entries were days old at exploitation.
 
 ## How to read an entry
 
