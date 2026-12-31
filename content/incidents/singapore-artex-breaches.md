@@ -19,6 +19,8 @@ sources:
     url: "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex"
   - name: "Cyber Security Agency of Singapore, Media Statement on Recent Reported Cyber Incidents, 13 November 2026"
     url: "https://www.csa.gov.sg/news-events/press-releases/media-statement-on-recent-reported-cyber-incidents/"
+  - name: "The Straits Times, Recent data breaches involved use of AI tools such as Artex by suspects overseas: Police, CSA, 27 December 2026 (updated 30 December 2026)"
+    url: "https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa"
 ---
 
 On 27 December 2026 the Singapore Police Force and the Cyber Security Agency of Singapore published a joint advisory stating that the recent spate of data breaches against organisations in Singapore involved AI-enabled tools, including agentic offensive frameworks, which they believe were deployed by threat actors based overseas.
