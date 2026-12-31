@@ -29,6 +29,14 @@ CVE-2026-138591, published on 1 December 2026, covers ARTEX 0.4.0 to before 0.7.
 
 VulnCheck published CVE-2026-129855 for GHSA-3cjg-8cp8-j269 on 16 November 2026: before 7.8.0 the sandbox terminal server on port 8016 gave an unauthenticated root shell over WebSocket. A second VulnCheck entry covers missing authorization on agent session routes in 4.0.0 to 7.8.0. Version 7.8.0 is dated 11 November 2026. Sources: [ThreatDefence source-code signals](https://github.com/ThreatDefence/agentic-attack-detections/blob/main/frameworks/redamon/source-code-signals.md), [VulnCheck advisory](https://www.vulncheck.com/advisories/redamon-before-7.8.0-unauthenticated-root-shell-via-terminal-pty-websocket).
 
+## HexStrike AI's own CVEs
+
+HexStrike AI carries three published CVEs: CVE-2025-35028 (command injection, published 30 November 2025), CVE-2026-90619 (OS command injection) and CVE-2026-90620 (missing authentication), the last two published 14 September 2026. Sources: CVE records ([CVE-2025-35028](https://www.cve.org/CVERecord?id=CVE-2025-35028), [CVE-2026-90619](https://www.cve.org/CVERecord?id=CVE-2026-90619), [CVE-2026-90620](https://www.cve.org/CVERecord?id=CVE-2026-90620)).
+
+## ARTEX target gate bypassed through a proxy
+
+GHSA-9v26-q86m-gcj3 (High, 21 November 2026): requests sent through a proxy bypass ARTEX's target-gate IP pinning. The gate checks a declared host and its resolved addresses and the direct HTTP transport dials only approved addresses, but with a per-tool proxy, or with the recording proxy when no global proxy is set, the outbound connection is made by the proxy and the approved-IP check does not apply. Affects 0.6.0 to before 0.7.0; fixed in 0.7.0. Source: [GHSA-9v26-q86m-gcj3](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9v26-q86m-gcj3).
+
 ## No authorization check in the framework code
 
 Elastic Security Labs read the source of ARTEX, CyberStrikeAI, Cairn, PentAGI and HexStrike and found none enforces authorization in code by default. Three prompts assert that the model is authorized, and the only default target restrictions are government and education domain blocklists. ARTEX runs its agents in bypass permission mode, its rules-of-engagement scope mechanism was removed and its workers add the assets they record to the task scope automatically; its blocks cover destructive commands such as `rm -rf` and `mkfs` and an allow list that is empty by default. The frameworks also answer blocks by changing route: ARTEX tells workers that a filtered payload or a 404 does not exhaust an intent, and CyberStrikeAI's skills switch proxies, User-Agents and forwarding headers. Source: [Elastic Security Labs, "Inside the loop: Five AI attack frameworks that never ask permission", 13 November 2026](https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex).

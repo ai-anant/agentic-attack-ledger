@@ -11,7 +11,7 @@ An autonomous framework is a speed multiplier. It does not make an old bug new. 
 
 ## What the record shows
 
-- **Zero-days: one entry.** DIVD recorded two Zammad zero-days exploited on 21 September 2026 and published on 30 September, chained from a stolen session to root. The other entries report no zero-day, and several do not describe the entry vector at all, so this is an absence of reporting.
+- **Zero-days: two entries.** DIVD recorded two Zammad zero-days exploited on 21 September 2026 and published on 30 September, chained from a stolen session to root. Amazon recorded Cairn agents finding a path traversal in MONAI Label, exploited on 8 September 2026 and published as CVE-2026-133968 on 16 December. The other entries report no zero-day, and several do not describe the entry vector at all, so this is an absence of reporting.
 - **Most recorded entry vectors are not CVEs.** Exposed secrets, valid credentials, application flaws with no CVE, exposed gateway keys and one breached update channel make up the bulk. The entries that name CVEs are the exception.
 - **Most named CVEs are fresh.** CVE-2026-102489 and CVE-2026-102490 were exploited as zero-days nine days before publication, and CVE-2026-142748 and CVE-2026-105519 were published on 8 and 10 December 2026 and exploited in the days that followed.
 - **No new CWE.** Every weakness mapped is an existing CWE identifier: path equivalence, code injection, unrestricted upload, server-side request forgery, insufficiently protected credentials, hard-coded credentials, download without an integrity check, information exposure. Where the record does not describe the mechanism, the CWE is left empty.

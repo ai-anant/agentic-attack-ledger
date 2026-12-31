@@ -77,11 +77,11 @@ open_rows.sort(key=lambda r: (0 if r["used"] else 1, r["name"].lower()))
 # proprietary entries
 proprietary = [
     {"name": "ARTEX PRO", "type": "commercial",
-     "what": "ThreatBook (微步在线) claimed ownership of ARTEX in November 2026 and began selling commercial access to ARTEX PRO alongside CyberStrikeAI Enterprise Edition.",
+     "what": "ThreatBook (微步在线) claims ownership of ARTEX and sells ARTEX PRO inside its RedAgents.Ai service. ThreatBook says ARTEX was a personal project of its RedAgents product lead and that it acquired CyberStrikeAI in September 2026.",
      "seen": "Same code base, renamed builds and forks as ARTEX; used by the actors listed against ARTEX.",
      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"},
     {"name": "CyberStrikeAI Enterprise Edition", "type": "commercial",
-     "what": "Commercial edition of CyberStrikeAI, sold by ThreatBook alongside ARTEX PRO.",
+     "what": "Commercial edition of CyberStrikeAI, sold by ThreatBook alongside ARTEX PRO. ThreatBook says it acquired CyberStrikeAI in September 2026 and deleted the open-source repository on 26 November 2026; Team Cymru separately reports the developer has ties to Chinese state-linked bodies, a claim ThreatBook's account does not address.",
      "seen": "CyberStrikeAI code base: FortiGate mass exploitation, an AWS intrusion, and education organisations in Africa and Latin America.",
      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"},
     {"name": "PentAGI commercial edition", "type": "commercial",
@@ -98,11 +98,29 @@ proprietary = [
      "link": "https://github.com/ThreatDefence/agentic-attack-detections/tree/main/frameworks/chufeng"},
 ]
 
+
+comparison = [
+    {"name": "ARTEX", "public_since": "26 Jul 2026; repository pulled 8 Oct 2026, forks and ARTEX PRO continue", "licence": "AGPL-3.0",
+     "human_role": "Chat steering; agents run in bypass-permission mode; three approval rules on since 20 Nov in the maintained fork",
+     "exposed": "2,753 (Cato, 15 Nov); 969 live via favicon (ReversingLabs)", "status": "In the wild: state and criminal"},
+    {"name": "CyberStrikeAI", "public_since": "Nov 2025; repository pulled 26 Nov 2026", "licence": "Apache-2.0",
+     "human_role": "Approval mode exists, off by default", "exposed": "2,383", "status": "In the wild: criminal"},
+    {"name": "Cairn", "public_since": "Apr 2026", "licence": "AGPL-3.0; commercial edition exists",
+     "human_role": "Hints on the board; 2 of 3 worker adapters skip approval", "exposed": "23; 20+ malicious panels (NorForge)",
+     "status": "In the wild: criminal, espionage-linked"},
+    {"name": "PentAGI", "public_since": "Early 2025", "licence": "MIT",
+     "human_role": "Ask tool exists; ASK_USER=false in the compose file", "exposed": "775",
+     "status": "In the wild: intrusion and persistence at several organisations (GTIG)"},
+    {"name": "HexStrike AI", "public_since": "Jul 2025", "licence": "MIT",
+     "human_role": "Set by the calling AI client", "exposed": "Not counted", "status": "Seen in incident response; GTIG lists experimentation"},
+]
+
 out = {
     "source": "Tool descriptions and 'seen in' summaries: ThreatDefence, agentic-attack-detections (MIT), frameworks table and per-framework folders, retrieved 30 December 2026. Proprietary entries from the reports linked per row.",
     "generated": "tools/make-tools-data.py",
     "open_source": open_rows,
     "proprietary": proprietary,
+    "comparison": comparison,
     "counts": {
         "open_source": len(open_rows),
         "open_source_used": sum(1 for r in open_rows if r["used"]),

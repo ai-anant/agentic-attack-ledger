@@ -59,6 +59,37 @@
     </table>
   </div>
 
+  <h2>Five frameworks compared</h2>
+  <p>From <a href="https://github.com/douglasmun/Douglas-Guidebook/blob/main/Agentic_AI_Attack_Frameworks_Ghost_in_the_Loop_v1.0_TLP-CLEAR.pdf" rel="nofollow noopener">Ghost in the Loop v1.3</a>, 15 December 2026. Exposed-server counts are a Cato Networks snapshot for 15 November 2026; the 969 ARTEX figure is a ReversingLabs favicon pivot.</p>
+
+  <div class="table-scroll">
+    <table class="ledger tools-table">
+      <caption class="sr-only">Five agentic offensive frameworks compared</caption>
+      <thead>
+        <tr>
+          <th scope="col">Framework</th>
+          <th scope="col">Public since</th>
+          <th scope="col">Licence</th>
+          <th scope="col">Default human role</th>
+          <th scope="col">Exposed servers</th>
+          <th scope="col">Status</th>
+        </tr>
+      </thead>
+      <tbody>
+      {{- range $d.comparison }}
+        <tr>
+          <td class="cell-tool"><span class="tool-name">{{ .name }}</span></td>
+          <td>{{ .public_since }}</td>
+          <td>{{ .licence }}</td>
+          <td class="cell-what">{{ .human_role }}</td>
+          <td>{{ .exposed }}</td>
+          <td>{{ .status }}</td>
+        </tr>
+      {{- end }}
+      </tbody>
+    </table>
+  </div>
+
   <p class="note">Source for the open-source rows: <a href="https://github.com/ThreatDefence/agentic-attack-detections" rel="nofollow noopener">ThreatDefence, agentic-attack-detections</a> (MIT licence), frameworks table and per-framework folders, retrieved 30 December 2026. Proprietary entries cite the report linked on the name.</p>
 </article>
 {{ end }}

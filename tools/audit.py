@@ -35,6 +35,10 @@ CVE_RE = re.compile(r"^CVE-\d{4}-\d{4,}$")
 CWE_RE = re.compile(r"^CWE-\d+$")
 
 CWE_NAMES = {
+    "CWE-915": "Improperly Controlled Modification of Dynamically-Determined Object Attributes",
+    "CWE-639": "Authorization Bypass Through User-Controlled Key",
+    "CWE-287": "Improper Authentication",
+    "CWE-22": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
     "CWE-41": "Improper Resolution of Path Equivalence",
     "CWE-89": "Improper Neutralization of Special Elements used in an SQL Command (SQL Injection)",
     "CWE-305": "Authentication Bypass by Primary Weakness",
@@ -334,6 +338,13 @@ def audit() -> int:
                 names.append(t.get("name"))
             if len(names) != len(set(names)):
                 errors.append("data/tools.json: duplicate tool names")
+            comp = tools.get("comparison") or []
+            if not isinstance(comp, list) or len(comp) != 5:
+                errors.append("data/tools.json: comparison must list the five frameworks")
+            for t in comp if isinstance(comp, list) else []:
+                for k in ("name", "public_since", "licence", "human_role", "exposed", "status"):
+                    if not t.get(k):
+                        errors.append(f"tools: comparison row missing {k}: {t.get('name')!r}")
             counts = tools.get("counts") or {}
             if (counts.get("open_source") != len(opens)
                     or counts.get("proprietary") != len(props)
