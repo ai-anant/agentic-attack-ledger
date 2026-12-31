@@ -79,4 +79,4 @@ The ledger is built from public reporting. These are the primary sources worth r
 - [CVE-2026-105519](https://www.cve.org/CVERecord?id=CVE-2026-105519), IIS path-equivalence remote code execution, published 10 December 2026.
 - [CVE-2026-138591](https://www.cve.org/CVERecord?id=CVE-2026-138591), ARTEX recording proxy credential leak, published 1 December 2026.
 - [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748), .NET Framework code injection, published 8 December 2026.
-- [CVE-2026-133968](https://www.cve.org/CVERecord?id=CVE-2026-133968), MONAI Label path traversal in datastore upload endpoints (GHSA-qc22-rmgc-vg94), published 16 December 2026.
+- [CVE-2026-133968](https://www.cve.org/CVERecord?id=CVE-2026-133968), MONAI Label path traversal in datastore upload endpoints (GHSA-qc22-rmgc-vg94), published 20 November 2026.
