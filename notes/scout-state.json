@@ -517,7 +517,16 @@
   "feed:https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan": "2026-12-30T13:30Z",
   "feed:https://www.reversinglabs.com/blog/securing-software-from-agentic-code-to-quantum-readiness-spectra-assure-2026-year-in-review": "2026-12-30T20:30Z",
   "feed:https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/": "2026-12-30T21:30Z",
-  "feed:https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/": "2026-12-30T22:30Z"
+  "feed:https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/": "2026-12-30T22:30Z",
+  "td-ioc:https://github.com/usestrix/strix/blob/8ec54d9e2bd4f4c3b87afcdfdd6e9819f9964d30/strix/interface/utils.py#L1055-L1057": "2026-12-31T01:30Z",
+  "td-ioc:https://github.com/usestrix/strix/blob/cd443cebc7be1518a30fdc8e0c7b17bbc0528449/strix/skills/vulnerabilities/xss.md#L72": "2026-12-31T01:30Z",
+  "td-ioc:https://github.com/Armur-Ai/Pentest-Swarm-AI/blob/214218510a35935efd19a4f073ab760bc50650ed/internal/agent/exploit/crlfspec.go#L13-L20": "2026-12-31T01:30Z",
+  "td-ioc:https://github.com/Armur-Ai/Pentest-Swarm-AI/blob/214218510a35935efd19a4f073ab760bc50650ed/internal/agent/exploit/reflectionspec.go#L15": "2026-12-31T01:30Z",
+  "td-ioc:https://github.com/openhackai/OpenHack/blob/b969e92ef10d85e7d09cd8c68bdb72fb4bdd1176/src/harnesses/pentest/engine/src/ph4/marker.py#L21": "2026-12-31T01:30Z",
+  "td-ioc:https://github.com/openhackai/OpenHack/blob/b969e92ef10d85e7d09cd8c68bdb72fb4bdd1176/src/harnesses/pentest/engine/src/ph4/assets/recon_probe.py#L73": "2026-12-31T01:30Z",
+  "td-ioc:https://github.com/openhackai/OpenHack/blob/b969e92ef10d85e7d09cd8c68bdb72fb4bdd1176/src/harnesses/pentest/engine/src/ph4/assets/recon_probe.py#L139": "2026-12-31T01:30Z",
+  "td-ioc:https://github.com/openhackai/OpenHack/blob/b969e92ef10d85e7d09cd8c68bdb72fb4bdd1176/src/harnesses/pentest/runner.ts#L130": "2026-12-31T01:30Z",
+  "td-fw:bountyforge": "2026-12-31T01:30Z"
  },
- "last_run": "2026-12-31T00:30Z"
+ "last_run": "2026-12-31T01:30Z"
 }
