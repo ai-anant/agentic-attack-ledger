@@ -1,0 +1,2004 @@
+{
+  "generated": "by tools/audit.py",
+  "count": 50,
+  "zero_days_reported": 2,
+  "vector_classes": {
+    "cve": 7,
+    "exposed-secret": 4,
+    "valid-credential": 11,
+    "application-flaw": 10,
+    "misconfiguration": 1,
+    "software-vulnerability-unnamed": 6,
+    "supply-chain": 1,
+    "operator-exposure": 2,
+    "not-recorded": 8
+  },
+  "cve_age_buckets": {
+    "new-cve": 4,
+    "recent": 1,
+    "ancient": 2
+  },
+  "cwe_ids": [
+    "CWE-200",
+    "CWE-22",
+    "CWE-287",
+    "CWE-305",
+    "CWE-306",
+    "CWE-41",
+    "CWE-434",
+    "CWE-470",
+    "CWE-494",
+    "CWE-522",
+    "CWE-639",
+    "CWE-732",
+    "CWE-798",
+    "CWE-863",
+    "CWE-89",
+    "CWE-915",
+    "CWE-918",
+    "CWE-94"
+  ],
+  "incidents": [
+    {
+      "slug": "lithuania-e-government-gateway-attack",
+      "url": "/incidents/lithuania-e-government-gateway-attack/",
+      "title": "Lithuania's e-government gateway breached, 2.9 million accounts exposed",
+      "standfirst": "VSSA says attackers reached the E-Government Gateway through the Geological Survey's connection channels and took data on 2.9 million accounts, with AI tools suspected.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "Unspecified AOF"
+      ],
+      "weakness": "Unnamed weakness in an internal component of the gateway, reached through the Geological Survey's normal connection channels under a data-exchange agreement",
+      "vector": "software-vulnerability-unnamed",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "Officials describe access through a trusted partner channel and an unnamed weakness in an internal component; no CVE and no named framework appears in the statements.",
+      "target": "Lithuania's State Information Resources Interoperability Platform (VIISP, the E-Government Gateway) and its users, plus the Migration Information System (MIGRIS)",
+      "sector": "Government",
+      "first_seen": "31 December 2026",
+      "outcome": "Data on 2.9 million accounts taken (2.7 million individuals and 200,000 legal entities), including personal codes, about 200,000 bank account numbers and several tens of thousands of addresses; NKSC alert raised to its highest level",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "LRT.lt, Per 30 min. ataką pavogė 2,9 mln. naudotojų duomenų: paaiškino, ko nedaryti gyventojams (VSSA statement), 1 January 2027",
+          "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3162109/per-30-min-ataka-pavoge-2-9-mln-naudotoju-duomenu-paaiskino-ko-nedaryti-gyventojams"
+        },
+        {
+          "name": "LRT.lt, Įsilaužta į „Elektroninius valdžios vartus“: galėjo būti pasiekti gyventojų duomenys, 31 December 2026",
+          "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3161380/isilauzta-i-elektroninius-valdzios-vartus-galejo-buti-pasiekti-gyventoju-duomenys"
+        },
+        {
+          "name": "LRT.lt (BNS), Dėl kibernetinio incidento sustabdyta Geologijos tarnybos informacinių sistemų veikla, 31 December 2026",
+          "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3161235/del-kibernetinio-incidento-sustabdyta-geologijos-tarnybos-informaciniu-sistemu-veikla"
+        },
+        {
+          "name": "LRT.lt, Agentūra: įsilaužiant į valstybės duomenų sistemą intensyviai naudotos DI priemonės, 1 January 2027",
+          "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3162066/agentura-isilauziant-i-valstybes-duomenu-sistema-intensyviai-naudotos-di-priemones"
+        },
+        {
+          "name": "Delfi (ELTA), Nuo sekmadienio galėsite pasitikrinti, ar nutekinti jūsų duomenys: ką reikia žinoti?, 2 January 2027 (archived copy)",
+          "url": "https://web.archive.org/web/20270102123935/https://www.delfi.lt/naujienos/lietuvoje/griksas-po-kibernetines-atakos-suburta-darbo-grupe-iki-auksciausio-lygio-pakeltas-nksc-budrumas-120355755/"
+        },
+        {
+          "name": "LRT.lt (BNS), Ministras Grikšas: sekmadienį gyventojai galės pasitikrinti, ar jų duomenys buvo pavogti, 2 January 2027",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3163033/ministras-griksas-sekmadieni-gyventojai-gales-pasitikrinti-ar-ju-duomenys-buvo-pavogti"
+        }
+      ]
+    },
+    {
+      "slug": "virginia-cyber-emergency",
+      "url": "/incidents/virginia-cyber-emergency/",
+      "title": "Virginia declares cyber emergency after AI-enabled attacks on state agencies",
+      "standfirst": "Governor Spanberger signed Executive Order 27 on 31 December 2026 after attacks on social services, unemployment and wildlife systems, citing artificial intelligence that speeds attacks up.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "Unspecified AOF"
+      ],
+      "weakness": "Not recorded; the order cites a .NET attack on eight systems across four agencies plus attacks on social services, unemployment and a wildlife vendor",
+      "vector": "not-recorded",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "The order attributes the escalation to artificial intelligence speeding up attacks and names no framework, entry vector or CVE, so the record stays at class level.",
+      "target": "Virginia state agencies, including the Department of Social Services and the Department of Wildlife Resources, and a third-party vendor",
+      "sector": "Government",
+      "first_seen": "24 and 25 December 2026",
+      "outcome": "45-day state of emergency from 31 December 2026, up to USD 12 million in emergency funds, National Guard activated to state active duty, emergency procurement authorised",
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": "Governor of Virginia, Governor Spanberger Declares State of Emergency in Response to Escalating Cyber Threats Across Virginia, 31 December 2026",
+          "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+        },
+        {
+          "name": "Governor of Virginia, Executive Order 27 (2026): Declaration of a State of Emergency Due to Escalating Cyber Threats, 31 December 2026",
+          "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
+        },
+        {
+          "name": "BleepingComputer, Virginia declares state of emergency over escalating AI cyberattacks, 31 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "slug": "csa-numa-agent-crew",
+      "url": "/incidents/csa-numa-agent-crew/",
+      "title": "CSA: Numa, a harness whose rule book declares every engagement authorised",
+      "standfirst": "A Cloud Security Alliance note gathers four reports on Numa, an agent harness whose Russian-language rule book treats the operator's own job as proof of authorisation.",
+      "actor": "Russian-speaking operator (Numa crew)",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "Numa"
+      ],
+      "weakness": "SQL injection, Twig template injection, test/test credentials, an unauthenticated Redis and CVE-2021-32648",
+      "vector": "application-flaw",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-89",
+          "name": "Improper Neutralization of Special Elements used in an SQL Command (SQL Injection)"
+        },
+        {
+          "id": "CWE-915",
+          "name": "Improperly Controlled Modification of Dynamically-Determined Object Attributes"
+        },
+        {
+          "id": "CWE-94",
+          "name": "Improper Control of Generation of Code (Code Injection)"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "The record mixes vectors across episodes, so the class is the most common one; one episode used CVE-2021-32648 and the language model behind Numa is not recorded.",
+      "target": "Ukrainian municipal and government systems, retailers in six countries, a Ukrainian crypto exchange and a hosted HaloPSA tenant",
+      "sector": "Government, retail, financial services, IT services",
+      "first_seen": "October 2026 (reported as active since July 2026)",
+      "outcome": "82,584 catalogue records read at an Italian fashion house, super-admin access and payment-provider keys taken at a crypto exchange, 3.7 GB taken from a municipal hosting platform, and anonymous tickets created in a hosted HaloPSA tenant",
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": "Cloud Security Alliance, Numa: Inside an AI Agent Attack Crew That Calls Every Job Authorized, 31 December 2026",
+          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-numa-ai-agent-attack-crew-authorized-frami/"
+        },
+        {
+          "name": "Lupovis, Halo2Shell: an AI pentest crew was opening anonymous tickets on Halo 24 days before the exploit, 28 December 2026",
+          "url": "https://www.lupovis.io/blog/halo2shell-numa-anonymous-tickets-24-days-before"
+        },
+        {
+          "name": "Lupovis, An AI agent was aimed at Ukraine's police network, 23 November 2026",
+          "url": "https://www.lupovis.io/blog/ai-agent-ukraine-police-network-municipal-platform-breach"
+        },
+        {
+          "name": "Lupovis, The authorised pentest nobody authorised: one AI agent working a dozen retail shops, 16 December 2026",
+          "url": "https://www.lupovis.io/blog/ai-agent-authorised-pentest-retail-shops"
+        },
+        {
+          "name": "Lupovis, An AI agent broke into a crypto exchange, then went hunting for the wallets, 16 December 2026",
+          "url": "https://www.lupovis.io/blog/ai-agent-crypto-exchange-wallet-hunt"
+        },
+        {
+          "name": "Andrea Palmieri, Numa: reading the manual behind the IOCs, 28 December 2026",
+          "url": "https://andpalmier.com/posts/numa-manual-behind-iocs/"
+        }
+      ]
+    },
+    {
+      "slug": "orlando-health-artex-attack",
+      "url": "/incidents/orlando-health-artex-attack/",
+      "title": "Orlando Health: Epic EHR offline during ARTEX intrusion",
+      "standfirst": "Orlando Health took select systems offline on 20 December 2026, later named ARTEX as the tool behind the attack, and restored its Epic health record on 31 December.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Not disclosed; the health system has not said how the attack began",
+      "vector": "not-recorded",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "The health system's notices name ARTEX and the systems affected but describe no entry point, no weakness and no CVE, so the vector is left not recorded.",
+      "target": "Orlando Health hospitals and facilities in Florida and Alabama",
+      "sector": "Healthcare",
+      "first_seen": "20 December 2026",
+      "outcome": "Epic electronic health record offline from 20 December and restored across hospitals and facilities in Florida and Alabama on 31 December, emergency rooms open, MyChart partly unavailable, repeated staff password resets, other systems reconnected in phases",
+      "date": "2026-12-29",
+      "sources": [
+        {
+          "name": "BleepingComputer, Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack, 26 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+        },
+        {
+          "name": "WBRC, Orlando Health aims to have systems back online by Thursday morning after cyberattack, 29 December 2026",
+          "url": "https://www.wbrc.com/2026/12/29/orlando-health-aims-have-systems-back-online-by-thursday-morning-after-cyberattack/"
+        },
+        {
+          "name": "Osceola News Gazette, UPDATE: Orlando Health reports full restoration of digital system following Christmas week cyberattack, 31 December 2026",
+          "url": "https://www.aroundosceola.com/news/update-orlando-health-reports-full-restoration-digital-system-following-christmas-week"
+        }
+      ]
+    },
+    {
+      "slug": "groupib-caravancrawler-uzbekistan",
+      "url": "/incidents/groupib-caravancrawler-uzbekistan/",
+      "title": "Group-IB: PentestCode agents log access to 37 systems across Uzbekistan",
+      "standfirst": "Group-IB found an exposed operator server holding PentestCode working files, which record access to 37 systems across Uzbekistan in about 16 hours in October 2026.",
+      "actor": "CaravanCrawler (Group-IB tracking name)",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "PentestCode"
+      ],
+      "weakness": "ProxyShell, Check Point, Jenkins, Zimbra and GitLab CVEs, plus default credentials, leaked secrets and unauthenticated data services",
+      "vector": "cve",
+      "cve_age": "ancient",
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-306",
+          "name": "Missing Authentication for Critical Function"
+        },
+        {
+          "id": "CWE-798",
+          "name": "Use of Hard-coded Credentials"
+        },
+        {
+          "id": "CWE-918",
+          "name": "Server-Side Request Forgery (SSRF)"
+        }
+      ],
+      "cves": [
+        "CVE-2021-34473",
+        "CVE-2021-34523",
+        "CVE-2024-23897",
+        "CVE-2024-24919",
+        "CVE-2025-68645",
+        "CVE-2026-19478"
+      ],
+      "cve_published": "2021-07-14",
+      "class_note": "The agents' own records name six CVE identifiers across five products, the earliest published on 14 July 2021, so the bucket is ancient; default credentials and unauthenticated services account for the other access recorded.",
+      "target": "Internet-facing systems in Uzbekistan; government, financial, telecommunications, hosting and enterprise organisations",
+      "sector": "Government, finance, telecommunications, hosting, enterprise",
+      "first_seen": "12 to 13 October 2026 (reported 28 December 2026)",
+      "outcome": "Agents recorded 9,378 hosts, 15,703 services and 893 findings, logged access to 37 systems, one of them a honeypot, and made changes including an administrator API key and a task injected into a production message broker",
+      "date": "2026-12-28",
+      "sources": [
+        {
+          "name": "Group-IB, CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours, 28 December 2026",
+          "url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/"
+        },
+        {
+          "name": "The Record, AI agents breached dozens of systems in Uzbekistan hacking campaign, 30 December 2026",
+          "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"
+        }
+      ]
+    },
+    {
+      "slug": "singapore-artex-breaches",
+      "url": "/incidents/singapore-artex-breaches/",
+      "title": "Singapore police and CSA tie data breaches to ARTEX",
+      "standfirst": "SPF and CSA said recent data breaches in Singapore involved agentic offensive frameworks, particularly ARTEX, and that police have identified suspects based overseas.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX",
+        "CyberStrikeAI",
+        "Cairn"
+      ],
+      "weakness": "Credentials or secrets exposed in public assets, misconfigured systems, and inadequately secured internet-facing applications and APIs",
+      "vector": "not-recorded",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "SPF and CSA name three classes of weakness behind the breaches but attribute none of them to a specific breach, so no single entry vector is recorded.",
+      "target": "Organisations in Singapore",
+      "sector": "Cross-sector",
+      "first_seen": "not recorded in the advisory",
+      "outcome": "Data breaches at multiple Singapore organisations; police have identified individuals possibly linked to some attacks and sought help from foreign counterparts; no figures published",
+      "date": "2026-12-27",
+      "sources": [
+        {
+          "name": "Singapore Police Force and Cyber Security Agency of Singapore, joint advisory on investigations into the cyberattacks in Singapore, including the use of agentic offensive frameworks such as Artex, 27 December 2026",
+          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex"
+        },
+        {
+          "name": "Cyber Security Agency of Singapore, Media Statement on Recent Reported Cyber Incidents, 13 November 2026",
+          "url": "https://www.csa.gov.sg/news-events/press-releases/media-statement-on-recent-reported-cyber-incidents/"
+        },
+        {
+          "name": "The Straits Times, Recent data breaches involved use of AI tools such as Artex by suspects overseas: Police, CSA, 27 December 2026 (updated 30 December 2026)",
+          "url": "https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa"
+        }
+      ]
+    },
+    {
+      "slug": "socradar-artex-government-campaigns",
+      "url": "/incidents/socradar-artex-government-campaigns/",
+      "title": "SOCRadar: five ARTEX campaigns against U.S. government networks",
+      "standfirst": "Five exposed ARTEX working directories showed agents probing 51 U.S. government organisations, breaching defence suppliers and registering on a DoD platform as an Air Force colonel.",
+      "actor": "Unattributed (five ARTEX campaigns)",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "An exposed upload function, SQL injection, template injection, a default administrator password and self-registration on a DoD DevSecOps platform",
+      "vector": "application-flaw",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-434",
+          "name": "Unrestricted Upload of File with Dangerous Type"
+        },
+        {
+          "id": "CWE-89",
+          "name": "Improper Neutralization of Special Elements used in an SQL Command (SQL Injection)"
+        },
+        {
+          "id": "CWE-94",
+          "name": "Improper Control of Generation of Code (Code Injection)"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "No CVE in Campaigns 1 to 3. The documented entries are web application flaws and one default password; the health department entry point and the outcome of an SSRF assessment were not recorded.",
+      "target": "U.S. government organisations, defence suppliers, a firearms manufacturer and a federal health department",
+      "sector": "Government, defence, manufacturing",
+      "first_seen": "November to December 2026 (reported 23 December 2026)",
+      "outcome": "12 GB of backups and uploads taken from a firearms manufacturer, code execution at three defence suppliers, 14 administrator password hashes from a federal health department platform, and low-privilege access tokens from a DoD DevSecOps platform",
+      "date": "2026-12-23",
+      "sources": [
+        {
+          "name": "SOCRadar Threat Research Unit, ARTEX Agents Against U.S. Government Networks, 23 December 2026",
+          "url": "https://socradar.io/research/artex-agents-us-government-networks/"
+        }
+      ]
+    },
+    {
+      "slug": "exposed-aof-servers",
+      "url": "/incidents/exposed-aof-servers/",
+      "title": "The attackers left their own consoles open",
+      "standfirst": "Microsoft found hundreds of exposed attacker-controlled AOF servers, including conversations with agents, work files and configurations.",
+      "actor": "Unattributed operators",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "CyberStrikeAI",
+        "ARTEX",
+        "Other AOFs"
+      ],
+      "weakness": "Internet-exposed attacker-operated AOF instances and work directories",
+      "vector": "operator-exposure",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-200",
+          "name": "Exposure of Sensitive Information to an Unauthorized Actor"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "Attacker-operated AOF consoles and work directories left exposed to the internet. Not a victim entry vector.",
+      "target": "Attacker-operated AOF servers",
+      "sector": "Not applicable",
+      "first_seen": "Published 23 December 2026",
+      "outcome": "Prompts, tool history, findings and configurations analysed; one operator's spend estimated at $30 for 25 targets and 1.6 billion tokens",
+      "date": "2026-12-23",
+      "sources": [
+        {
+          "name": "Microsoft Security Blog, Behind the prompts: What agentic attackers' own conversations reveal, 23 December 2026",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+        },
+        {
+          "name": "BankInfoSecurity, Inside the Rise of Chaotic AI Autonomous Hacking, 30 December 2026",
+          "url": "https://www.bankinfosecurity.com/inside-rise-chaotic-ai-autonomous-hacking-a-33851"
+        }
+      ]
+    },
+    {
+      "slug": "atos-rhysida-opencode-aof",
+      "url": "/incidents/atos-rhysida-opencode-aof/",
+      "title": "Atos: a Rhysida affiliate built an agentic framework on OpenCode",
+      "standfirst": "An exposed workstation backup held a Rhysida affiliate's OpenCode setup, with 49 saved AI sessions and records of more than 25 intrusion threads in six countries over 40 days.",
+      "actor": "Rhysida affiliate",
+      "actor_class": "criminal",
+      "frameworks": [
+        "OpenCode"
+      ],
+      "weakness": "Domain credentials supplied to an AI coding agent, with the origin of the second account not recorded",
+      "vector": "valid-credential",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-522",
+          "name": "Insufficiently Protected Credentials"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "No CVE or zero-day is involved. The operator supplied domain credentials to the agent, and the source of the credential that worked is not in the record.",
+      "target": "Organisations in six countries, with deployment plans for 252 hosts across four UK domains",
+      "sector": "Not recorded",
+      "first_seen": "5 October 2026",
+      "outcome": "711.72 GB of exfiltrated data recorded, 18 encryptor builds recovered, and 252 hosts across four UK domains in deployment plans; ransomware deployment remained with human operators",
+      "date": "2026-12-22",
+      "sources": [
+        {
+          "name": "Atos Threat Research Center, Rhysida's Agentic Offensive Framework: From OpenCode to Ransomware Operations, 22 December 2026",
+          "url": "https://www.atos.ai/en/news-insights/blog/rhysidas-agentic-offensive-framework-opencode-ransomware-operations"
+        },
+        {
+          "name": "Atos Threat Research Center, Rhysida's Agentic Offensive Framework: From OpenCode to Ransomware Operations, report PDF, 22 December 2026",
+          "url": "https://www.atos.ai/sites/default/files/2026-12/atos-tirc-rhysidas-agentic-offensive-framework.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "unit42-artex-prompts-ai-decoys",
+      "url": "/incidents/unit42-artex-prompts-ai-decoys/",
+      "title": "Unit 42: ARTEX prompts captured by AI decoys",
+      "standfirst": "Unit 42 ran decoys posing as exposed Ollama servers. An ARTEX operation added them as model backends and sent 616 task prompts, including agents' reports from other targets.",
+      "actor": "Unattributed",
+      "actor_class": "criminal",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Default and weak passwords, a leaked payment key and SQL injection in small shops and finance systems",
+      "vector": "application-flaw",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-522",
+          "name": "Insufficiently Protected Credentials"
+        },
+        {
+          "id": "CWE-89",
+          "name": "Improper Neutralization of Special Elements used in an SQL Command (SQL Injection)"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "No CVE named. The reported entry points are a default password, a payment key exposed by an unauthenticated redirect and SQL injection in web applications.",
+      "target": "Small online shops and card platforms, a company finance system and an online mall",
+      "sector": "Retail, financial services",
+      "first_seen": "26 October to 2 December 2026",
+      "outcome": "616 task prompts captured; agent-reported results from other targets include a payment provider's merchant private key leaked by an unauthenticated redirect, a finance system opened with a default password and 46 bank account records read, and a working SQL injection on an online mall",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "Unit 42 timely threat intel, ARTEX Agent Prompts and Attacks, 21 December 2026",
+          "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt"
+        }
+      ]
+    },
+    {
+      "slug": "storm-3429-ivanti-itsm",
+      "url": "/incidents/storm-3429-ivanti-itsm/",
+      "title": "Storm-3429: Ivanti ITSM secrets signed in to Entra ID",
+      "standfirst": "An AOF automated a campaign using client secrets stored in Ivanti ITSM, signing in as tenant application integrations and reading Microsoft Graph and mailboxes.",
+      "actor": "Storm-3429",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "Unspecified AOF"
+      ],
+      "weakness": "Valid Ivanti ITSM integration client secrets from a breached Ivanti credential database",
+      "vector": "exposed-secret",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-522",
+          "name": "Insufficiently Protected Credentials"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "Client secrets stored in a third-party ITSM database, then used as Entra application credentials. No CVE involved.",
+      "target": "Organisations using Ivanti ITSM with Microsoft 365 integrations",
+      "sector": "Cross-sector",
+      "first_seen": "18–21 December 2026",
+      "outcome": "Graph enumeration, new client secrets and certificates added to other applications, storage account keys and AKS admin credentials retrieved, mailbox searches",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "Microsoft Security Blog, Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access, 22 December 2026",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+        },
+        {
+          "name": "Ivanti IT Service Management Security Incident advisory, 21 December 2026",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+        }
+      ]
+    },
+    {
+      "slug": "us-justice-department-alert-system",
+      "url": "/incidents/us-justice-department-alert-system/",
+      "title": "US Justice Department: ARTEX logs led researchers to a breached alert system",
+      "standfirst": "Gambit Security traced an intrusion into a crisis communications system for federal staff after the attackers left logs on an ARTEX server. Files were copied on 10 December 2026.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "A vulnerability in a widely used Microsoft platform, not publicly identified",
+      "vector": "software-vulnerability-unnamed",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "The reporting describes a Microsoft platform flaw used to reach the system and says the exact vulnerability was not publicly identified, so the entry is recorded as an unnamed software vulnerability.",
+      "target": "US Department of Justice crisis communications and emergency alert system for federal employees",
+      "sector": "Government",
+      "first_seen": "10 December 2026",
+      "outcome": "Files copied from the system's databases on 10 December; Gambit Security said the data is believed to include phone numbers and text communications; the department took the system offline and reported no significant service disruptions",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "POLITICO, Justice Department investigating cyberattack on legacy system, 16 December 2026 (archived copy)",
+          "url": "https://web.archive.org/web/20261217031517/https://www.politico.com/news/2026/12/16/doj-cyberattack-legacy-system-ai-microsoft-01216051"
+        },
+        {
+          "name": "The Hacker News, Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools, 17 December 2026",
+          "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+        }
+      ]
+    },
+    {
+      "slug": "unit42-inception-extortion",
+      "url": "/incidents/unit42-inception-extortion/",
+      "title": "Unit 42: Inception extortion actor ran ARTEX",
+      "standfirst": "Unit 42 tied ARTEX to Inception (CL-CRI-1331), a Com-affiliated extortion brand, after an operator exposed an ARTEX console on port 8787 during an incident.",
+      "actor": "Inception (CL-CRI-1331)",
+      "actor_class": "criminal",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Credentials obtained through vishing and phishing kits, the group's usual initial access",
+      "vector": "valid-credential",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "No software vulnerability named. Unit 42 describes the group's standard entry as vishing and phishing kits.",
+      "target": "Healthcare, manufacturing, high technology and retail organisations",
+      "sector": "Cross-sector",
+      "first_seen": "Reported 15 December 2026",
+      "outcome": "ARTEX console briefly exposed on port 8787; attacker directories, temporary email addresses and task files left in logs",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Unit 42, ARTEX Agentic Offensive Framework Use Tied to CL-CRI-1331 (Inception Extortion Brand), 15 December 2026",
+          "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt"
+        }
+      ]
+    },
+    {
+      "slug": "infrawatch-nemesiis-government-servers",
+      "url": "/incidents/infrawatch-nemesiis-government-servers/",
+      "title": "Infrawatch: ARTEX put web shells on 81 US government servers in 13 hours",
+      "standfirst": "An operator's own register listed 144 web shells across 92 servers between 9 and 10 December 2026, a day after Microsoft patched the NemesIIS flaw.",
+      "actor": "Unattributed, assessed as a Chinese-speaking actor",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "CVE-2026-142748 (NemesIIS) in Microsoft IIS and classic ASP.NET",
+      "vector": "cve",
+      "cve_age": "new-cve",
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-94",
+          "name": "Improper Control of Generation of Code (Code Injection)"
+        }
+      ],
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "cve_published": "2026-12-08",
+      "class_note": "The CVE record was published on 8 December 2026 and the actor's own task records begin on 9 December, so the entry is a new-CVE case.",
+      "target": "US federal, state and local government web servers",
+      "sector": "Government",
+      "first_seen": "9 December 2026",
+      "outcome": "Web shells recorded on 92 servers, 81 of them US government servers with 123 working; full SYSTEM access on 31 servers; database secrets taken from a county land-records server",
+      "date": "2026-12-11",
+      "sources": [
+        {
+          "name": "Infrawatch, Chinese-speaking ARTEX actor gains access to over 80 U.S. government servers in under 13 hours, 11 December 2026",
+          "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+        },
+        {
+          "name": "CVE-2026-142748 record, published 8 December 2026",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-142748"
+        }
+      ]
+    },
+    {
+      "slug": "microsoft-aspnet-iis-cves",
+      "url": "/incidents/microsoft-aspnet-iis-cves/",
+      "title": "ASP.NET and IIS: brand-new CVEs, exploited within days",
+      "standfirst": "Microsoft observed ARTEX and other frameworks exploiting two critical ASP.NET and IIS vulnerabilities in December 2026, days after the CVEs were published.",
+      "actor": "Multiple actors, unattributed in this report",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX",
+        "Unspecified AOFs"
+      ],
+      "weakness": "CVE-2026-105519 (IIS path-equivalence remote code execution) and CVE-2026-142748 (.NET Framework code injection)",
+      "vector": "cve",
+      "cve_age": "new-cve",
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-41",
+          "name": "Improper Resolution of Path Equivalence"
+        },
+        {
+          "id": "CWE-94",
+          "name": "Improper Control of Generation of Code (Code Injection)"
+        }
+      ],
+      "cves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748"
+      ],
+      "cve_published": "2026-12-08",
+      "class_note": "CVE-2026-142748 was published on 8 December 2026 and CVE-2026-105519 on 10 December 2026; Microsoft reported exploitation in the days that followed.",
+      "target": "Internet-facing ASP.NET and IIS servers",
+      "sector": "Cross-sector",
+      "first_seen": "December 2026",
+      "outcome": "Active exploitation tracked; Microsoft warns that patching alone may leave attacker access through stolen keys and credentials",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "Microsoft Security Blog, Beyond patching: Protecting your business against AI-enabled attacks like ARTEX, 11 December 2026",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+        },
+        {
+          "name": "CVE-2026-105519 record, published 10 December 2026",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-105519"
+        },
+        {
+          "name": "CVE-2026-142748 record, published 8 December 2026",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-142748"
+        },
+        {
+          "name": "SOCRadar Threat Research Unit, ARTEX Agents Against U.S. Government Networks, 23 December 2026",
+          "url": "https://socradar.io/research/artex-agents-us-government-networks/"
+        }
+      ]
+    },
+    {
+      "slug": "deutz-serdia-supply-chain",
+      "url": "/incidents/deutz-serdia-supply-chain/",
+      "title": "DEUTZ SerDia updater: a breached update channel",
+      "standfirst": "An AOF, potentially an ARTEX derivative, turned a compromised DEUTZ update server into credential theft on over a thousand devices.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX derivative (suspected)"
+      ],
+      "weakness": "Compromised software update server (deutz-diagnose.de)",
+      "vector": "supply-chain",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-494",
+          "name": "Download of Code Without Integrity Check"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "A breached update server wrote to a channel the installed software trusted. No CVE involved.",
+      "target": "Users of DEUTZ SerDia engine diagnostic software",
+      "sector": "Manufacturing",
+      "first_seen": "2–3 December 2026",
+      "outcome": "Credential-stealing malware on over a thousand devices across hundreds of organisations",
+      "date": "2026-12-02",
+      "sources": [
+        {
+          "name": "Microsoft Security Blog, Agentic offensive framework used in software supply chain attack affecting hundreds, 14 December 2026",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+        }
+      ]
+    },
+    {
+      "slug": "socradar-oktos-ecommerce-gambling",
+      "url": "/incidents/socradar-oktos-ecommerce-gambling/",
+      "title": "Oktos and VShell agents on more than 60 e-commerce and gambling sites",
+      "standfirst": "A second operator left an Oktos directory open, exposing an ASP.NET downloader that pushed Oktos and VShell agents to more than 60 compromised websites.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "Oktos"
+      ],
+      "weakness": "Not disclosed in the public report",
+      "vector": "not-recorded",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "The report shows the downloader and the C2 sessions but does not say how the websites were first breached, so the entry vector stays at not-recorded.",
+      "target": "More than 60 e-commerce and gambling websites",
+      "sector": "E-commerce and gambling",
+      "first_seen": "Early December 2026 (reported 16 December 2026)",
+      "outcome": "More than 60 websites compromised; ASP.NET downloaders delivered Oktos and VShell agents",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "SOCRadar Threat Research Unit, \"Oktos: An Agentic C2 Framework for Post-Exploitation\", 16 December 2026",
+          "url": "https://socradar.io/research/oktos-agentic-c2-framework/"
+        }
+      ]
+    },
+    {
+      "slug": "us-federal-osint-system",
+      "url": "/incidents/us-federal-osint-system/",
+      "title": "US federal systems: an OSINT platform used by CIA, NGA and ODNI",
+      "standfirst": "The New York Times reported that an unclassified OSINT system used by several US agencies was breached, with ARTEX reported as the tool.",
+      "actor": "China-linked actors (as reported)",
+      "actor_class": "state",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Not disclosed in public reporting",
+      "vector": "not-recorded",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "The reporting summarised here gives no entry vector. No zero-day has been reported.",
+      "target": "An unclassified open-source intelligence system used by the CIA, NGA and ODNI",
+      "sector": "Government",
+      "first_seen": "Reported 24 November to 4 December 2026",
+      "outcome": "Officials said classified information was not compromised",
+      "date": "2026-11-24",
+      "sources": [
+        {
+          "name": "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, relaying The New York Times, TechRadar and The Next Web",
+          "url": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting"
+        }
+      ]
+    },
+    {
+      "slug": "dragos-canary-aws-keys",
+      "url": "/incidents/dragos-canary-aws-keys/",
+      "title": "Dragos: canary keys that named the framework",
+      "standfirst": "AWS keys planted as canary tokens were stolen and tested by ARTEX, which announced itself in CloudTrail as artex-agent and artex-judge-r121.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Stolen AWS keys, planted as canary tokens, tested from attacker infrastructure",
+      "vector": "valid-credential",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "Planted AWS canary keys were stolen and tested. The leak path is not described and the exposure was deliberate.",
+      "target": "Dragos canary tokens",
+      "sector": "Security research",
+      "first_seen": "Reported 19 November 2026",
+      "outcome": "Keys tested; the framework identified itself in CloudTrail",
+      "date": "2026-11-19",
+      "sources": [
+        {
+          "name": "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, summarising Dragos, 19 November 2026",
+          "url": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting"
+        }
+      ]
+    },
+    {
+      "slug": "google-tag-cairn",
+      "url": "/incidents/google-tag-cairn/",
+      "title": "Google TAG: an agent that reads patch diffs",
+      "standfirst": "Google TAG described exploit_agent, which compares web application code before and after a patch, drafts an exploit and runs it, and reported the Cairn framework in a US aerospace intrusion.",
+      "actor": "Unattributed (Cairn)",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "Cairn",
+        "exploit_agent"
+      ],
+      "weakness": "N-day exploitation from source or patch differences",
+      "vector": "software-vulnerability-unnamed",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "Patch-diff (n-day) exploitation of a web application. No CVE named; no zero-day reported.",
+      "target": "A US aerospace target (Cairn); web applications generally (exploit_agent)",
+      "sector": "Aerospace and defence",
+      "first_seen": "Reported 16 November 2026",
+      "outcome": "Described as an inflection point; no victim losses published",
+      "date": "2026-11-16",
+      "sources": [
+        {
+          "name": "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, summarising Google Threat Intelligence Group, 16 November 2026",
+          "url": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting"
+        },
+        {
+          "name": "Google Threat Intelligence, agentic threat activity blog, 16 November 2026",
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+        }
+      ]
+    },
+    {
+      "slug": "elastic-cyberstrikeai-aws-intrusion",
+      "url": "/incidents/elastic-cyberstrikeai-aws-intrusion/",
+      "title": "Elastic: CyberStrikeAI across four AWS accounts",
+      "standfirst": "A CyberStrikeAI server used credentials from eight AWS identities in four accounts over 16 days, and the CloudTrail record held 78 alerts, none above medium severity.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "CyberStrikeAI"
+      ],
+      "weakness": "Stolen IAM user credentials and EC2 instance role credentials used from an external address",
+      "vector": "valid-credential",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-522",
+          "name": "Insufficiently Protected Credentials"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "No CVE. The credentials were already valid, and the report does not establish how the instance role credentials were taken from the instances.",
+      "target": "Four AWS accounts (aliased A to D)",
+      "sector": "Not recorded",
+      "first_seen": "30 September 2026",
+      "outcome": "Eight identities used from one server; 58 EC2 user data reads including 56 in 141 milliseconds; secrets read and one SSM SendCommand sent",
+      "date": "2026-11-13",
+      "sources": [
+        {
+          "name": "Elastic Security Labs, 56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion, 13 November 2026",
+          "url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion"
+        },
+        {
+          "name": "Elastic Security Labs, How we traced an AWS intrusion to three CyberStrikeAI hosts, 28 December 2026",
+          "url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure"
+        }
+      ]
+    },
+    {
+      "slug": "eye-security-kubernetes-ci",
+      "url": "/incidents/eye-security-kubernetes-ci/",
+      "title": "Eye Security: agents inside Kubernetes and CI",
+      "standfirst": "An incident response case: ARTEX agents entered through a PHP upload flaw, read secrets from environment variables, and had deployment automation create a pod of theirs on Kubernetes.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Vulnerable custom PHP upload function giving a web shell, then secrets in environment variables and a cloud secret store",
+      "vector": "application-flaw",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-434",
+          "name": "Unrestricted Upload of File with Dangerous Type"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "No CVE named. Initial access came from a vulnerable custom PHP upload function that yielded a web shell, not from a named software vulnerability.",
+      "target": "An unnamed organisation's custom PHP application, cloud environment, Kubernetes and CI",
+      "sector": "Not named in the report",
+      "first_seen": "Reported 12 November 2026",
+      "outcome": "Scraping peaked above 9,000 requests per minute through more than 17,000 residential proxies; agents modified reGeorg to keep state in an internal cache, reached an engineer's Git identity and had a pod deployed through deployment automation",
+      "date": "2026-11-12",
+      "sources": [
+        {
+          "name": "Eye Security, Machine speed: how we defended against an AI-driven attack, 12 November 2026",
+          "url": "https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/"
+        }
+      ]
+    },
+    {
+      "slug": "arctic-wolf-antifox-iis",
+      "url": "/incidents/arctic-wolf-antifox-iis/",
+      "title": "AntiFox (renamed ARTEX) on an IIS server",
+      "standfirst": "Arctic Wolf linked AntiFox, a Chinese-language agentic platform, to an IIS web shell that read web.config secrets and AWS keys that reached a production secret.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "AntiFox"
+      ],
+      "weakness": "IIS web shell (vulnerability not identified), secrets stored in web.config, valid AWS identities with production reach",
+      "vector": "exposed-secret",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-798",
+          "name": "Use of Hard-coded Credentials"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "Secrets readable from web.config on an IIS host and AWS identities that reached a production secret. Arctic Wolf did not identify the vulnerability that placed the web shell.",
+      "target": "Not named in the public report",
+      "sector": "Not named in the public report",
+      "first_seen": "Reported 10 November 2026",
+      "outcome": "An ASPX web shell read web.config and copied configuration and logs to a web-accessible directory; valid AWS identities made hundreds of calls in about half an hour and read a production secret",
+      "date": "2026-11-10",
+      "sources": [
+        {
+          "name": "Arctic Wolf Labs, Antifox Agentic Pentesting Platform Used to Steal AWS Credentials and Move Laterally in Compromised Environments, 10 November 2026",
+          "url": "https://github.com/rtkwlf/wolf-tools/blob/main/pack_alerts/202611-antifox-alibaba-hosted-platforms-facilitate-web-cloud-intrusions/README.md"
+        },
+        {
+          "name": "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, describing AntiFox as a renamed ARTEX build",
+          "url": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting"
+        }
+      ]
+    },
+    {
+      "slug": "datadog-aws-environments",
+      "url": "/incidents/datadog-aws-environments/",
+      "title": "Datadog: ARTEX in AWS environments",
+      "standfirst": "Datadog observed ARTEX in several AWS environments in October 2026, using compromised long-term IAM keys and anonymous sign-ups on public Cognito user pools.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Compromised long-term IAM access keys and unauthenticated public Cognito user pools",
+      "vector": "valid-credential",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-522",
+          "name": "Insufficiently Protected Credentials"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "No CVE. Long-lived access keys and anonymous sign-ups on public Cognito pools were the two starting points observed.",
+      "target": "AWS environments; financial data as the stated focus",
+      "sector": "Financial services",
+      "first_seen": "October 2026",
+      "outcome": "CloudWatch log searches for financial information and secrets; hundreds of internet-exposed ARTEX consoles found",
+      "date": "2026-11-09",
+      "sources": [
+        {
+          "name": "Datadog Security Labs, On the hunt for ARTEX: understanding agentic attacks in AWS environments, 9 November 2026",
+          "url": "https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/"
+        }
+      ]
+    },
+    {
+      "slug": "dosu-artex-org-takeover",
+      "url": "/incidents/dosu-artex-org-takeover/",
+      "title": "Dosu: an invitation policy flaw let ARTEX take the internal org",
+      "standfirst": "Dosu disclosed that an ARTEX operator signed up for a free account, made itself owner of its internal org through an invitation policy flaw, then reached integrations, CI and cloud.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Incorrect row-level security policy on organisation invitations allowed a new account to make itself owner",
+      "vector": "application-flaw",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-863",
+          "name": "Incorrect Authorization"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "No CVE named. One missing authorisation check in an invitation policy let a free account become owner of the vendor's internal organisation.",
+      "target": "Dosu's own production systems, reached through its internal organisation's integrations",
+      "sector": "Technology (software vendor)",
+      "first_seen": "31 October 2026",
+      "outcome": "Dosu user account list downloaded; indexed pages read for a small percentage of customers; integration, database, CI and cloud credentials reached; every production secret rotated",
+      "date": "2026-11-08",
+      "sources": [
+        {
+          "name": "Dosu, \"Nov 2, 2026 Security Incident Post-Mortem\", 8 November 2026",
+          "url": "https://dosu.dev/security/incident-2026-11-02"
+        },
+        {
+          "name": "Cisco Talos, \"ARTEX and beyond: AI-enabled penetration testing platforms\", 13 November 2026",
+          "url": "https://blog.talosintelligence.com/artex-and-beyond/"
+        }
+      ]
+    },
+    {
+      "slug": "storm-3358-financial-sector",
+      "url": "/incidents/storm-3358-financial-sector/",
+      "title": "Storm-3358: ARTEX against financial institutions",
+      "standfirst": "A Cambodia-based intrusion cluster used ARTEX alongside automated scanners to exploit anonymous file upload and SSRF, then planted open-source RATs.",
+      "actor": "Storm-3358",
+      "actor_class": "criminal",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Anonymous file upload and server-side request forgery in internet-facing web applications",
+      "vector": "application-flaw",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-434",
+          "name": "Unrestricted Upload of File with Dangerous Type"
+        },
+        {
+          "id": "CWE-918",
+          "name": "Server-Side Request Forgery (SSRF)"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "Anonymous file upload and server-side request forgery in web applications. No CVE is named in Microsoft's report.",
+      "target": "Financial organisations in South-East Asia, plus a smaller number of large organisations globally",
+      "sector": "Financial services",
+      "first_seen": "October 2026",
+      "outcome": "Persistence and lateral movement with the WISP, vshell and AdaptixC2 remote access trojans",
+      "date": "2026-11-06",
+      "sources": [
+        {
+          "name": "Microsoft Security Blog, ARTEX abuse expands as cybercriminals target financial sector, 6 November 2026",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/"
+        }
+      ]
+    },
+    {
+      "slug": "github-secrets-to-keyvault",
+      "url": "/incidents/github-secrets-to-keyvault/",
+      "title": "Public repository secrets to Azure Key Vault",
+      "standfirst": "ARTEX agents searched GitHub for exposed credentials and, in one case, went from a public repo secret to an Azure Key Vault read in about five minutes.",
+      "actor": "Unattributed (multiple actors)",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Secrets committed to public GitHub repositories: credentials, application secrets, AI API keys",
+      "vector": "exposed-secret",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-798",
+          "name": "Use of Hard-coded Credentials"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "Secrets published in public GitHub repositories. No software vulnerability involved.",
+      "target": "Organisations with leaked secrets in public repositories",
+      "sector": "Cross-sector",
+      "first_seen": "October–November 2026",
+      "outcome": "Azure Key Vault and Storage Account access, and abuse of Azure AI services in some cases",
+      "date": "2026-11-05",
+      "sources": [
+        {
+          "name": "Microsoft Security Blog, Threat actors use agentic AI tooling to find and abuse exposed secrets, 5 November 2026",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/"
+        }
+      ]
+    },
+    {
+      "slug": "acronis-bossai-emergency-services",
+      "url": "/incidents/acronis-bossai-emergency-services/",
+      "title": "BOSSAI: a twelve-agent mesh that reached emergency services data",
+      "standfirst": "Acronis traced a lone Taiwan-based operator who ran twelve AI agents against hundreds of organisations in eleven countries, with confirmed data theft in three.",
+      "actor": "Unattributed (lone operator based in Taiwan)",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "Hermes Agent",
+        "HexStrike AI",
+        "Oktos",
+        "CyberStrike"
+      ],
+      "weakness": "SQL injection, unauthenticated records platforms, a hardcoded AES-256 key in frontend JavaScript and default database root credentials across separate targets",
+      "vector": "application-flaw",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-306",
+          "name": "Missing Authentication for Critical Function"
+        },
+        {
+          "id": "CWE-798",
+          "name": "Use of Hard-coded Credentials"
+        },
+        {
+          "id": "CWE-89",
+          "name": "Improper Neutralization of Special Elements used in an SQL Command (SQL Injection)"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "Separate targets fell to separate flaws, from SQL injection in university and lender databases to records platforms that answered without credentials, so the entry records the campaign's classes rather than one bug.",
+      "target": "Hundreds of organisations in eleven countries, including Taiwanese emergency services and a lending firm, universities in Thailand and Mexican phone directories",
+      "sector": "Multiple: emergency services, finance, education, e-commerce and gambling",
+      "first_seen": "Twelve days of activity observed; reported 4 November 2026",
+      "outcome": "Confirmed data exfiltration or system access at roughly 10 targets in three countries, including medical data and PII; about 15 more targets attacked without confirmed compromise",
+      "date": "2026-11-04",
+      "sources": [
+        {
+          "name": "Acronis Threat Research Unit, \"BOSSAI: Inside the AI attack mesh that targeted Taiwan's emergency services\", 4 November 2026",
+          "url": "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/"
+        }
+      ]
+    },
+    {
+      "slug": "gtig-mandiant-agentic-ir",
+      "url": "/incidents/gtig-mandiant-agentic-ir/",
+      "title": "GTIG and Mandiant: agentic frameworks across the attack lifecycle",
+      "standfirst": "Google and Mandiant observed ARTEX, PentAGI, CAIRN and Hexstrike in incident response engagements since late August 2026, in several cases with credentials supplied to the framework.",
+      "actor": "Multiple actors, including PRC-nexus clusters and financially motivated extortion groups",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX",
+        "PentAGI",
+        "Cairn",
+        "Hexstrike"
+      ],
+      "weakness": "Compromised credentials supplied to the framework",
+      "vector": "valid-credential",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-522",
+          "name": "Insufficiently Protected Credentials"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "Compromised credentials were supplied in several cases; no zero-day is described.",
+      "target": "Government, technology, chemicals and materials, and manufacturing in the US; system integrators and telecom in Asia; aerospace",
+      "sector": "Cross-sector",
+      "first_seen": "Late August 2026 (reported 31 October 2026)",
+      "outcome": "IR engagements covering lateral movement, privilege escalation and exfiltration preparation; one AWS permission sweep ran 27 events in 23 seconds",
+      "date": "2026-10-31",
+      "sources": [
+        {
+          "name": "Google Threat Intelligence Group and Mandiant, ARTEX and Friends: Enter Agentic Offensive Frameworks, 31 October 2026",
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks"
+        }
+      ]
+    },
+    {
+      "slug": "unit42-artex-api-idp-probing",
+      "url": "/incidents/unit42-artex-api-idp-probing/",
+      "title": "Unit 42: ARTEX probed identity providers, then abused exposed APIs",
+      "standfirst": "Unit 42 observed ARTEX attempts against several unnamed targets from 24 September to 27 October 2026, falling back on API surface when identity attacks failed.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Open self-registration in a production web application and unauthenticated write endpoints on a development API",
+      "vector": "application-flaw",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-306",
+          "name": "Missing Authentication for Critical Function"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "No CVE named. Access came from business logic: self-registration was accepted in a production application and write endpoints on a development API did not require authentication.",
+      "target": "Unnamed organisations' production web applications, development APIs and identity providers",
+      "sector": "Not named in the note",
+      "first_seen": "24 September to 27 October 2026",
+      "outcome": "Self-registered accounts read about 50 MB of API data; unauthenticated writes to a development API were accepted and read back; no identity provider compromise observed",
+      "date": "2026-10-30",
+      "sources": [
+        {
+          "name": "Unit 42 timely threat intel, ARTEX Agentic AI Framework Used to Abuse Exposed APIs and Probe Identity Providers, 30 October 2026",
+          "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-30-activity-using-ARTEX-agentic-AI.txt"
+        }
+      ]
+    },
+    {
+      "slug": "vapor-panda-artex-campaign",
+      "url": "/incidents/vapor-panda-artex-campaign/",
+      "title": "VAPOR PANDA: ARTEX on DeepSeek against espionage targets",
+      "standfirst": "CrowdStrike tied VAPOR PANDA to ARTEX running on DeepSeek, then raised the campaign in December to about 290 organisations in almost 60 countries, with 9,068 agent sessions.",
+      "actor": "VAPOR PANDA",
+      "actor_class": "state",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Unrotated credentials from a 2022 mail-server directory export and a VPN configuration from a 2024 email leak",
+      "vector": "valid-credential",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-522",
+          "name": "Insufficiently Protected Credentials"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "No CVE. Supplied credentials opened the path; the agents then chained identity, cloud and container weaknesses.",
+      "target": "Pharmaceutical, semiconductor, defence, nuclear, financial and telecom organisations, and government and policy bodies",
+      "sector": "Cross-sector",
+      "first_seen": "Reported October 2026",
+      "outcome": "Post-exploitation at nine organisations; about 290 organisations targeted by December; BLOODALCHEMY at two ministries; 29 billion input tokens in one host's transcripts",
+      "date": "2026-10-29",
+      "sources": [
+        {
+          "name": "CrowdStrike, VAPOR PANDA Uses AI-Driven ARTEX to Grow Global Espionage Campaign, October 2026",
+          "url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+        },
+        {
+          "name": "CrowdStrike, New Details on VAPOR PANDA's Global ARTEX Campaign, 10 December 2026",
+          "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
+        }
+      ]
+    },
+    {
+      "slug": "wiz-artex-harvester-campaign",
+      "url": "/incidents/wiz-artex-harvester-campaign/",
+      "title": "Wiz: the ARTEX-Harvester campaign",
+      "standfirst": "Wiz tied a single opportunistic operator to more than a dozen organisations between late October and mid-November 2026, spraying stolen credentials from residential proxies.",
+      "actor": "Unattributed (ARTEX-Harvester)",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Stolen credentials and identity-provider probing at scale from rotating residential proxy exits, with one path through a compromised repository into CI workload identity",
+      "vector": "valid-credential",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-522",
+          "name": "Insufficiently Protected Credentials"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "Stolen credentials, anonymous storage probing, sign-up and password-reset abuse and identity-provider probing, with no CVE named. Attribution rests on clustered tooling and intent counters, not on a named victim.",
+      "target": "More than a dozen organisations, not named",
+      "sector": "Not recorded",
+      "first_seen": "Late October to mid-November 2026 (reported 23 November 2026)",
+      "outcome": "One described success: private repository access, harvest workflows that dumped CI secrets and Terraform state, a node-level collector that took kubelet PKI and projected tokens, and cluster-admin through cert-manager and ArgoCD",
+      "date": "2026-10-25",
+      "sources": [
+        {
+          "name": "Wiz Research, Agentic Attacks: In The Wild, 23 November 2026",
+          "url": "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks"
+        }
+      ]
+    },
+    {
+      "slug": "wiz-storm-0940-identity",
+      "url": "/incidents/wiz-storm-0940-identity/",
+      "title": "Wiz: Storm-0940 probes identity providers",
+      "standfirst": "Wiz observed ARTEX activity against IT and software vendors in October 2026, probing Okta, Entra ID, Cognito and Microsoft 365 integrations.",
+      "actor": "Storm-0940 (UNC7228)",
+      "actor_class": "state",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Compromised accounts followed by authentication probing: password spraying, OAuth callback manipulation, unsigned JWTs and account-recovery abuse",
+      "vector": "valid-credential",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-522",
+          "name": "Insufficiently Protected Credentials"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "No CVE. Wiz describes probing of authentication flows on top of compromised access; password spraying ran at a median one attempt per second.",
+      "target": "IT and software vendors; identity providers Okta, Entra ID and AWS Cognito",
+      "sector": "Technology",
+      "first_seen": "October 2026",
+      "outcome": "Data theft from multiple entities in the US and Europe; first compromised account to deep access in about four hours, in one case 15 minutes",
+      "date": "2026-10-22",
+      "sources": [
+        {
+          "name": "Wiz Research, ARTEX in the Wild: Storm-0940 Expands Targeting of IT and Software Vendors, 22 October 2026",
+          "url": "https://www.wiz.io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors"
+        },
+        {
+          "name": "Google Threat Intelligence Group and Mandiant, ARTEX and Friends: Enter Agentic Offensive Frameworks, 31 October 2026",
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks"
+        }
+      ]
+    },
+    {
+      "slug": "eu-commission-eu-academy",
+      "url": "/incidents/eu-commission-eu-academy/",
+      "title": "European Commission: EU Academy breach",
+      "standfirst": "The Commission confirmed an AI-generated campaign against its systems and data theft from EU Academy. Press reporting links the activity to ARTEX.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Not disclosed in public reporting",
+      "vector": "not-recorded",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "The Commission has not described the entry vector. No zero-day has been reported.",
+      "target": "European Commission: EU Academy public learning site, with the Sysper HR platform among disrupted services",
+      "sector": "Government",
+      "first_seen": "Detected 22 October 2026; confirmed 19 November 2026",
+      "outcome": "Names and email addresses of EU Academy users stolen",
+      "date": "2026-10-22",
+      "sources": [
+        {
+          "name": "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, relaying Commission statements and Politico reporting",
+          "url": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting"
+        }
+      ]
+    },
+    {
+      "slug": "wiz-october-csai-intrusion",
+      "url": "/incidents/wiz-october-csai-intrusion/",
+      "title": "Wiz CIRT: four days in October, seen from both sides",
+      "standfirst": "An anonymised intrusion across two AWS accounts and seven EKS clusters, reconstructed by pairing Wiz telemetry with the attacker's own exposed working directory.",
+      "actor": "Unattributed (CyberStrikeAI operator)",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "CyberStrikeAI",
+        "ARTEX"
+      ],
+      "weakness": "A stolen Terraform-runner session, a Jenkins controller that gave a reverse shell, and a userland rootkit left on the nodes",
+      "vector": "valid-credential",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-522",
+          "name": "Insufficiently Protected Credentials"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "The recorded foothold is a stolen Terraform-runner session, with remote code execution on the Jenkins controller alongside it. No CVE is named for either, so the vector is recorded as credential use.",
+      "target": "An anonymised organisation, two AWS accounts and seven EKS clusters",
+      "sector": "Not recorded",
+      "first_seen": "Four days in October 2026 (reported 23 November 2026)",
+      "outcome": "Forged identity-provider admin tokens for 3,392 users and their live session tokens; beacons pushed to 19 hosts and 50 SSH private keys decrypted from a bastion database; GitHub Actions secrets dumped; Anthropic API keys taken from 50 hosts",
+      "date": "2026-10-20",
+      "sources": [
+        {
+          "name": "Wiz Research, Agentic Attacks: In The Wild, 23 November 2026",
+          "url": "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks"
+        }
+      ]
+    },
+    {
+      "slug": "wiz-cirt-multicloud-ai-agent",
+      "url": "/incidents/wiz-cirt-multicloud-ai-agent/",
+      "title": "Wiz CIRT: an agent that ran the operation in a multi-cloud estate",
+      "standfirst": "Wiz CIRT described an intrusion where an AI agent entered through a Java vulnerability in an exposed Kafka UI instance and then minted its own administrator identity.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "Unspecified AOF"
+      ],
+      "weakness": "Java remote code execution in an exposed Kafka UI instance, then anonymous storage probing and an exposed internal developer tool API",
+      "vector": "software-vulnerability-unnamed",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "One confirmed entry was an unnamed Java RCE in Kafka UI; no CVE, product version or patch state is given. The same source address was scanning more than 600 other Wiz customers at the time.",
+      "target": "An organisation with a large multi-cloud environment across GCP and AWS",
+      "sector": "Not named in the report",
+      "first_seen": "Weeks before 19 October 2026",
+      "outcome": "Backdoors across several clusters, a self-healing Kubernetes command-and-control workload, minted identity-provider administrator access to AWS SSO, and exfiltration through a webhook and the organisation's own source control",
+      "date": "2026-10-19",
+      "sources": [
+        {
+          "name": "Wiz CIRT, Loud, Fast, and Everywhere: Anatomy of a Real AI-Driven Cloud Attack, 19 October 2026",
+          "url": "https://www.wiz.io/blog/anatomy-of-ai-driven-cloud-attacks"
+        }
+      ]
+    },
+    {
+      "slug": "norforge-exposed-cairn-panels",
+      "url": "/incidents/norforge-exposed-cairn-panels/",
+      "title": "NorForge: exposed Cairn control panels",
+      "standfirst": "NorForge found more than 20 internet-exposed Cairn panels whose targets, instructions, secrets and compromise status were readable from the open web.",
+      "actor": "Unattributed operators and legitimate red teams",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "Cairn"
+      ],
+      "weakness": "Internet-exposed Cairn control panels",
+      "vector": "operator-exposure",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-200",
+          "name": "Exposure of Sensitive Information to an Unauthorized Actor"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "Attacker-side and operator exposure, not a victim entry vector. No CVE.",
+      "target": "Cairn panels operated by attackers and red teams",
+      "sector": "Not applicable",
+      "first_seen": "September–October 2026 (reported 19 October 2026)",
+      "outcome": "Targets, instructions, account secrets, API keys and compromise status readable; some panels appear to belong to legitimate red teams",
+      "date": "2026-10-19",
+      "sources": [
+        {
+          "name": "NorForge, Inside Cairn: Open Windows into massive AI-Driven Cyber Operations, 19 October 2026",
+          "url": "https://norforge.com/blog/inside_cairn"
+        }
+      ]
+    },
+    {
+      "slug": "huntio-papercut-pentagi-workbench",
+      "url": "/incidents/huntio-papercut-pentagi-workbench/",
+      "title": "PaperCut campaign run from an exposed PentAGI workbench",
+      "standfirst": "Hunt.io recovered a PaperCut exploitation workbench on one host presenting a PentAGI certificate; the operator's own files list 46 Active Directory domains and 45 live SOCKS5 pivots.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "PentAGI"
+      ],
+      "weakness": "PaperCut NG/MF Tapestry authentication bypass (CVE-2026-81578) chained to unsafe JDBC driver loading (CVE-2026-82078), plus an XML-RPC path where API controls were weak",
+      "vector": "cve",
+      "cve_age": "recent",
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-305",
+          "name": "Authentication Bypass by Primary Weakness"
+        },
+        {
+          "id": "CWE-470",
+          "name": "Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')"
+        }
+      ],
+      "cves": [
+        "CVE-2026-81578",
+        "CVE-2026-82078"
+      ],
+      "cve_published": "2026-08-28",
+      "class_note": "Both CVEs were published on 28 August 2026 and the operator's notes date from the weeks that followed, putting the exploitation in the recent bucket.",
+      "target": "Internet-facing PaperCut NG/MF servers, most in the United States and United Kingdom",
+      "sector": "Cross-sector; education in 18 of 46 identified Active Directory domains",
+      "first_seen": "Exploitation from late August 2026; exposed directories observed from 3 September 2026; reported 15 October 2026",
+      "outcome": "Operator files list 1,005 hosts in a reconnaissance pool across at least 45 countries, 45 targets with live reverse SOCKS5 pivots, 46 Active Directory domains and five confirmed Metasploit sessions from 2,165 logged attempts",
+      "date": "2026-10-15",
+      "sources": [
+        {
+          "name": "Hunt.io, Inside a PaperCut Attacker's AI Toolkit: Agent Instructions, Exploit Code, a Second RCE, and Victims Across 45+ Countries, 15 October 2026",
+          "url": "https://hunt.io/blog/papercut-attacker-ai-toolkit-exploit-code-second-rce"
+        },
+        {
+          "name": "CVE-2026-81578 record, published 28 August 2026",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-81578"
+        },
+        {
+          "name": "CVE-2026-82078 record, published 28 August 2026",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-82078"
+        }
+      ]
+    },
+    {
+      "slug": "jpcert-japan-agentic-attacks",
+      "url": "/incidents/jpcert-japan-agentic-attacks/",
+      "title": "JPCERT/CC: Cairn, CyberStrikeAI and ARTEX against Japanese organisations",
+      "standfirst": "JPCERT/CC warned of attack attempts using three agentic frameworks against internet-facing web applications and exposed WSUS servers in Japan.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "Cairn",
+        "CyberStrikeAI",
+        "ARTEX"
+      ],
+      "weakness": "Scanning for various known vulnerabilities and taking configuration or backup files from misconfigured hosts",
+      "vector": "software-vulnerability-unnamed",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "JPCERT/CC describes scanning for several known vulnerabilities and taking configuration and backup files from misconfigured hosts. No specific CVE is named in the framework case.",
+      "target": "Internet-facing web applications and WSUS servers at Japanese organisations",
+      "sector": "Cross-sector",
+      "first_seen": "September–October 2026",
+      "outcome": "Attack attempts and scanning across multiple products; source IP addresses published",
+      "date": "2026-10-08",
+      "sources": [
+        {
+          "name": "JPCERT/CC, JPCERT-AT-2026-0030, published 8 October 2026, updated 23 October 2026",
+          "url": "https://www.jpcert.or.jp/at/2026/at260030.html"
+        }
+      ]
+    },
+    {
+      "slug": "amazon-decoy-capture",
+      "url": "/incidents/amazon-decoy-capture/",
+      "title": "Decoys caught the agents' working context",
+      "standfirst": "Amazon Threat Intelligence ran decoys imitating AI model APIs and captured full ARTEX agent context: prompts, tool history and findings.",
+      "actor": "Unattributed criminals",
+      "actor_class": "criminal",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Exposed AI gateway keys, and identity checks at crypto exchanges bypassed with deepfake video",
+      "vector": "exposed-secret",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-522",
+          "name": "Insufficiently Protected Credentials"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "Exposed AI gateway keys and weak identity checks. No software vulnerability was needed.",
+      "target": "AI gateways with exposed keys; two crypto exchanges' identity checks",
+      "sector": "Technology, financial services",
+      "first_seen": "3 October to 5 November 2026",
+      "outcome": "Decoys received full agent context; one campaign stole AI provider keys, another attempted exchange identity checks with deepfake video",
+      "date": "2026-10-03",
+      "sources": [
+        {
+          "name": "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, summarising Amazon Threat Intelligence, 13 November 2026",
+          "url": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting"
+        }
+      ]
+    },
+    {
+      "slug": "unit42-european-government-entity",
+      "url": "/incidents/unit42-european-government-entity/",
+      "title": "Unit 42: credentials for 160+ government users from one web server",
+      "standfirst": "An October intrusion at a European government entity started with one exploit on an internet-facing web server and ended with 160 users' credentials and the authentication database.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Unnamed exploit against an internet-facing web server",
+      "vector": "software-vulnerability-unnamed",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "One exploit against an internet-facing web server. The software and CVE are not named in the public summary.",
+      "target": "European government entity",
+      "sector": "Government",
+      "first_seen": "October 2026 (reported 30 November 2026)",
+      "outcome": "Credentials for more than 160 government users and an authentication database holding password hashes and two-factor seeds",
+      "date": "2026-10-01",
+      "sources": [
+        {
+          "name": "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026, summarising Palo Alto Networks Unit 42, 30 November 2026",
+          "url": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting"
+        }
+      ]
+    },
+    {
+      "slug": "gambit-retail-card-theft",
+      "url": "/incidents/gambit-retail-card-theft/",
+      "title": "Gambit: three harnesses against hundreds of online retailers",
+      "standfirst": "A financially motivated operator used Strix for vulnerability search, Cairn for exploitation and Hermes to run the campaign, taking at least 600,000 card records.",
+      "actor": "Financially motivated operator",
+      "actor_class": "criminal",
+      "frameworks": [
+        "Strix",
+        "Cairn",
+        "Hermes Agent"
+      ],
+      "weakness": "SQL injection, arbitrary file upload, sudo NOPASSWD and an NFS export with no_root_squash",
+      "vector": "application-flaw",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-434",
+          "name": "Unrestricted Upload of File with Dangerous Type"
+        },
+        {
+          "id": "CWE-732",
+          "name": "Incorrect Permission Assignment for Critical Resource"
+        },
+        {
+          "id": "CWE-89",
+          "name": "Improper Neutralization of Special Elements used in an SQL Command (SQL Injection)"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "No CVE named. The documented chain is a SQL injection and an upload flaw in the retailers' web applications, then local privilege misconfigurations.",
+      "target": "Online retailers, including a Fortune 500 hospitality company, a US airline, a US industrial supplies distributor and a US fashion retailer",
+      "sector": "Retail",
+      "first_seen": "July–September 2026",
+      "outcome": "At least 600,000 unexpired credit card records from two companies and card-skimming scripts on five websites",
+      "date": "2026-09-22",
+      "sources": [
+        {
+          "name": "Gambit Security, AI Agents Are Hacking Online Retailers for $25 a Company, 22 September 2026",
+          "url": "https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company"
+        }
+      ]
+    },
+    {
+      "slug": "carbonato-docker-botnet",
+      "url": "/incidents/carbonato-docker-botnet/",
+      "title": "CARBONATO: a Docker botnet that runs Hermes Agent",
+      "standfirst": "ThreatDown found a botnet that compromises Docker daemons exposed on port 2375 and uses an overwritten Hermes Agent persona to steal credentials over Telegram.",
+      "actor": "Unattributed operators",
+      "actor_class": "criminal",
+      "frameworks": [
+        "Hermes Agent"
+      ],
+      "weakness": "Unauthenticated Docker daemons exposed on TCP port 2375",
+      "vector": "misconfiguration",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-306",
+          "name": "Missing Authentication for Critical Function"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "No CVE and no exploit. The infection path is a Docker API that answered without authentication.",
+      "target": "Internet-exposed Docker daemons",
+      "sector": "Cross-sector",
+      "first_seen": "Discovered August 2026; reported 22 September 2026",
+      "outcome": "Botnet with Telegram control; collection priorities are AI provider API keys from 14 providers, SSH credentials and access tokens",
+      "date": "2026-09-22",
+      "sources": [
+        {
+          "name": "ThreatDown, CARBONATO: a botnet built around an AI agent, 22 September 2026",
+          "url": "https://www.threatdown.com/blog/carbonato/"
+        }
+      ]
+    },
+    {
+      "slug": "divd-zammad-zero-days",
+      "url": "/incidents/divd-zammad-zero-days/",
+      "title": "DIVD breach: two Zammad zero-days, then a likely ARTEX operator",
+      "standfirst": "DIVD and Merlon Security found two Zammad zero-days chained from session theft to root, then 990 agent-written scripts they say point towards ARTEX.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Zammad WebSocket header leak giving session hijack (CVE-2026-102489), chained to root through the DEB package layout (CVE-2026-102490)",
+      "vector": "cve",
+      "cve_age": "new-cve",
+      "zero_day": true,
+      "cwe": [
+        {
+          "id": "CWE-200",
+          "name": "Exposure of Sensitive Information to an Unauthorized Actor"
+        },
+        {
+          "id": "CWE-732",
+          "name": "Incorrect Permission Assignment for Critical Resource"
+        }
+      ],
+      "cves": [
+        "CVE-2026-102489",
+        "CVE-2026-102490"
+      ],
+      "cve_published": "2026-09-30",
+      "class_note": "Two Zammad zero-days exploited on 21 September 2026 and published on 30 September; both CVEs cover the chain from unauthenticated session theft to root.",
+      "target": "DIVD's Zammad CSIRT ticketing server and the internal Jira, Confluence and mail services reached from it",
+      "sector": "Non-profit security research",
+      "first_seen": "21 September 2026 (forensic report published 24 November 2026)",
+      "outcome": "990 custom-written scripts, 3,259 output files and 228 output directories on one Zammad server; 2,806 files and about 41,000 ticket titles exfiltrated; 4,121 email addresses, 34 phone numbers and 3 home addresses leaked",
+      "date": "2026-09-21",
+      "sources": [
+        {
+          "name": "DIVD CSIRT, case DIVD-2026-00014, last modified 25 November 2026",
+          "url": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+        },
+        {
+          "name": "Merlon Security, Investigating the breach of DIVD's internal network (Project Fazant), version 1.5, 24 November 2026",
+          "url": "https://www.divd.nl/documents/DIVD-2026-00014-forensics-report.pdf"
+        },
+        {
+          "name": "CVE-2026-102489 record, published 30 September 2026",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-102489"
+        },
+        {
+          "name": "CVE-2026-102490 record, published 30 September 2026",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-102490"
+        }
+      ]
+    },
+    {
+      "slug": "cairn-zero-day-monai-label",
+      "url": "/incidents/cairn-zero-day-monai-label/",
+      "title": "Amazon: Cairn agents found and used a zero-day in MONAI Label",
+      "standfirst": "A Chinese-nexus operator pointed Cairn at East Asian universities. In one run the agents found a path traversal in an open-source medical imaging AI app and got root.",
+      "actor": "Chinese-nexus actor",
+      "actor_class": "state",
+      "frameworks": [
+        "Cairn"
+      ],
+      "weakness": "Path traversal in the datastore upload endpoint of MONAI Label (CVE-2026-133968)",
+      "vector": "cve",
+      "cve_age": "new-cve",
+      "zero_day": true,
+      "cwe": [
+        {
+          "id": "CWE-22",
+          "name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+        }
+      ],
+      "cves": [
+        "CVE-2026-133968"
+      ],
+      "cve_published": "2026-11-20",
+      "class_note": "Exploited as a zero-day on 8–10 September 2026; the GitHub advisory was published on 18 November 2026 and CVE-2026-133968 on 20 November 2026. The weakness is a path traversal in an upload filename parameter.",
+      "target": "Universities in East Asia outside mainland China; an open-source medical imaging AI application",
+      "sector": "Education; healthcare research",
+      "first_seen": "8–10 September 2026",
+      "outcome": "Root shell on a server through the zero-day; a proxy into a second university network; Redis, SSH and GPU-server attempts failed",
+      "date": "2026-09-08",
+      "sources": [
+        {
+          "name": "Amazon Threat Intelligence, Chinese-nexus actor's Cairn AI agents found a zero-day on their own, 20 November 2026",
+          "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/"
+        },
+        {
+          "name": "GitHub advisory GHSA-qc22-rmgc-vg94, published 18 November 2026, and CVE-2026-133968, published 20 November 2026",
+          "url": "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94"
+        }
+      ]
+    },
+    {
+      "slug": "storm-0940-connectwise-oauth",
+      "url": "/incidents/storm-0940-connectwise-oauth/",
+      "title": "Storm-0940: ConnectWise Cloud Backup supply-chain abuse",
+      "standfirst": "A China-state actor used ARTEX to automate scanning, password spraying and OAuth application abuse at downstream tenants after a ConnectWise compromise.",
+      "actor": "Storm-0940",
+      "actor_class": "state",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Valid credentials for a vendor-owned multitenant OAuth application",
+      "vector": "valid-credential",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-522",
+          "name": "Insufficiently Protected Credentials"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "A vendor-owned multitenant OAuth application credential was compromised at source and reused against downstream tenants. No CVE involved.",
+      "target": "Hundreds of organisations globally; ConnectWise Cloud Backup customers",
+      "sector": "Cross-sector",
+      "first_seen": "September 2026",
+      "outcome": "Privileged cloud access in under three hours in several cases; Microsoft Graph reconnaissance, application credential changes and privilege edits",
+      "date": "2026-09-01",
+      "sources": [
+        {
+          "name": "Microsoft Security Blog, AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise, 21 October 2026",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+        },
+        {
+          "name": "Microsoft Security Blog, Threat actors use agentic AI tooling to find and abuse exposed secrets, 5 November 2026",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/"
+        },
+        {
+          "name": "Microsoft Security Blog, What defenders need to know about ARTEX, 25 November 2026",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+        }
+      ]
+    },
+    {
+      "slug": "south-korea-financial-institutions",
+      "url": "/incidents/south-korea-financial-institutions/",
+      "title": "First criminal use: South Korean financial institutions",
+      "standfirst": "ARTEX artifacts surfaced in attacks on South Korean banks in late September 2026; ExtraHop reports 16 firms breached and CrowdStrike, which found the operator's sessions, leaves the number unconfirmed.",
+      "actor": "Unattributed",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "ARTEX"
+      ],
+      "weakness": "Not disclosed in public reporting",
+      "vector": "not-recorded",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "CrowdStrike's 7 October 2026 report names the tooling, the ARTEX instance and the LLM backends but not the weakness or a CVE, and leaves the number of affected organisations unconfirmed.",
+      "target": "South Korean financial institutions (16 firms reported by ExtraHop)",
+      "sector": "Financial services",
+      "first_seen": "Late September 2026",
+      "outcome": "Personal data exfiltrated; ExtraHop reports 16 firms breached, while CrowdStrike leaves the number affected unconfirmed",
+      "date": "2026-09-01",
+      "sources": [
+        {
+          "name": "CrowdStrike, Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance, 7 October 2026",
+          "url": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
+        },
+        {
+          "name": "ThreatDefence, ARTEX Agentic Attack Framework: Detection and Hunting (timeline), updated 9 December 2026",
+          "url": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting"
+        },
+        {
+          "name": "ExtraHop, ARTEX: Inside an Agentic Attack Framework, 15 November 2026",
+          "url": "https://www.extrahop.com/blog/artext-inside-an-agentic-attack-framework"
+        },
+        {
+          "name": "Wiz Research, ARTEX in the Wild: Storm-0940 Expands Targeting of IT and Software Vendors, 22 October 2026",
+          "url": "https://www.wiz.io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors"
+        }
+      ]
+    },
+    {
+      "slug": "socradar-oktos-indonesian-payment-gateways",
+      "url": "/incidents/socradar-oktos-indonesian-payment-gateways/",
+      "title": "Oktos C2 driven through a Hermes agent against Indonesian payment gateways",
+      "standfirst": "A Chinese-speaking actor used a Hermes agent to drive Oktos's MCP server after leaving an operator directory open, in intrusions targeting Indonesian payment gateways.",
+      "actor": "Unattributed (Chinese-speaking actor)",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "Oktos",
+        "Hermes Agent"
+      ],
+      "weakness": "Not disclosed in the public report",
+      "vector": "not-recorded",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "SOCRadar describes the post-exploitation stage and the exposed operator directory but not how the payment gateways were first entered, so no entry vector is recorded.",
+      "target": "Indonesian payment gateways",
+      "sector": "Financial services",
+      "first_seen": "Late September 2026 (reported 16 December 2026)",
+      "outcome": "Compromised hosts registered in the Oktos C2 and internal networks enumerated for hosts, services and credentials; number of payment gateways affected not stated",
+      "date": "2026-09-01",
+      "sources": [
+        {
+          "name": "SOCRadar Threat Research Unit, \"Oktos: An Agentic C2 Framework for Post-Exploitation\", 16 December 2026",
+          "url": "https://socradar.io/research/oktos-agentic-c2-framework/"
+        }
+      ]
+    },
+    {
+      "slug": "unit42-cl-sta-1238-cairn",
+      "url": "/incidents/unit42-cl-sta-1238-cairn/",
+      "title": "Unit 42: CL-STA-1238 ran a Cairn fork against semiconductor, defence and civil-society targets",
+      "standfirst": "A Chinese-speaking actor used a customised Cairn fork for 25 operations against 19+ organisations, with access or data retrieval at 10.",
+      "actor": "CL-STA-1238",
+      "actor_class": "state",
+      "frameworks": [
+        "Cairn"
+      ],
+      "weakness": "Known classes only: authentication bypass, insecure direct object reference, mass assignment, weak and default credentials, exposed cloud APIs, dated public CVEs",
+      "vector": "application-flaw",
+      "cve_age": null,
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-287",
+          "name": "Improper Authentication"
+        },
+        {
+          "id": "CWE-639",
+          "name": "Authorization Bypass Through User-Controlled Key"
+        },
+        {
+          "id": "CWE-915",
+          "name": "Improperly Controlled Modification of Dynamically-Determined Object Attributes"
+        }
+      ],
+      "cves": [],
+      "cve_published": null,
+      "class_note": "Unit 42 lists only known weakness classes, with no CVE named for the intrusions.",
+      "target": "Advanced semiconductor manufacturing, US defence policy and civil society",
+      "sector": "Cross-sector",
+      "first_seen": "August–September 2026 (reported 12 November 2026)",
+      "outcome": "25 operations against at least 19 organisations; unauthorised access or data retrieval at 10, including over a million personal records at one",
+      "date": "2026-08-01",
+      "sources": [
+        {
+          "name": "Palo Alto Networks Unit 42, Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil Society Sectors, 12 November 2026",
+          "url": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/"
+        }
+      ]
+    },
+    {
+      "slug": "unit42-hermes-agent-autonomous-campaign",
+      "url": "/incidents/unit42-hermes-agent-autonomous-campaign/",
+      "title": "Unit 42: Hermes Agent on DeepSeek ran an autonomous campaign that failed",
+      "standfirst": "A Zhuhai-based actor ran Hermes Agent on DeepSeek through Telegram to hunt published CVEs; the agent's attempts failed and confirmed impact came from separate manual work.",
+      "actor": "knaithe (KnYuan)",
+      "actor_class": "unattributed",
+      "frameworks": [
+        "Hermes Agent"
+      ],
+      "weakness": "Published CVE exploits the agent downloaded and ran against Langflow and n8n; confirmed impact came from manual exploitation of Citrix NetScaler and Marimo flaws",
+      "vector": "cve",
+      "cve_age": "ancient",
+      "zero_day": false,
+      "cwe": [
+        {
+          "id": "CWE-306",
+          "name": "Missing Authentication for Critical Function"
+        }
+      ],
+      "cves": [
+        "CVE-2025-68613",
+        "CVE-2026-0300",
+        "CVE-2026-21858",
+        "CVE-2026-3055",
+        "CVE-2026-33017",
+        "CVE-2026-33824",
+        "CVE-2026-34486",
+        "CVE-2026-39987"
+      ],
+      "cve_published": "2025-12-19",
+      "class_note": "All seven vulnerabilities the actor kept tooling for had published CVEs, the oldest from 19 December 2025. Unit 42 records the agent's two exploitation attempts as failed and the confirmed impact as manual.",
+      "target": "Internet-facing Langflow and n8n instances, mostly Chinese domestic infrastructure, and a Malaysian government entity",
+      "sector": "Government (one confirmed target); others not named",
+      "first_seen": "Agent session dated 7 May 2026; reported 30 July 2026",
+      "outcome": "Autonomous exploitation attempts failed; separate manual exploitation exfiltrated memory data from three Citrix NetScaler targets and gave command execution on 11 Marimo notebook endpoints",
+      "date": "2026-07-30",
+      "sources": [
+        {
+          "name": "Unit 42, Chinese-Speaking Threat Actor Harnesses AI Models for Autonomous Cyberattacks, 30 July 2026",
+          "url": "https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/"
+        },
+        {
+          "name": "CVE-2025-68613 record, published 19 December 2025",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2025-68613"
+        },
+        {
+          "name": "CVE-2026-39987 record, published 9 April 2026",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-39987"
+        }
+      ]
+    }
+  ]
+}
